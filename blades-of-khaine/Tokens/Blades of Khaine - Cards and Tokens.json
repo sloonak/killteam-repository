@@ -1,0 +1,2880 @@
+{
+  "SaveName": "",
+  "Date": "",
+  "VersionNumber": "",
+  "GameMode": "",
+  "GameType": "",
+  "GameComplexity": "",
+  "Tags": [],
+  "Gravity": 0.5,
+  "PlayArea": 0.5,
+  "Table": "",
+  "Sky": "",
+  "Note": "",
+  "TabStates": {},
+  "LuaScript": "",
+  "LuaScriptState": "",
+  "XmlUI": "",
+  "ObjectStates": [
+    {
+      "GUID": "8ac250",
+      "Name": "DeckCustom",
+      "Transform": {
+        "posX": -8.55,
+        "posY": 1.5,
+        "posZ": 3.92,
+        "rotX": 0.0,
+        "rotY": 180.0,
+        "rotZ": 0.0,
+        "scaleX": 1.27,
+        "scaleY": 1.0,
+        "scaleZ": 1.27
+      },
+      "Nickname": "Blades of Khaine - Operatives",
+      "Description": "[FF793F]KILL TEAM[-]   /   6 cards   /   EN\nRight-click to search. Hold Alt to inspect.\nPress F to read double-sided cards.",
+      "GMNotes": "",
+      "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "ColorDiffuse": {
+        "r": 0.713235259,
+        "g": 0.713235259,
+        "b": 0.713235259
+      },
+      "Tags": [],
+      "LayoutGroupSortIndex": 0,
+      "Value": 0,
+      "Locked": false,
+      "Grid": true,
+      "Snap": true,
+      "IgnoreFoW": false,
+      "MeasureMovement": false,
+      "DragSelectable": true,
+      "Autoraise": true,
+      "Sticky": true,
+      "Tooltip": true,
+      "GridProjection": false,
+      "HideWhenFaceDown": true,
+      "Hands": false,
+      "SidewaysCard": false,
+      "CustomDeck": {
+        "3251": {
+          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blades-of-khaine/Art/Face-01.jpg",
+          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blades-of-khaine/Art/Back-01.jpg",
+          "NumWidth": 2,
+          "NumHeight": 4,
+          "BackIsHidden": false,
+          "UniqueBack": true,
+          "Type": 0
+        }
+      },
+      "DeckIDs": [
+        325100,
+        325101,
+        325102,
+        325103,
+        325104,
+        325105
+      ],
+      "ContainedObjects": [
+        {
+          "GUID": "8ac251",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0.0,
+            "posY": 1.5,
+            "posZ": 0.0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Dire Avenger Exarch",
+          "Description": "[FF793F]BLADES OF KHAINE[-]   /   Operative\n[FFAD79]F   /   Abilities on reverse[-]",
+          "GMNotes": "",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CustomDeck": {
+            "3251": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blades-of-khaine/Art/Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blades-of-khaine/Art/Back-01.jpg",
+              "NumWidth": 2,
+              "NumHeight": 4,
+              "BackIsHidden": false,
+              "UniqueBack": true,
+              "Type": 0
+            }
+          },
+          "CardID": 325100
+        },
+        {
+          "GUID": "8ac252",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0.0,
+            "posY": 1.5,
+            "posZ": 0.0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Dire Avenger Warrior",
+          "Description": "[FF793F]BLADES OF KHAINE[-]   /   Operative",
+          "GMNotes": "",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CustomDeck": {
+            "3251": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blades-of-khaine/Art/Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blades-of-khaine/Art/Back-01.jpg",
+              "NumWidth": 2,
+              "NumHeight": 4,
+              "BackIsHidden": false,
+              "UniqueBack": true,
+              "Type": 0
+            }
+          },
+          "CardID": 325101
+        },
+        {
+          "GUID": "8ac253",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0.0,
+            "posY": 1.5,
+            "posZ": 0.0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Howling Banshee Exarch",
+          "Description": "[FF793F]BLADES OF KHAINE[-]   /   Operative",
+          "GMNotes": "",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CustomDeck": {
+            "3251": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blades-of-khaine/Art/Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blades-of-khaine/Art/Back-01.jpg",
+              "NumWidth": 2,
+              "NumHeight": 4,
+              "BackIsHidden": false,
+              "UniqueBack": true,
+              "Type": 0
+            }
+          },
+          "CardID": 325102
+        },
+        {
+          "GUID": "8ac254",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0.0,
+            "posY": 1.5,
+            "posZ": 0.0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Howling Banshee Warrior",
+          "Description": "[FF793F]BLADES OF KHAINE[-]   /   Operative",
+          "GMNotes": "",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CustomDeck": {
+            "3251": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blades-of-khaine/Art/Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blades-of-khaine/Art/Back-01.jpg",
+              "NumWidth": 2,
+              "NumHeight": 4,
+              "BackIsHidden": false,
+              "UniqueBack": true,
+              "Type": 0
+            }
+          },
+          "CardID": 325103
+        },
+        {
+          "GUID": "8ac255",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0.0,
+            "posY": 1.5,
+            "posZ": 0.0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Striking Scorpion Exarch",
+          "Description": "[FF793F]BLADES OF KHAINE[-]   /   Operative",
+          "GMNotes": "",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CustomDeck": {
+            "3251": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blades-of-khaine/Art/Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blades-of-khaine/Art/Back-01.jpg",
+              "NumWidth": 2,
+              "NumHeight": 4,
+              "BackIsHidden": false,
+              "UniqueBack": true,
+              "Type": 0
+            }
+          },
+          "CardID": 325104
+        },
+        {
+          "GUID": "8ac256",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0.0,
+            "posY": 1.5,
+            "posZ": 0.0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Striking Scorpion Warrior",
+          "Description": "[FF793F]BLADES OF KHAINE[-]   /   Operative",
+          "GMNotes": "",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CustomDeck": {
+            "3251": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blades-of-khaine/Art/Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blades-of-khaine/Art/Back-01.jpg",
+              "NumWidth": 2,
+              "NumHeight": 4,
+              "BackIsHidden": false,
+              "UniqueBack": true,
+              "Type": 0
+            }
+          },
+          "CardID": 325105
+        }
+      ]
+    },
+    {
+      "GUID": "8ac257",
+      "Name": "DeckCustom",
+      "Transform": {
+        "posX": -8.55,
+        "posY": 1.5,
+        "posZ": -2.2800000000000002,
+        "rotX": 0.0,
+        "rotY": 180.0,
+        "rotZ": 0.0,
+        "scaleX": 1.27,
+        "scaleY": 1.0,
+        "scaleZ": 1.27
+      },
+      "Nickname": "Blades of Khaine - Faction Rules",
+      "Description": "[FF793F]KILL TEAM[-]   /   3 cards   /   EN\nRight-click to search. Hold Alt to inspect.\nPress F to read double-sided cards.",
+      "GMNotes": "",
+      "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "ColorDiffuse": {
+        "r": 0.713235259,
+        "g": 0.713235259,
+        "b": 0.713235259
+      },
+      "Tags": [],
+      "LayoutGroupSortIndex": 0,
+      "Value": 0,
+      "Locked": false,
+      "Grid": true,
+      "Snap": true,
+      "IgnoreFoW": false,
+      "MeasureMovement": false,
+      "DragSelectable": true,
+      "Autoraise": true,
+      "Sticky": true,
+      "Tooltip": true,
+      "GridProjection": false,
+      "HideWhenFaceDown": true,
+      "Hands": false,
+      "SidewaysCard": false,
+      "CustomDeck": {
+        "3252": {
+          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blades-of-khaine/Art/Face-02.jpg",
+          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blades-of-khaine/Art/Back-02.jpg",
+          "NumWidth": 3,
+          "NumHeight": 2,
+          "BackIsHidden": false,
+          "UniqueBack": true,
+          "Type": 0
+        }
+      },
+      "DeckIDs": [
+        325200,
+        325201,
+        325202
+      ],
+      "ContainedObjects": [
+        {
+          "GUID": "8ac258",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0.0,
+            "posY": 1.5,
+            "posZ": 0.0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Blades of Khaine Kill Team",
+          "Description": "[FF793F]BLADES OF KHAINE[-]   /   Team Selection\n[FFAD79]F   /   Selection and archetypes on reverse[-]",
+          "GMNotes": "",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CustomDeck": {
+            "3252": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blades-of-khaine/Art/Face-02.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blades-of-khaine/Art/Back-02.jpg",
+              "NumWidth": 3,
+              "NumHeight": 2,
+              "BackIsHidden": false,
+              "UniqueBack": true,
+              "Type": 0
+            }
+          },
+          "CardID": 325200
+        },
+        {
+          "GUID": "8ac259",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0.0,
+            "posY": 1.5,
+            "posZ": 0.0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Aspect Techniques",
+          "Description": "[FF793F]BLADES OF KHAINE[-]   /   Faction Rule",
+          "GMNotes": "",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CustomDeck": {
+            "3252": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blades-of-khaine/Art/Face-02.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blades-of-khaine/Art/Back-02.jpg",
+              "NumWidth": 3,
+              "NumHeight": 2,
+              "BackIsHidden": false,
+              "UniqueBack": true,
+              "Type": 0
+            }
+          },
+          "CardID": 325201
+        },
+        {
+          "GUID": "8ac25a",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0.0,
+            "posY": 1.5,
+            "posZ": 0.0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Marker/Token Guide",
+          "Description": "[FF793F]BLADES OF KHAINE[-]   /   Reference",
+          "GMNotes": "",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CustomDeck": {
+            "3252": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blades-of-khaine/Art/Face-02.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blades-of-khaine/Art/Back-02.jpg",
+              "NumWidth": 3,
+              "NumHeight": 2,
+              "BackIsHidden": false,
+              "UniqueBack": true,
+              "Type": 0
+            }
+          },
+          "CardID": 325202
+        }
+      ]
+    },
+    {
+      "GUID": "8ac25b",
+      "Name": "DeckCustom",
+      "Transform": {
+        "posX": -2.35,
+        "posY": 1.5,
+        "posZ": 3.92,
+        "rotX": 0.0,
+        "rotY": 180.0,
+        "rotZ": 0.0,
+        "scaleX": 1.27,
+        "scaleY": 1.0,
+        "scaleZ": 1.27
+      },
+      "Nickname": "Blades of Khaine - Howling Banshee Techniques",
+      "Description": "[FF793F]KILL TEAM[-]   /   5 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
+      "GMNotes": "",
+      "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "ColorDiffuse": {
+        "r": 0.713235259,
+        "g": 0.713235259,
+        "b": 0.713235259
+      },
+      "Tags": [],
+      "LayoutGroupSortIndex": 0,
+      "Value": 0,
+      "Locked": false,
+      "Grid": true,
+      "Snap": true,
+      "IgnoreFoW": false,
+      "MeasureMovement": false,
+      "DragSelectable": true,
+      "Autoraise": true,
+      "Sticky": true,
+      "Tooltip": true,
+      "GridProjection": false,
+      "HideWhenFaceDown": true,
+      "Hands": false,
+      "SidewaysCard": false,
+      "CustomDeck": {
+        "3253": {
+          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blades-of-khaine/Art/Face-03.jpg",
+          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blades-of-khaine/Art/Back-03.jpg",
+          "NumWidth": 3,
+          "NumHeight": 2,
+          "BackIsHidden": true,
+          "UniqueBack": false,
+          "Type": 0
+        }
+      },
+      "DeckIDs": [
+        325300,
+        325301,
+        325302,
+        325303,
+        325304
+      ],
+      "ContainedObjects": [
+        {
+          "GUID": "8ac25c",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0.0,
+            "posY": 1.5,
+            "posZ": 0.0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "The Woe",
+          "Description": "[FF793F]BLADES OF KHAINE[-]   /   Howling Banshee Aspect Technique",
+          "GMNotes": "",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CustomDeck": {
+            "3253": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blades-of-khaine/Art/Face-03.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blades-of-khaine/Art/Back-03.jpg",
+              "NumWidth": 3,
+              "NumHeight": 2,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          },
+          "CardID": 325300
+        },
+        {
+          "GUID": "8ac25d",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0.0,
+            "posY": 1.5,
+            "posZ": 0.0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Rain of Tears",
+          "Description": "[FF793F]BLADES OF KHAINE[-]   /   Howling Banshee Aspect Technique",
+          "GMNotes": "",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CustomDeck": {
+            "3253": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blades-of-khaine/Art/Face-03.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blades-of-khaine/Art/Back-03.jpg",
+              "NumWidth": 3,
+              "NumHeight": 2,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          },
+          "CardID": 325301
+        },
+        {
+          "GUID": "8ac25e",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0.0,
+            "posY": 1.5,
+            "posZ": 0.0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Acrobatic",
+          "Description": "[FF793F]BLADES OF KHAINE[-]   /   Howling Banshee Aspect Technique",
+          "GMNotes": "",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CustomDeck": {
+            "3253": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blades-of-khaine/Art/Face-03.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blades-of-khaine/Art/Back-03.jpg",
+              "NumWidth": 3,
+              "NumHeight": 2,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          },
+          "CardID": 325302
+        },
+        {
+          "GUID": "8ac25f",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0.0,
+            "posY": 1.5,
+            "posZ": 0.0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Scream-That-Steals",
+          "Description": "[FF793F]BLADES OF KHAINE[-]   /   Howling Banshee Aspect Technique",
+          "GMNotes": "",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CustomDeck": {
+            "3253": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blades-of-khaine/Art/Face-03.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blades-of-khaine/Art/Back-03.jpg",
+              "NumWidth": 3,
+              "NumHeight": 2,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          },
+          "CardID": 325303
+        },
+        {
+          "GUID": "8ac260",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0.0,
+            "posY": 1.5,
+            "posZ": 0.0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Shriek-That-Kills",
+          "Description": "[FF793F]BLADES OF KHAINE[-]   /   Howling Banshee Aspect Technique",
+          "GMNotes": "",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CustomDeck": {
+            "3253": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blades-of-khaine/Art/Face-03.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blades-of-khaine/Art/Back-03.jpg",
+              "NumWidth": 3,
+              "NumHeight": 2,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          },
+          "CardID": 325304
+        }
+      ]
+    },
+    {
+      "GUID": "8ac261",
+      "Name": "DeckCustom",
+      "Transform": {
+        "posX": 3.1,
+        "posY": 1.5,
+        "posZ": 3.92,
+        "rotX": 0.0,
+        "rotY": 180.0,
+        "rotZ": 0.0,
+        "scaleX": 1.27,
+        "scaleY": 1.0,
+        "scaleZ": 1.27
+      },
+      "Nickname": "Blades of Khaine - Dire Avenger Techniques",
+      "Description": "[FF793F]KILL TEAM[-]   /   5 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
+      "GMNotes": "",
+      "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "ColorDiffuse": {
+        "r": 0.713235259,
+        "g": 0.713235259,
+        "b": 0.713235259
+      },
+      "Tags": [],
+      "LayoutGroupSortIndex": 0,
+      "Value": 0,
+      "Locked": false,
+      "Grid": true,
+      "Snap": true,
+      "IgnoreFoW": false,
+      "MeasureMovement": false,
+      "DragSelectable": true,
+      "Autoraise": true,
+      "Sticky": true,
+      "Tooltip": true,
+      "GridProjection": false,
+      "HideWhenFaceDown": true,
+      "Hands": false,
+      "SidewaysCard": false,
+      "CustomDeck": {
+        "3254": {
+          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blades-of-khaine/Art/Face-04.jpg",
+          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blades-of-khaine/Art/Back-04.jpg",
+          "NumWidth": 3,
+          "NumHeight": 2,
+          "BackIsHidden": true,
+          "UniqueBack": false,
+          "Type": 0
+        }
+      },
+      "DeckIDs": [
+        325400,
+        325401,
+        325402,
+        325403,
+        325404
+      ],
+      "ContainedObjects": [
+        {
+          "GUID": "8ac262",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0.0,
+            "posY": 1.5,
+            "posZ": 0.0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "The Slicing Hurricane",
+          "Description": "[FF793F]BLADES OF KHAINE[-]   /   Dire Avenger Aspect Technique",
+          "GMNotes": "",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CustomDeck": {
+            "3254": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blades-of-khaine/Art/Face-04.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blades-of-khaine/Art/Back-04.jpg",
+              "NumWidth": 3,
+              "NumHeight": 2,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          },
+          "CardID": 325400
+        },
+        {
+          "GUID": "8ac263",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0.0,
+            "posY": 1.5,
+            "posZ": 0.0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Death of a Thousand Blades",
+          "Description": "[FF793F]BLADES OF KHAINE[-]   /   Dire Avenger Aspect Technique",
+          "GMNotes": "",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CustomDeck": {
+            "3254": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blades-of-khaine/Art/Face-04.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blades-of-khaine/Art/Back-04.jpg",
+              "NumWidth": 3,
+              "NumHeight": 2,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          },
+          "CardID": 325401
+        },
+        {
+          "GUID": "8ac264",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0.0,
+            "posY": 1.5,
+            "posZ": 0.0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Vigilance of the Avenger",
+          "Description": "[FF793F]BLADES OF KHAINE[-]   /   Dire Avenger Aspect Technique",
+          "GMNotes": "",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CustomDeck": {
+            "3254": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blades-of-khaine/Art/Face-04.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blades-of-khaine/Art/Back-04.jpg",
+              "NumWidth": 3,
+              "NumHeight": 2,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          },
+          "CardID": 325402
+        },
+        {
+          "GUID": "8ac265",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0.0,
+            "posY": 1.5,
+            "posZ": 0.0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Unstinting, Immovable",
+          "Description": "[FF793F]BLADES OF KHAINE[-]   /   Dire Avenger Aspect Technique",
+          "GMNotes": "",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CustomDeck": {
+            "3254": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blades-of-khaine/Art/Face-04.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blades-of-khaine/Art/Back-04.jpg",
+              "NumWidth": 3,
+              "NumHeight": 2,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          },
+          "CardID": 325403
+        },
+        {
+          "GUID": "8ac266",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0.0,
+            "posY": 1.5,
+            "posZ": 0.0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Raging Heat of the Dying Flame",
+          "Description": "[FF793F]BLADES OF KHAINE[-]   /   Dire Avenger Aspect Technique",
+          "GMNotes": "",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CustomDeck": {
+            "3254": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blades-of-khaine/Art/Face-04.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blades-of-khaine/Art/Back-04.jpg",
+              "NumWidth": 3,
+              "NumHeight": 2,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          },
+          "CardID": 325404
+        }
+      ]
+    },
+    {
+      "GUID": "8ac267",
+      "Name": "DeckCustom",
+      "Transform": {
+        "posX": 8.55,
+        "posY": 1.5,
+        "posZ": 3.92,
+        "rotX": 0.0,
+        "rotY": 180.0,
+        "rotZ": 0.0,
+        "scaleX": 1.27,
+        "scaleY": 1.0,
+        "scaleZ": 1.27
+      },
+      "Nickname": "Blades of Khaine - Striking Scorpion Techniques",
+      "Description": "[FF793F]KILL TEAM[-]   /   5 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
+      "GMNotes": "",
+      "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "ColorDiffuse": {
+        "r": 0.713235259,
+        "g": 0.713235259,
+        "b": 0.713235259
+      },
+      "Tags": [],
+      "LayoutGroupSortIndex": 0,
+      "Value": 0,
+      "Locked": false,
+      "Grid": true,
+      "Snap": true,
+      "IgnoreFoW": false,
+      "MeasureMovement": false,
+      "DragSelectable": true,
+      "Autoraise": true,
+      "Sticky": true,
+      "Tooltip": true,
+      "GridProjection": false,
+      "HideWhenFaceDown": true,
+      "Hands": false,
+      "SidewaysCard": false,
+      "CustomDeck": {
+        "3255": {
+          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blades-of-khaine/Art/Face-05.jpg",
+          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blades-of-khaine/Art/Back-05.jpg",
+          "NumWidth": 3,
+          "NumHeight": 2,
+          "BackIsHidden": true,
+          "UniqueBack": false,
+          "Type": 0
+        }
+      },
+      "DeckIDs": [
+        325500,
+        325501,
+        325502,
+        325503,
+        325504
+      ],
+      "ContainedObjects": [
+        {
+          "GUID": "8ac268",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0.0,
+            "posY": 1.5,
+            "posZ": 0.0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Patient Stalk, Sudden Blow",
+          "Description": "[FF793F]BLADES OF KHAINE[-]   /   Striking Scorpion Aspect Technique",
+          "GMNotes": "",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CustomDeck": {
+            "3255": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blades-of-khaine/Art/Face-05.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blades-of-khaine/Art/Back-05.jpg",
+              "NumWidth": 3,
+              "NumHeight": 2,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          },
+          "CardID": 325500
+        },
+        {
+          "GUID": "8ac269",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0.0,
+            "posY": 1.5,
+            "posZ": 0.0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Strike and Fade",
+          "Description": "[FF793F]BLADES OF KHAINE[-]   /   Striking Scorpion Aspect Technique",
+          "GMNotes": "",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CustomDeck": {
+            "3255": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blades-of-khaine/Art/Face-05.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blades-of-khaine/Art/Back-05.jpg",
+              "NumWidth": 3,
+              "NumHeight": 2,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          },
+          "CardID": 325501
+        },
+        {
+          "GUID": "8ac26a",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0.0,
+            "posY": 1.5,
+            "posZ": 0.0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Scorpion's Eye",
+          "Description": "[FF793F]BLADES OF KHAINE[-]   /   Striking Scorpion Aspect Technique",
+          "GMNotes": "",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CustomDeck": {
+            "3255": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blades-of-khaine/Art/Face-05.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blades-of-khaine/Art/Back-05.jpg",
+              "NumWidth": 3,
+              "NumHeight": 2,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          },
+          "CardID": 325502
+        },
+        {
+          "GUID": "8ac26b",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0.0,
+            "posY": 1.5,
+            "posZ": 0.0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Merciless Strikes",
+          "Description": "[FF793F]BLADES OF KHAINE[-]   /   Striking Scorpion Aspect Technique",
+          "GMNotes": "",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CustomDeck": {
+            "3255": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blades-of-khaine/Art/Face-05.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blades-of-khaine/Art/Back-05.jpg",
+              "NumWidth": 3,
+              "NumHeight": 2,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          },
+          "CardID": 325503
+        },
+        {
+          "GUID": "8ac26c",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0.0,
+            "posY": 1.5,
+            "posZ": 0.0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "One with the Gloom",
+          "Description": "[FF793F]BLADES OF KHAINE[-]   /   Striking Scorpion Aspect Technique",
+          "GMNotes": "",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CustomDeck": {
+            "3255": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blades-of-khaine/Art/Face-05.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blades-of-khaine/Art/Back-05.jpg",
+              "NumWidth": 3,
+              "NumHeight": 2,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          },
+          "CardID": 325504
+        }
+      ]
+    },
+    {
+      "GUID": "8ac26d",
+      "Name": "DeckCustom",
+      "Transform": {
+        "posX": -2.35,
+        "posY": 1.5,
+        "posZ": -2.2800000000000002,
+        "rotX": 0.0,
+        "rotY": 180.0,
+        "rotZ": 0.0,
+        "scaleX": 1.27,
+        "scaleY": 1.0,
+        "scaleZ": 1.27
+      },
+      "Nickname": "Blades of Khaine - Strategy Ploys",
+      "Description": "[FF793F]KILL TEAM[-]   /   4 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
+      "GMNotes": "",
+      "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "ColorDiffuse": {
+        "r": 0.713235259,
+        "g": 0.713235259,
+        "b": 0.713235259
+      },
+      "Tags": [],
+      "LayoutGroupSortIndex": 0,
+      "Value": 0,
+      "Locked": false,
+      "Grid": true,
+      "Snap": true,
+      "IgnoreFoW": false,
+      "MeasureMovement": false,
+      "DragSelectable": true,
+      "Autoraise": true,
+      "Sticky": true,
+      "Tooltip": true,
+      "GridProjection": false,
+      "HideWhenFaceDown": true,
+      "Hands": false,
+      "SidewaysCard": false,
+      "CustomDeck": {
+        "3256": {
+          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blades-of-khaine/Art/Face-06.jpg",
+          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blades-of-khaine/Art/Back-06.jpg",
+          "NumWidth": 3,
+          "NumHeight": 2,
+          "BackIsHidden": true,
+          "UniqueBack": false,
+          "Type": 0
+        }
+      },
+      "DeckIDs": [
+        325600,
+        325601,
+        325602,
+        325603
+      ],
+      "ContainedObjects": [
+        {
+          "GUID": "8ac26e",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0.0,
+            "posY": 1.5,
+            "posZ": 0.0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Forewarned",
+          "Description": "[FF793F]BLADES OF KHAINE[-]   /   Strategy Ploy",
+          "GMNotes": "",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CustomDeck": {
+            "3256": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blades-of-khaine/Art/Face-06.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blades-of-khaine/Art/Back-06.jpg",
+              "NumWidth": 3,
+              "NumHeight": 2,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          },
+          "CardID": 325600
+        },
+        {
+          "GUID": "8ac26f",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0.0,
+            "posY": 1.5,
+            "posZ": 0.0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Ruthless Poise",
+          "Description": "[FF793F]BLADES OF KHAINE[-]   /   Strategy Ploy",
+          "GMNotes": "",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CustomDeck": {
+            "3256": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blades-of-khaine/Art/Face-06.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blades-of-khaine/Art/Back-06.jpg",
+              "NumWidth": 3,
+              "NumHeight": 2,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          },
+          "CardID": 325601
+        },
+        {
+          "GUID": "8ac270",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0.0,
+            "posY": 1.5,
+            "posZ": 0.0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Khaine's Vengeance",
+          "Description": "[FF793F]BLADES OF KHAINE[-]   /   Strategy Ploy",
+          "GMNotes": "",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CustomDeck": {
+            "3256": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blades-of-khaine/Art/Face-06.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blades-of-khaine/Art/Back-06.jpg",
+              "NumWidth": 3,
+              "NumHeight": 2,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          },
+          "CardID": 325602
+        },
+        {
+          "GUID": "8ac271",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0.0,
+            "posY": 1.5,
+            "posZ": 0.0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Dance of Death",
+          "Description": "[FF793F]BLADES OF KHAINE[-]   /   Strategy Ploy",
+          "GMNotes": "",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CustomDeck": {
+            "3256": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blades-of-khaine/Art/Face-06.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blades-of-khaine/Art/Back-06.jpg",
+              "NumWidth": 3,
+              "NumHeight": 2,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          },
+          "CardID": 325603
+        }
+      ]
+    },
+    {
+      "GUID": "8ac272",
+      "Name": "DeckCustom",
+      "Transform": {
+        "posX": 3.1,
+        "posY": 1.5,
+        "posZ": -2.2800000000000002,
+        "rotX": 0.0,
+        "rotY": 180.0,
+        "rotZ": 0.0,
+        "scaleX": 1.27,
+        "scaleY": 1.0,
+        "scaleZ": 1.27
+      },
+      "Nickname": "Blades of Khaine - Firefight Ploys",
+      "Description": "[FF793F]KILL TEAM[-]   /   4 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
+      "GMNotes": "",
+      "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "ColorDiffuse": {
+        "r": 0.713235259,
+        "g": 0.713235259,
+        "b": 0.713235259
+      },
+      "Tags": [],
+      "LayoutGroupSortIndex": 0,
+      "Value": 0,
+      "Locked": false,
+      "Grid": true,
+      "Snap": true,
+      "IgnoreFoW": false,
+      "MeasureMovement": false,
+      "DragSelectable": true,
+      "Autoraise": true,
+      "Sticky": true,
+      "Tooltip": true,
+      "GridProjection": false,
+      "HideWhenFaceDown": true,
+      "Hands": false,
+      "SidewaysCard": false,
+      "CustomDeck": {
+        "3257": {
+          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blades-of-khaine/Art/Face-07.jpg",
+          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blades-of-khaine/Art/Back-07.jpg",
+          "NumWidth": 3,
+          "NumHeight": 2,
+          "BackIsHidden": true,
+          "UniqueBack": false,
+          "Type": 0
+        }
+      },
+      "DeckIDs": [
+        325700,
+        325701,
+        325702,
+        325703
+      ],
+      "ContainedObjects": [
+        {
+          "GUID": "8ac273",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0.0,
+            "posY": 1.5,
+            "posZ": 0.0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Bladewind",
+          "Description": "[FF793F]BLADES OF KHAINE[-]   /   Firefight Ploy",
+          "GMNotes": "",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CustomDeck": {
+            "3257": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blades-of-khaine/Art/Face-07.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blades-of-khaine/Art/Back-07.jpg",
+              "NumWidth": 3,
+              "NumHeight": 2,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          },
+          "CardID": 325700
+        },
+        {
+          "GUID": "8ac274",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0.0,
+            "posY": 1.5,
+            "posZ": 0.0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Starfall",
+          "Description": "[FF793F]BLADES OF KHAINE[-]   /   Firefight Ploy",
+          "GMNotes": "",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CustomDeck": {
+            "3257": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blades-of-khaine/Art/Face-07.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blades-of-khaine/Art/Back-07.jpg",
+              "NumWidth": 3,
+              "NumHeight": 2,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          },
+          "CardID": 325701
+        },
+        {
+          "GUID": "8ac275",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0.0,
+            "posY": 1.5,
+            "posZ": 0.0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Fading Light",
+          "Description": "[FF793F]BLADES OF KHAINE[-]   /   Firefight Ploy",
+          "GMNotes": "",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CustomDeck": {
+            "3257": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blades-of-khaine/Art/Face-07.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blades-of-khaine/Art/Back-07.jpg",
+              "NumWidth": 3,
+              "NumHeight": 2,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          },
+          "CardID": 325702
+        },
+        {
+          "GUID": "8ac276",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0.0,
+            "posY": 1.5,
+            "posZ": 0.0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Contempt",
+          "Description": "[FF793F]BLADES OF KHAINE[-]   /   Firefight Ploy",
+          "GMNotes": "",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CustomDeck": {
+            "3257": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blades-of-khaine/Art/Face-07.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blades-of-khaine/Art/Back-07.jpg",
+              "NumWidth": 3,
+              "NumHeight": 2,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          },
+          "CardID": 325703
+        }
+      ]
+    },
+    {
+      "GUID": "8ac277",
+      "Name": "DeckCustom",
+      "Transform": {
+        "posX": 8.55,
+        "posY": 1.5,
+        "posZ": -2.2800000000000002,
+        "rotX": 0.0,
+        "rotY": 180.0,
+        "rotZ": 0.0,
+        "scaleX": 1.27,
+        "scaleY": 1.0,
+        "scaleZ": 1.27
+      },
+      "Nickname": "Blades of Khaine - Faction Equipment",
+      "Description": "[FF793F]KILL TEAM[-]   /   4 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
+      "GMNotes": "",
+      "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "ColorDiffuse": {
+        "r": 0.713235259,
+        "g": 0.713235259,
+        "b": 0.713235259
+      },
+      "Tags": [],
+      "LayoutGroupSortIndex": 0,
+      "Value": 0,
+      "Locked": false,
+      "Grid": true,
+      "Snap": true,
+      "IgnoreFoW": false,
+      "MeasureMovement": false,
+      "DragSelectable": true,
+      "Autoraise": true,
+      "Sticky": true,
+      "Tooltip": true,
+      "GridProjection": false,
+      "HideWhenFaceDown": true,
+      "Hands": false,
+      "SidewaysCard": false,
+      "CustomDeck": {
+        "3258": {
+          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blades-of-khaine/Art/Face-08.jpg",
+          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blades-of-khaine/Art/Back-08.jpg",
+          "NumWidth": 3,
+          "NumHeight": 2,
+          "BackIsHidden": true,
+          "UniqueBack": false,
+          "Type": 0
+        }
+      },
+      "DeckIDs": [
+        325800,
+        325801,
+        325802,
+        325803
+      ],
+      "ContainedObjects": [
+        {
+          "GUID": "8ac278",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0.0,
+            "posY": 1.5,
+            "posZ": 0.0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Rune of Prophecy",
+          "Description": "[FF793F]BLADES OF KHAINE[-]   /   Faction Equipment",
+          "GMNotes": "",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CustomDeck": {
+            "3258": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blades-of-khaine/Art/Face-08.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blades-of-khaine/Art/Back-08.jpg",
+              "NumWidth": 3,
+              "NumHeight": 2,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          },
+          "CardID": 325800
+        },
+        {
+          "GUID": "8ac279",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0.0,
+            "posY": 1.5,
+            "posZ": 0.0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Rune of Shielding",
+          "Description": "[FF793F]BLADES OF KHAINE[-]   /   Faction Equipment",
+          "GMNotes": "",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CustomDeck": {
+            "3258": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blades-of-khaine/Art/Face-08.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blades-of-khaine/Art/Back-08.jpg",
+              "NumWidth": 3,
+              "NumHeight": 2,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          },
+          "CardID": 325801
+        },
+        {
+          "GUID": "8ac27a",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0.0,
+            "posY": 1.5,
+            "posZ": 0.0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Rune of Foresight",
+          "Description": "[FF793F]BLADES OF KHAINE[-]   /   Faction Equipment",
+          "GMNotes": "",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CustomDeck": {
+            "3258": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blades-of-khaine/Art/Face-08.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blades-of-khaine/Art/Back-08.jpg",
+              "NumWidth": 3,
+              "NumHeight": 2,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          },
+          "CardID": 325802
+        },
+        {
+          "GUID": "8ac27b",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0.0,
+            "posY": 1.5,
+            "posZ": 0.0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Wraithbone Talisman",
+          "Description": "[FF793F]BLADES OF KHAINE[-]   /   Faction Equipment",
+          "GMNotes": "",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CustomDeck": {
+            "3258": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blades-of-khaine/Art/Face-08.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blades-of-khaine/Art/Back-08.jpg",
+              "NumWidth": 3,
+              "NumHeight": 2,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          },
+          "CardID": 325803
+        }
+      ]
+    },
+    {
+      "GUID": "8ac201",
+      "Name": "Custom_Token",
+      "Transform": {
+        "posX": -1.36,
+        "posY": 1.5,
+        "posZ": -5.98,
+        "rotX": 0.0,
+        "rotY": 180.0,
+        "rotZ": 0.0,
+        "scaleX": 0.206,
+        "scaleY": 1.0,
+        "scaleZ": 0.206
+      },
+      "Nickname": "Wraithbone Talisman",
+      "Description": "Once per turning point. Reset at the start of the next turning point.\n[9DE7D8]1  Ready    2  Used[-]",
+      "GMNotes": "",
+      "ColorDiffuse": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0
+      },
+      "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "LayoutGroupSortIndex": 0,
+      "Value": 0,
+      "Tags": [],
+      "Locked": false,
+      "Grid": false,
+      "Snap": false,
+      "IgnoreFoW": false,
+      "MeasureMovement": false,
+      "DragSelectable": true,
+      "Autoraise": true,
+      "Sticky": false,
+      "Tooltip": true,
+      "GridProjection": false,
+      "HideWhenFaceDown": false,
+      "Hands": false,
+      "CustomImage": {
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blades-of-khaine/Tokens/Art/wraithbone-talisman.png",
+        "ImageSecondaryURL": "",
+        "ImageScalar": 1.0,
+        "WidthScale": 0.0,
+        "CustomToken": {
+          "Thickness": 0.085,
+          "MergeDistancePixels": 4.0,
+          "StandUp": false,
+          "Stackable": false
+        }
+      },
+      "States": {
+        "2": {
+          "GUID": "8ac202",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": -1.36,
+            "posY": 1.5,
+            "posZ": -5.98,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 0.206,
+            "scaleY": 1.0,
+            "scaleZ": 0.206
+          },
+          "Nickname": "Wraithbone Talisman - Used",
+          "Description": "Once per turning point. Reset at the start of the next turning point.\n[9DE7D8]1  Ready    2  Used[-]",
+          "GMNotes": "",
+          "ColorDiffuse": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0
+          },
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Tags": [],
+          "Locked": false,
+          "Grid": false,
+          "Snap": false,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": false,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": false,
+          "Hands": false,
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blades-of-khaine/Tokens/Art/wraithbone-talisman-used.png",
+            "ImageSecondaryURL": "",
+            "ImageScalar": 1.0,
+            "WidthScale": 0.0,
+            "CustomToken": {
+              "Thickness": 0.085,
+              "MergeDistancePixels": 4.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "GUID": "8ac205",
+      "Name": "Custom_Token",
+      "Transform": {
+        "posX": 0.0,
+        "posY": 1.5,
+        "posZ": -5.98,
+        "rotX": 0.0,
+        "rotY": 180.0,
+        "rotZ": 0.0,
+        "scaleX": 0.206,
+        "scaleY": 1.0,
+        "scaleZ": 0.206
+      },
+      "Nickname": "Rune of Shielding",
+      "Description": "Once per battle. Mark used after ignoring normal damage.\n[9DE7D8]1  Ready    2  Used[-]",
+      "GMNotes": "",
+      "ColorDiffuse": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0
+      },
+      "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "LayoutGroupSortIndex": 0,
+      "Value": 0,
+      "Tags": [],
+      "Locked": false,
+      "Grid": false,
+      "Snap": false,
+      "IgnoreFoW": false,
+      "MeasureMovement": false,
+      "DragSelectable": true,
+      "Autoraise": true,
+      "Sticky": false,
+      "Tooltip": true,
+      "GridProjection": false,
+      "HideWhenFaceDown": false,
+      "Hands": false,
+      "CustomImage": {
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blades-of-khaine/Tokens/Art/rune-of-shielding.png",
+        "ImageSecondaryURL": "",
+        "ImageScalar": 1.0,
+        "WidthScale": 0.0,
+        "CustomToken": {
+          "Thickness": 0.085,
+          "MergeDistancePixels": 4.0,
+          "StandUp": false,
+          "Stackable": false
+        }
+      },
+      "States": {
+        "2": {
+          "GUID": "8ac206",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": 0.0,
+            "posY": 1.5,
+            "posZ": -5.98,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 0.206,
+            "scaleY": 1.0,
+            "scaleZ": 0.206
+          },
+          "Nickname": "Rune of Shielding - Used",
+          "Description": "Once per battle. Mark used after ignoring normal damage.\n[9DE7D8]1  Ready    2  Used[-]",
+          "GMNotes": "",
+          "ColorDiffuse": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0
+          },
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Tags": [],
+          "Locked": false,
+          "Grid": false,
+          "Snap": false,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": false,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": false,
+          "Hands": false,
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blades-of-khaine/Tokens/Art/rune-of-shielding-used.png",
+            "ImageSecondaryURL": "",
+            "ImageScalar": 1.0,
+            "WidthScale": 0.0,
+            "CustomToken": {
+              "Thickness": 0.085,
+              "MergeDistancePixels": 4.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "GUID": "8ac209",
+      "Name": "Custom_Token",
+      "Transform": {
+        "posX": 1.36,
+        "posY": 1.5,
+        "posZ": -5.98,
+        "rotX": 0.0,
+        "rotY": 180.0,
+        "rotZ": 0.0,
+        "scaleX": 0.206,
+        "scaleY": 1.0,
+        "scaleZ": 0.206
+      },
+      "Nickname": "Rune of Prophecy",
+      "Description": "Once per battle. Mark used after modifying the initiative roll.\n[9DE7D8]1  Ready    2  Used[-]",
+      "GMNotes": "",
+      "ColorDiffuse": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0
+      },
+      "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "LayoutGroupSortIndex": 0,
+      "Value": 0,
+      "Tags": [],
+      "Locked": false,
+      "Grid": false,
+      "Snap": false,
+      "IgnoreFoW": false,
+      "MeasureMovement": false,
+      "DragSelectable": true,
+      "Autoraise": true,
+      "Sticky": false,
+      "Tooltip": true,
+      "GridProjection": false,
+      "HideWhenFaceDown": false,
+      "Hands": false,
+      "CustomImage": {
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blades-of-khaine/Tokens/Art/rune-of-prophecy.png",
+        "ImageSecondaryURL": "",
+        "ImageScalar": 1.0,
+        "WidthScale": 0.0,
+        "CustomToken": {
+          "Thickness": 0.085,
+          "MergeDistancePixels": 4.0,
+          "StandUp": false,
+          "Stackable": false
+        }
+      },
+      "States": {
+        "2": {
+          "GUID": "8ac20a",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": 1.36,
+            "posY": 1.5,
+            "posZ": -5.98,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 0.206,
+            "scaleY": 1.0,
+            "scaleZ": 0.206
+          },
+          "Nickname": "Rune of Prophecy - Used",
+          "Description": "Once per battle. Mark used after modifying the initiative roll.\n[9DE7D8]1  Ready    2  Used[-]",
+          "GMNotes": "",
+          "ColorDiffuse": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0
+          },
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Tags": [],
+          "Locked": false,
+          "Grid": false,
+          "Snap": false,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": false,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": false,
+          "Hands": false,
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blades-of-khaine/Tokens/Art/rune-of-prophecy-used.png",
+            "ImageSecondaryURL": "",
+            "ImageScalar": 1.0,
+            "WidthScale": 0.0,
+            "CustomToken": {
+              "Thickness": 0.085,
+              "MergeDistancePixels": 4.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        }
+      }
+    }
+  ]
+}

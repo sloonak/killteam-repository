@@ -14,6 +14,22 @@ Download the JSON object and matching PNG thumbnail for the team you want. Save 
 
 In **Objects → Saved Objects**, select your team and place it on the table. The host needs the saved object. Other players load the images directly from `raw.githubusercontent.com`. Right-click a deck and choose **Search** to find a card by name. Hold **Alt** to inspect a card and press **F** to flip it.
 
+## Tokens
+
+Use **Tokens** if the cards are already on the table. Use **Cards and Tokens** for the complete layout. Save a matching pair of files as described above.
+
+| Team | Pieces | Tokens | Cards and tokens |
+| --- | ---: | --- | --- |
+| [Legion of the Damned](legion-of-the-damned/Tokens/) | 12 | [JSON](https://raw.githubusercontent.com/sloonak/killteam-repository/main/legion-of-the-damned/Tokens/Legion%20of%20the%20Damned%20-%20Tokens.json) · [PNG](https://raw.githubusercontent.com/sloonak/killteam-repository/main/legion-of-the-damned/Tokens/Legion%20of%20the%20Damned%20-%20Tokens.png) | [JSON](https://raw.githubusercontent.com/sloonak/killteam-repository/main/legion-of-the-damned/Tokens/Legion%20of%20the%20Damned%20-%20Cards%20and%20Tokens.json) · [PNG](https://raw.githubusercontent.com/sloonak/killteam-repository/main/legion-of-the-damned/Tokens/Legion%20of%20the%20Damned%20-%20Cards%20and%20Tokens.png) |
+| [Blades of Khaine](blades-of-khaine/Tokens/) | 3 | [JSON](https://raw.githubusercontent.com/sloonak/killteam-repository/main/blades-of-khaine/Tokens/Blades%20of%20Khaine%20-%20Tokens.json) · [PNG](https://raw.githubusercontent.com/sloonak/killteam-repository/main/blades-of-khaine/Tokens/Blades%20of%20Khaine%20-%20Tokens.png) | [JSON](https://raw.githubusercontent.com/sloonak/killteam-repository/main/blades-of-khaine/Tokens/Blades%20of%20Khaine%20-%20Cards%20and%20Tokens.json) · [PNG](https://raw.githubusercontent.com/sloonak/killteam-repository/main/blades-of-khaine/Tokens/Blades%20of%20Khaine%20-%20Cards%20and%20Tokens.png) |
+
+- **Legion of the Damned** includes two Manifestation markers, four Malice points and one each of Iron Halo, Vexilla Mortis, Gheist Shells, Imperial Tarot Scryer, Ghostly Flames and Seals of Execration.
+- **Blades of Khaine** includes Wraithbone Talisman, Rune of Shielding and Rune of Prophecy.
+
+Hover over an ability or equipment token. Press **1** for ready or **2** for used. Imperial Tarot Scryer has three states instead. Press **1** for ready, **2** for 1 CP gained, or **3** for used. Manifestation markers and Malice points are individual pieces you can move on and off the board.
+
+The icons follow the marker guides in the English team rules. The extra states are play aids. Reset them manually. The number of copies and the scale are setup choices.
+
 ## Blades of Khaine
 
 The [eight decks](blades-of-khaine/) include 6 operatives, 3 faction reference cards, 4 strategy ploys, 4 firefight ploys and 4 pieces of faction equipment. Howling Banshee, Dire Avenger and Striking Scorpion each have a separate deck of 5 aspect techniques.
