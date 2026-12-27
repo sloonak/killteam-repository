@@ -1,6 +1,32 @@
-# Deathwatch for Tabletop Simulator
+# Kill Team for Tabletop Simulator
 
-An unofficial set of 27 English Kill Team reference cards in five decks.
+English reference cards for multiplayer games. Each saved object contains one team's complete set of decks. Universal equipment is excluded.
+
+| Team | Cards | Decks | Files |
+| --- | ---: | ---: | --- |
+| Deathwatch | 27 | 5 | [Object](https://raw.githubusercontent.com/sloonak/killteam-repository/main/Deathwatch%20-%20PDF%20Online%20EN.json) · [Thumbnail](https://raw.githubusercontent.com/sloonak/killteam-repository/main/Deathwatch%20-%20PDF%20Online%20EN.png) |
+| Blades of Khaine | 36 | 8 | [Object](https://raw.githubusercontent.com/sloonak/killteam-repository/main/blades-of-khaine/Blades%20of%20Khaine%20-%20PDF%20Online%20EN.json) · [Thumbnail](https://raw.githubusercontent.com/sloonak/killteam-repository/main/blades-of-khaine/Blades%20of%20Khaine%20-%20PDF%20Online%20EN.png) |
+| Legion of the Damned | 21 | 5 | [Object](https://raw.githubusercontent.com/sloonak/killteam-repository/main/legion-of-the-damned/Legion%20of%20the%20Damned%20-%20PDF%20Online%20EN.json) · [Thumbnail](https://raw.githubusercontent.com/sloonak/killteam-repository/main/legion-of-the-damned/Legion%20of%20the%20Damned%20-%20PDF%20Online%20EN.png) |
+
+## Play online
+
+Download the JSON object and matching PNG thumbnail for the team you want. Save both with the same base name in Tabletop Simulator’s `Saves/Saved Objects` folder. You can also download the [repository ZIP](https://github.com/sloonak/killteam-repository/archive/refs/heads/main.zip) and copy out just the JSON and PNG pairs.
+
+In **Objects → Saved Objects**, select your team and place it on the table. The host needs the saved object. Other players load the images directly from `raw.githubusercontent.com`. Right-click a deck and choose **Search** to find a card by name. Hold **Alt** to inspect a card and press **F** to flip it.
+
+## Blades of Khaine
+
+The [eight decks](blades-of-khaine/) include 6 operatives, 3 faction reference cards, 4 strategy ploys, 4 firefight ploys and 4 pieces of faction equipment. Howling Banshee, Dire Avenger and Striking Scorpion each have a separate deck of 5 aspect techniques.
+
+Flip **Dire Avenger Exarch** for its abilities and **Blades of Khaine Kill Team** for the rest of the selection rules and archetypes. The printed sides come from pages 1–10 of the English team rules.
+
+## Legion of the Damned
+
+The [five decks](legion-of-the-damned/) include 5 operatives, 4 faction reference cards, 4 strategy ploys, 4 firefight ploys and 4 pieces of faction equipment.
+
+Flip **Arrive in Time of Need** for the reserve rules and **Pyromortis** for the level table. The printed sides come from pages 1–7 of the English team rules.
+
+## Deathwatch
 
 | Deck | Cards | Texture grid |
 | --- | ---: | --- |
@@ -10,12 +36,8 @@ An unofficial set of 27 English Kill Team reference cards in five decks.
 | 04 · Firefight ploys | 4 | 3 × 2 |
 | 05 · Faction equipment | 4 | 3 × 2 |
 
-## Play online
+Deathwatch uses the original [Art](Art/) folder. Its card faces come from pages 1–7 of the English team rules.
 
-Download the [saved object](https://raw.githubusercontent.com/sloonak/killteam-repository/main/Deathwatch%20-%20PDF%20Online%20EN.json) and its [thumbnail](https://raw.githubusercontent.com/sloonak/killteam-repository/main/Deathwatch%20-%20PDF%20Online%20EN.png). Put both files in the Tabletop Simulator `Saves/Saved Objects` folder. In the game, choose **Objects → Saved Objects → Deathwatch - PDF Online EN** and place the five decks on the table.
+---
 
-The host needs the saved object. Other players load the images directly from this repository. Everyone needs access to `raw.githubusercontent.com`. Right-click a deck and choose **Search** to find a card by name. Hold **Alt** to inspect a card.
-
-The [Art](Art/) folder contains one face sheet and one shared back per deck. The extra cells on each sheet are reserved for the back. Universal equipment is excluded.
-
-Card faces come from the English Deathwatch team rules, pages 1–7. Card backs were prepared separately for this set. Warhammer, Kill Team and the original artwork and rules belong to Games Workshop. This project is unaffiliated with Games Workshop.
+Decorative backs were prepared separately for these sets. Warhammer, Kill Team and the original artwork and rules belong to Games Workshop. This project is unaffiliated with Games Workshop.
