@@ -1,0 +1,971 @@
+{
+  "SaveName": "",
+  "Date": "",
+  "VersionNumber": "",
+  "GameMode": "",
+  "GameType": "",
+  "GameComplexity": "",
+  "Tags": [],
+  "Gravity": 0.5,
+  "PlayArea": 0.5,
+  "Table": "",
+  "Sky": "",
+  "Note": "",
+  "TabStates": {},
+  "LuaScript": "",
+  "LuaScriptState": "",
+  "XmlUI": "",
+  "ObjectStates": [
+    {
+      "GUID": "d7b101",
+      "Name": "Custom_Token",
+      "Transform": {
+        "posX": -2.04,
+        "posY": 1.5,
+        "posZ": 0.695,
+        "rotX": 0.0,
+        "rotY": 180.0,
+        "rotZ": 0.0,
+        "scaleX": 0.206,
+        "scaleY": 1.0,
+        "scaleZ": 0.206
+      },
+      "Nickname": "Ammunition Reserve",
+      "Description": "Once per battle. Two Shoot actions in one turning point can use Special Issue Ammunition. Choose different weapon rules.\n[FFAD79]1  Ready    2  Used[-]",
+      "GMNotes": "",
+      "ColorDiffuse": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0
+      },
+      "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "LayoutGroupSortIndex": 0,
+      "Value": 0,
+      "Tags": [],
+      "Locked": false,
+      "Grid": false,
+      "Snap": false,
+      "IgnoreFoW": false,
+      "MeasureMovement": false,
+      "DragSelectable": true,
+      "Autoraise": true,
+      "Sticky": false,
+      "Tooltip": true,
+      "GridProjection": false,
+      "HideWhenFaceDown": false,
+      "Hands": false,
+      "CustomImage": {
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/deathwatch/Tokens/Art/ammunition-reserve.png",
+        "ImageSecondaryURL": "",
+        "ImageScalar": 1.0,
+        "WidthScale": 0.0,
+        "CustomToken": {
+          "Thickness": 0.085,
+          "MergeDistancePixels": 4.0,
+          "StandUp": false,
+          "Stackable": false
+        }
+      },
+      "States": {
+        "2": {
+          "GUID": "d7b102",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": -2.04,
+            "posY": 1.5,
+            "posZ": 0.695,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 0.206,
+            "scaleY": 1.0,
+            "scaleZ": 0.206
+          },
+          "Nickname": "Ammunition Reserve - Used",
+          "Description": "Once per battle. Two Shoot actions in one turning point can use Special Issue Ammunition. Choose different weapon rules.\n[FFAD79]1  Ready    2  Used[-]",
+          "GMNotes": "",
+          "ColorDiffuse": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0
+          },
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Tags": [],
+          "Locked": false,
+          "Grid": false,
+          "Snap": false,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": false,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": false,
+          "Hands": false,
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/deathwatch/Tokens/Art/ammunition-reserve-used.png",
+            "ImageSecondaryURL": "",
+            "ImageScalar": 1.0,
+            "WidthScale": 0.0,
+            "CustomToken": {
+              "Thickness": 0.085,
+              "MergeDistancePixels": 4.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "GUID": "d7b105",
+      "Name": "Custom_Token",
+      "Transform": {
+        "posX": -0.68,
+        "posY": 1.5,
+        "posZ": 0.695,
+        "rotX": 0.0,
+        "rotY": 180.0,
+        "rotZ": 0.0,
+        "scaleX": 0.206,
+        "scaleY": 1.0,
+        "scaleZ": 0.206
+      },
+      "Nickname": "Digital Weapons",
+      "Description": "Once per turning point. Use at the start of the Roll Attack Dice step of a Fight action.\n[FFAD79]1  Ready    2  Used[-]",
+      "GMNotes": "",
+      "ColorDiffuse": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0
+      },
+      "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "LayoutGroupSortIndex": 0,
+      "Value": 0,
+      "Tags": [],
+      "Locked": false,
+      "Grid": false,
+      "Snap": false,
+      "IgnoreFoW": false,
+      "MeasureMovement": false,
+      "DragSelectable": true,
+      "Autoraise": true,
+      "Sticky": false,
+      "Tooltip": true,
+      "GridProjection": false,
+      "HideWhenFaceDown": false,
+      "Hands": false,
+      "CustomImage": {
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/deathwatch/Tokens/Art/digital-weapons.png",
+        "ImageSecondaryURL": "",
+        "ImageScalar": 1.0,
+        "WidthScale": 0.0,
+        "CustomToken": {
+          "Thickness": 0.085,
+          "MergeDistancePixels": 4.0,
+          "StandUp": false,
+          "Stackable": false
+        }
+      },
+      "States": {
+        "2": {
+          "GUID": "d7b106",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": -0.68,
+            "posY": 1.5,
+            "posZ": 0.695,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 0.206,
+            "scaleY": 1.0,
+            "scaleZ": 0.206
+          },
+          "Nickname": "Digital Weapons - Used",
+          "Description": "Once per turning point. Use at the start of the Roll Attack Dice step of a Fight action.\n[FFAD79]1  Ready    2  Used[-]",
+          "GMNotes": "",
+          "ColorDiffuse": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0
+          },
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Tags": [],
+          "Locked": false,
+          "Grid": false,
+          "Snap": false,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": false,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": false,
+          "Hands": false,
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/deathwatch/Tokens/Art/digital-weapons-used.png",
+            "ImageSecondaryURL": "",
+            "ImageScalar": 1.0,
+            "WidthScale": 0.0,
+            "CustomToken": {
+              "Thickness": 0.085,
+              "MergeDistancePixels": 4.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "GUID": "d7b109",
+      "Name": "Custom_Token",
+      "Transform": {
+        "posX": 0.68,
+        "posY": 1.5,
+        "posZ": 0.695,
+        "rotX": 0.0,
+        "rotY": 180.0,
+        "rotZ": 0.0,
+        "scaleX": 0.206,
+        "scaleY": 1.0,
+        "scaleZ": 0.206
+      },
+      "Nickname": "Scrutavore Servo-Thrall",
+      "Description": "Once per turning point. If your opponent wins the required roll-off, mark this equipment lost for the rest of the battle.\n[FFAD79]1  Ready    2  Used this TP    3  Lost[-]",
+      "GMNotes": "",
+      "ColorDiffuse": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0
+      },
+      "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "LayoutGroupSortIndex": 0,
+      "Value": 0,
+      "Tags": [],
+      "Locked": false,
+      "Grid": false,
+      "Snap": false,
+      "IgnoreFoW": false,
+      "MeasureMovement": false,
+      "DragSelectable": true,
+      "Autoraise": true,
+      "Sticky": false,
+      "Tooltip": true,
+      "GridProjection": false,
+      "HideWhenFaceDown": false,
+      "Hands": false,
+      "CustomImage": {
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/deathwatch/Tokens/Art/scrutavore-servo-thrall.png",
+        "ImageSecondaryURL": "",
+        "ImageScalar": 1.0,
+        "WidthScale": 0.0,
+        "CustomToken": {
+          "Thickness": 0.085,
+          "MergeDistancePixels": 4.0,
+          "StandUp": false,
+          "Stackable": false
+        }
+      },
+      "States": {
+        "2": {
+          "GUID": "d7b10a",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": 0.68,
+            "posY": 1.5,
+            "posZ": 0.695,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 0.206,
+            "scaleY": 1.0,
+            "scaleZ": 0.206
+          },
+          "Nickname": "Scrutavore Servo-Thrall - Used",
+          "Description": "Once per turning point. If your opponent wins the required roll-off, mark this equipment lost for the rest of the battle.\n[FFAD79]1  Ready    2  Used this TP    3  Lost[-]",
+          "GMNotes": "",
+          "ColorDiffuse": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0
+          },
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Tags": [],
+          "Locked": false,
+          "Grid": false,
+          "Snap": false,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": false,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": false,
+          "Hands": false,
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/deathwatch/Tokens/Art/scrutavore-servo-thrall-used.png",
+            "ImageSecondaryURL": "",
+            "ImageScalar": 1.0,
+            "WidthScale": 0.0,
+            "CustomToken": {
+              "Thickness": 0.085,
+              "MergeDistancePixels": 4.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        },
+        "3": {
+          "GUID": "d7b10b",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": 0.68,
+            "posY": 1.5,
+            "posZ": 0.695,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 0.206,
+            "scaleY": 1.0,
+            "scaleZ": 0.206
+          },
+          "Nickname": "Scrutavore Servo-Thrall - Lost",
+          "Description": "Once per turning point. If your opponent wins the required roll-off, mark this equipment lost for the rest of the battle.\n[FFAD79]1  Ready    2  Used this TP    3  Lost[-]",
+          "GMNotes": "",
+          "ColorDiffuse": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0
+          },
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Tags": [],
+          "Locked": false,
+          "Grid": false,
+          "Snap": false,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": false,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": false,
+          "Hands": false,
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/deathwatch/Tokens/Art/scrutavore-servo-thrall-lost.png",
+            "ImageSecondaryURL": "",
+            "ImageScalar": 1.0,
+            "WidthScale": 0.0,
+            "CustomToken": {
+              "Thickness": 0.085,
+              "MergeDistancePixels": 4.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "GUID": "d7b10d",
+      "Name": "Custom_Token",
+      "Transform": {
+        "posX": 2.04,
+        "posY": 1.5,
+        "posZ": 0.695,
+        "rotX": 0.0,
+        "rotY": 180.0,
+        "rotZ": 0.0,
+        "scaleX": 0.206,
+        "scaleY": 1.0,
+        "scaleZ": 0.206
+      },
+      "Nickname": "Vigilant Marksman",
+      "Description": "Marksman Veteran. In close quarters, track the extra Guard once per turning point. It rules out counteracting that turning point.\n[FFAD79]1  Ready    2  Used[-]",
+      "GMNotes": "",
+      "ColorDiffuse": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0
+      },
+      "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "LayoutGroupSortIndex": 0,
+      "Value": 0,
+      "Tags": [],
+      "Locked": false,
+      "Grid": false,
+      "Snap": false,
+      "IgnoreFoW": false,
+      "MeasureMovement": false,
+      "DragSelectable": true,
+      "Autoraise": true,
+      "Sticky": false,
+      "Tooltip": true,
+      "GridProjection": false,
+      "HideWhenFaceDown": false,
+      "Hands": false,
+      "CustomImage": {
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/deathwatch/Tokens/Art/vigilant-marksman.png",
+        "ImageSecondaryURL": "",
+        "ImageScalar": 1.0,
+        "WidthScale": 0.0,
+        "CustomToken": {
+          "Thickness": 0.085,
+          "MergeDistancePixels": 4.0,
+          "StandUp": false,
+          "Stackable": false
+        }
+      },
+      "States": {
+        "2": {
+          "GUID": "d7b10e",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": 2.04,
+            "posY": 1.5,
+            "posZ": 0.695,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 0.206,
+            "scaleY": 1.0,
+            "scaleZ": 0.206
+          },
+          "Nickname": "Vigilant Marksman - Used",
+          "Description": "Marksman Veteran. In close quarters, track the extra Guard once per turning point. It rules out counteracting that turning point.\n[FFAD79]1  Ready    2  Used[-]",
+          "GMNotes": "",
+          "ColorDiffuse": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0
+          },
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Tags": [],
+          "Locked": false,
+          "Grid": false,
+          "Snap": false,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": false,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": false,
+          "Hands": false,
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/deathwatch/Tokens/Art/vigilant-marksman-used.png",
+            "ImageSecondaryURL": "",
+            "ImageScalar": 1.0,
+            "WidthScale": 0.0,
+            "CustomToken": {
+              "Thickness": 0.085,
+              "MergeDistancePixels": 4.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "GUID": "d7b111",
+      "Name": "Custom_Token",
+      "Transform": {
+        "posX": -2.04,
+        "posY": 1.5,
+        "posZ": -0.695,
+        "rotX": 0.0,
+        "rotY": 180.0,
+        "rotZ": 0.0,
+        "scaleX": 0.206,
+        "scaleY": 1.0,
+        "scaleZ": 0.206
+      },
+      "Nickname": "Advanced Omni-Scrambler",
+      "Description": "Disruptor Veteran. Mark the target. Remove after the D6 number of completed enemy activations, or when the target is last to activate.\n[FFAD79]1  Ready    2  Used[-]",
+      "GMNotes": "",
+      "ColorDiffuse": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0
+      },
+      "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "LayoutGroupSortIndex": 0,
+      "Value": 0,
+      "Tags": [],
+      "Locked": false,
+      "Grid": false,
+      "Snap": false,
+      "IgnoreFoW": false,
+      "MeasureMovement": false,
+      "DragSelectable": true,
+      "Autoraise": true,
+      "Sticky": false,
+      "Tooltip": true,
+      "GridProjection": false,
+      "HideWhenFaceDown": false,
+      "Hands": false,
+      "CustomImage": {
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/deathwatch/Tokens/Art/advanced-omni-scrambler.png",
+        "ImageSecondaryURL": "",
+        "ImageScalar": 1.0,
+        "WidthScale": 0.0,
+        "CustomToken": {
+          "Thickness": 0.085,
+          "MergeDistancePixels": 4.0,
+          "StandUp": false,
+          "Stackable": false
+        }
+      },
+      "States": {
+        "2": {
+          "GUID": "d7b112",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": -2.04,
+            "posY": 1.5,
+            "posZ": -0.695,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 0.206,
+            "scaleY": 1.0,
+            "scaleZ": 0.206
+          },
+          "Nickname": "Advanced Omni-Scrambler - Used",
+          "Description": "Disruptor Veteran. Mark the target. Remove after the D6 number of completed enemy activations, or when the target is last to activate.\n[FFAD79]1  Ready    2  Used[-]",
+          "GMNotes": "",
+          "ColorDiffuse": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0
+          },
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Tags": [],
+          "Locked": false,
+          "Grid": false,
+          "Snap": false,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": false,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": false,
+          "Hands": false,
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/deathwatch/Tokens/Art/advanced-omni-scrambler-used.png",
+            "ImageSecondaryURL": "",
+            "ImageScalar": 1.0,
+            "WidthScale": 0.0,
+            "CustomToken": {
+              "Thickness": 0.085,
+              "MergeDistancePixels": 4.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "GUID": "d7b115",
+      "Name": "Custom_Token",
+      "Transform": {
+        "posX": -0.68,
+        "posY": 1.5,
+        "posZ": -0.695,
+        "rotX": 0.0,
+        "rotY": 180.0,
+        "rotZ": 0.0,
+        "scaleX": 0.206,
+        "scaleY": 1.0,
+        "scaleZ": 0.206
+      },
+      "Nickname": "Melta Bomb",
+      "Description": "Breacher Veteran. Limited 1. Mark used after firing the melta bomb.\n[FFAD79]1  Ready    2  Used[-]",
+      "GMNotes": "",
+      "ColorDiffuse": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0
+      },
+      "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "LayoutGroupSortIndex": 0,
+      "Value": 0,
+      "Tags": [],
+      "Locked": false,
+      "Grid": false,
+      "Snap": false,
+      "IgnoreFoW": false,
+      "MeasureMovement": false,
+      "DragSelectable": true,
+      "Autoraise": true,
+      "Sticky": false,
+      "Tooltip": true,
+      "GridProjection": false,
+      "HideWhenFaceDown": false,
+      "Hands": false,
+      "CustomImage": {
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/deathwatch/Tokens/Art/melta-bomb.png",
+        "ImageSecondaryURL": "",
+        "ImageScalar": 1.0,
+        "WidthScale": 0.0,
+        "CustomToken": {
+          "Thickness": 0.085,
+          "MergeDistancePixels": 4.0,
+          "StandUp": false,
+          "Stackable": false
+        }
+      },
+      "States": {
+        "2": {
+          "GUID": "d7b116",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": -0.68,
+            "posY": 1.5,
+            "posZ": -0.695,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 0.206,
+            "scaleY": 1.0,
+            "scaleZ": 0.206
+          },
+          "Nickname": "Melta Bomb - Used",
+          "Description": "Breacher Veteran. Limited 1. Mark used after firing the melta bomb.\n[FFAD79]1  Ready    2  Used[-]",
+          "GMNotes": "",
+          "ColorDiffuse": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0
+          },
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Tags": [],
+          "Locked": false,
+          "Grid": false,
+          "Snap": false,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": false,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": false,
+          "Hands": false,
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/deathwatch/Tokens/Art/melta-bomb-used.png",
+            "ImageSecondaryURL": "",
+            "ImageScalar": 1.0,
+            "WidthScale": 0.0,
+            "CustomToken": {
+              "Thickness": 0.085,
+              "MergeDistancePixels": 4.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "GUID": "d7b119",
+      "Name": "Custom_Token",
+      "Transform": {
+        "posX": 0.68,
+        "posY": 1.5,
+        "posZ": -0.695,
+        "rotX": 0.0,
+        "rotY": 180.0,
+        "rotZ": 0.0,
+        "scaleX": 0.206,
+        "scaleY": 1.0,
+        "scaleZ": 0.206
+      },
+      "Nickname": "Strategic Command - Strategy Ploy",
+      "Description": "Watch Sergeant in the killzone. One Deathwatch strategy ploy for 0 CP per battle.\n[FFAD79]1  Ready    2  Used[-]",
+      "GMNotes": "",
+      "ColorDiffuse": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0
+      },
+      "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "LayoutGroupSortIndex": 0,
+      "Value": 0,
+      "Tags": [],
+      "Locked": false,
+      "Grid": false,
+      "Snap": false,
+      "IgnoreFoW": false,
+      "MeasureMovement": false,
+      "DragSelectable": true,
+      "Autoraise": true,
+      "Sticky": false,
+      "Tooltip": true,
+      "GridProjection": false,
+      "HideWhenFaceDown": false,
+      "Hands": false,
+      "CustomImage": {
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/deathwatch/Tokens/Art/strategic-command-strategy-ploy.png",
+        "ImageSecondaryURL": "",
+        "ImageScalar": 1.0,
+        "WidthScale": 0.0,
+        "CustomToken": {
+          "Thickness": 0.085,
+          "MergeDistancePixels": 4.0,
+          "StandUp": false,
+          "Stackable": false
+        }
+      },
+      "States": {
+        "2": {
+          "GUID": "d7b11a",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": 0.68,
+            "posY": 1.5,
+            "posZ": -0.695,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 0.206,
+            "scaleY": 1.0,
+            "scaleZ": 0.206
+          },
+          "Nickname": "Strategic Command - Strategy Ploy - Used",
+          "Description": "Watch Sergeant in the killzone. One Deathwatch strategy ploy for 0 CP per battle.\n[FFAD79]1  Ready    2  Used[-]",
+          "GMNotes": "",
+          "ColorDiffuse": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0
+          },
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Tags": [],
+          "Locked": false,
+          "Grid": false,
+          "Snap": false,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": false,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": false,
+          "Hands": false,
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/deathwatch/Tokens/Art/strategic-command-strategy-ploy-used.png",
+            "ImageSecondaryURL": "",
+            "ImageScalar": 1.0,
+            "WidthScale": 0.0,
+            "CustomToken": {
+              "Thickness": 0.085,
+              "MergeDistancePixels": 4.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "GUID": "d7b11d",
+      "Name": "Custom_Token",
+      "Transform": {
+        "posX": 2.04,
+        "posY": 1.5,
+        "posZ": -0.695,
+        "rotX": 0.0,
+        "rotY": 180.0,
+        "rotZ": 0.0,
+        "scaleX": 0.206,
+        "scaleY": 1.0,
+        "scaleZ": 0.206
+      },
+      "Nickname": "Strategic Command - Firefight Ploy",
+      "Description": "Watch Sergeant in the killzone. One Deathwatch firefight ploy for 0 CP per battle.\n[FFAD79]1  Ready    2  Used[-]",
+      "GMNotes": "",
+      "ColorDiffuse": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0
+      },
+      "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "LayoutGroupSortIndex": 0,
+      "Value": 0,
+      "Tags": [],
+      "Locked": false,
+      "Grid": false,
+      "Snap": false,
+      "IgnoreFoW": false,
+      "MeasureMovement": false,
+      "DragSelectable": true,
+      "Autoraise": true,
+      "Sticky": false,
+      "Tooltip": true,
+      "GridProjection": false,
+      "HideWhenFaceDown": false,
+      "Hands": false,
+      "CustomImage": {
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/deathwatch/Tokens/Art/strategic-command-firefight-ploy.png",
+        "ImageSecondaryURL": "",
+        "ImageScalar": 1.0,
+        "WidthScale": 0.0,
+        "CustomToken": {
+          "Thickness": 0.085,
+          "MergeDistancePixels": 4.0,
+          "StandUp": false,
+          "Stackable": false
+        }
+      },
+      "States": {
+        "2": {
+          "GUID": "d7b11e",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": 2.04,
+            "posY": 1.5,
+            "posZ": -0.695,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 0.206,
+            "scaleY": 1.0,
+            "scaleZ": 0.206
+          },
+          "Nickname": "Strategic Command - Firefight Ploy - Used",
+          "Description": "Watch Sergeant in the killzone. One Deathwatch firefight ploy for 0 CP per battle.\n[FFAD79]1  Ready    2  Used[-]",
+          "GMNotes": "",
+          "ColorDiffuse": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0
+          },
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Tags": [],
+          "Locked": false,
+          "Grid": false,
+          "Snap": false,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": false,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": false,
+          "Hands": false,
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/deathwatch/Tokens/Art/strategic-command-firefight-ploy-used.png",
+            "ImageSecondaryURL": "",
+            "ImageScalar": 1.0,
+            "WidthScale": 0.0,
+            "CustomToken": {
+              "Thickness": 0.085,
+              "MergeDistancePixels": 4.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        }
+      }
+    }
+  ]
+}
