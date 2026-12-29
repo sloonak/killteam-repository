@@ -31,7 +31,7 @@
         "scaleZ": 1.27
       },
       "Nickname": "Nobz Mob - Operatives",
-      "Description": "[ADDF76]NOBZ MOB[-]   /   10 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
+      "Description": "[FF793F]NOBZ MOB[-]   /   10 cards   /   EN\nRight-click to search. Hold Alt to inspect. Press F to flip.",
       "GMNotes": "https://assets.warhammer-community.com/eng_09-12_kill_team_team_rules_nobz_mob-vlroswi1qu-kypyw8wxyg.pdf",
       "AltLookAngle": {
         "x": 0.0,
@@ -61,12 +61,12 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "4461": {
-          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/Face-01.jpg",
-          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/Back-01.jpg",
+          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/PDF-Face-01.jpg",
+          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/PDF-Back-01.jpg",
           "NumWidth": 3,
           "NumHeight": 4,
-          "BackIsHidden": true,
-          "UniqueBack": false,
+          "BackIsHidden": false,
+          "UniqueBack": true,
           "Type": 0
         }
       },
@@ -98,7 +98,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Killa Boss",
-          "Description": "[ADDF76]NOBZ MOB[-]   /   Operatives   /   PDF p. 1\nStop Mukkin' About! · Green Menace",
+          "Description": "[FF793F]NOBZ MOB[-]   /   Operatives   /   PDF p. 1\nF to flip   /   PDF p. 1",
           "GMNotes": "https://assets.warhammer-community.com/eng_09-12_kill_team_team_rules_nobz_mob-vlroswi1qu-kypyw8wxyg.pdf#page=1",
           "AltLookAngle": {
             "x": 0.0,
@@ -129,12 +129,12 @@
           "CardID": 446100,
           "CustomDeck": {
             "4461": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/PDF-Back-01.jpg",
               "NumWidth": 3,
               "NumHeight": 4,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -154,7 +154,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Boss Nob",
-          "Description": "[ADDF76]NOBZ MOB[-]   /   Operatives   /   PDF p. 1\nKustom",
+          "Description": "[FF793F]NOBZ MOB[-]   /   Operatives   /   PDF p. 1",
           "GMNotes": "https://assets.warhammer-community.com/eng_09-12_kill_team_team_rules_nobz_mob-vlroswi1qu-kypyw8wxyg.pdf#page=1",
           "AltLookAngle": {
             "x": 0.0,
@@ -185,12 +185,12 @@
           "CardID": 446101,
           "CustomDeck": {
             "4461": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/PDF-Back-01.jpg",
               "NumWidth": 3,
               "NumHeight": 4,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -210,7 +210,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Dakka Boss",
-          "Description": "[ADDF76]NOBZ MOB[-]   /   Operatives   /   PDF p. 1\nSalvo · Spray",
+          "Description": "[FF793F]NOBZ MOB[-]   /   Operatives   /   PDF p. 1",
           "GMNotes": "https://assets.warhammer-community.com/eng_09-12_kill_team_team_rules_nobz_mob-vlroswi1qu-kypyw8wxyg.pdf#page=1",
           "AltLookAngle": {
             "x": 0.0,
@@ -241,12 +241,12 @@
           "CardID": 446102,
           "CustomDeck": {
             "4461": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/PDF-Back-01.jpg",
               "NumWidth": 3,
               "NumHeight": 4,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -266,7 +266,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Hacka Boss",
-          "Description": "[ADDF76]NOBZ MOB[-]   /   Operatives   /   PDF p. 2\nArmoured Up · HACK · 1AP",
+          "Description": "[FF793F]NOBZ MOB[-]   /   Operatives   /   PDF p. 2",
           "GMNotes": "https://assets.warhammer-community.com/eng_09-12_kill_team_team_rules_nobz_mob-vlroswi1qu-kypyw8wxyg.pdf#page=2",
           "AltLookAngle": {
             "x": 0.0,
@@ -297,12 +297,12 @@
           "CardID": 446103,
           "CustomDeck": {
             "4461": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/PDF-Back-01.jpg",
               "NumWidth": 3,
               "NumHeight": 4,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -322,7 +322,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Klaw Boss",
-          "Description": "[ADDF76]NOBZ MOB[-]   /   Operatives   /   PDF p. 2\nSqueeze · Grab 'Em · Klaw Hands",
+          "Description": "[FF793F]NOBZ MOB[-]   /   Operatives   /   PDF p. 2\nF to flip   /   PDF p. 2",
           "GMNotes": "https://assets.warhammer-community.com/eng_09-12_kill_team_team_rules_nobz_mob-vlroswi1qu-kypyw8wxyg.pdf#page=2",
           "AltLookAngle": {
             "x": 0.0,
@@ -353,12 +353,12 @@
           "CardID": 446104,
           "CustomDeck": {
             "4461": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/PDF-Back-01.jpg",
               "NumWidth": 3,
               "NumHeight": 4,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -378,7 +378,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Klobber Boss",
-          "Description": "[ADDF76]NOBZ MOB[-]   /   Operatives   /   PDF p. 2\n'Ard Git · KLOBBER · 1AP",
+          "Description": "[FF793F]NOBZ MOB[-]   /   Operatives   /   PDF p. 2\nF to flip   /   PDF p. 3",
           "GMNotes": "https://assets.warhammer-community.com/eng_09-12_kill_team_team_rules_nobz_mob-vlroswi1qu-kypyw8wxyg.pdf#page=2",
           "AltLookAngle": {
             "x": 0.0,
@@ -409,12 +409,12 @@
           "CardID": 446105,
           "CustomDeck": {
             "4461": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/PDF-Back-01.jpg",
               "NumWidth": 3,
               "NumHeight": 4,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -434,7 +434,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Skorcha Boss",
-          "Description": "[ADDF76]NOBZ MOB[-]   /   Operatives   /   PDF p. 3\nBurn · Kaboom!",
+          "Description": "[FF793F]NOBZ MOB[-]   /   Operatives   /   PDF p. 3\nF to flip   /   PDF p. 3",
           "GMNotes": "https://assets.warhammer-community.com/eng_09-12_kill_team_team_rules_nobz_mob-vlroswi1qu-kypyw8wxyg.pdf#page=3",
           "AltLookAngle": {
             "x": 0.0,
@@ -465,12 +465,12 @@
           "CardID": 446106,
           "CustomDeck": {
             "4461": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/PDF-Back-01.jpg",
               "NumWidth": 3,
               "NumHeight": 4,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -490,7 +490,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Bomb Grot",
-          "Description": "[ADDF76]NOBZ MOB[-]   /   Operatives   /   PDF p. 3\nExplody Sticks · Boom!",
+          "Description": "[FF793F]NOBZ MOB[-]   /   Operatives   /   PDF p. 3",
           "GMNotes": "https://assets.warhammer-community.com/eng_09-12_kill_team_team_rules_nobz_mob-vlroswi1qu-kypyw8wxyg.pdf#page=3",
           "AltLookAngle": {
             "x": 0.0,
@@ -521,12 +521,12 @@
           "CardID": 446107,
           "CustomDeck": {
             "4461": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/PDF-Back-01.jpg",
               "NumWidth": 3,
               "NumHeight": 4,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -546,7 +546,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Knife Grot",
-          "Description": "[ADDF76]NOBZ MOB[-]   /   Operatives   /   PDF p. 4\nSneaky · Devious Fighter",
+          "Description": "[FF793F]NOBZ MOB[-]   /   Operatives   /   PDF p. 4",
           "GMNotes": "https://assets.warhammer-community.com/eng_09-12_kill_team_team_rules_nobz_mob-vlroswi1qu-kypyw8wxyg.pdf#page=4",
           "AltLookAngle": {
             "x": 0.0,
@@ -577,12 +577,12 @@
           "CardID": 446108,
           "CustomDeck": {
             "4461": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/PDF-Back-01.jpg",
               "NumWidth": 3,
               "NumHeight": 4,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -602,7 +602,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Gun Grot",
-          "Description": "[ADDF76]NOBZ MOB[-]   /   Operatives   /   PDF p. 4\nOi! Dat's Mine! · Let Me Try Dat One!",
+          "Description": "[FF793F]NOBZ MOB[-]   /   Operatives   /   PDF p. 4",
           "GMNotes": "https://assets.warhammer-community.com/eng_09-12_kill_team_team_rules_nobz_mob-vlroswi1qu-kypyw8wxyg.pdf#page=4",
           "AltLookAngle": {
             "x": 0.0,
@@ -633,12 +633,12 @@
           "CardID": 446109,
           "CustomDeck": {
             "4461": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/PDF-Back-01.jpg",
               "NumWidth": 3,
               "NumHeight": 4,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -660,7 +660,7 @@
         "scaleZ": 1.27
       },
       "Nickname": "Nobz Mob - Faction Rules",
-      "Description": "[92CCEF]NOBZ MOB[-]   /   4 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
+      "Description": "[FF793F]NOBZ MOB[-]   /   4 cards   /   EN\nRight-click to search. Hold Alt to inspect. Press F to flip.",
       "GMNotes": "https://assets.warhammer-community.com/eng_09-12_kill_team_team_rules_nobz_mob-vlroswi1qu-kypyw8wxyg.pdf",
       "AltLookAngle": {
         "x": 0.0,
@@ -690,12 +690,12 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "4462": {
-          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/Face-02.jpg",
-          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/Back-02.jpg",
+          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/PDF-Face-02.jpg",
+          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/PDF-Back-02.jpg",
           "NumWidth": 3,
           "NumHeight": 2,
-          "BackIsHidden": true,
-          "UniqueBack": false,
+          "BackIsHidden": false,
+          "UniqueBack": true,
           "Type": 0
         }
       },
@@ -720,8 +720,8 @@
             "scaleY": 1.0,
             "scaleZ": 1.27
           },
-          "Nickname": "Operative index",
-          "Description": "[92CCEF]NOBZ MOB[-]   /   Faction rules   /   PDF p. 5\nSEEK & DESTROY, SECURITY",
+          "Nickname": "Nobz Mob Kill Team",
+          "Description": "[FF793F]NOBZ MOB[-]   /   Faction rules   /   PDF p. 5\nF to flip   /   PDF p. 5",
           "GMNotes": "https://assets.warhammer-community.com/eng_09-12_kill_team_team_rules_nobz_mob-vlroswi1qu-kypyw8wxyg.pdf#page=5",
           "AltLookAngle": {
             "x": 0.0,
@@ -752,12 +752,12 @@
           "CardID": 446200,
           "CustomDeck": {
             "4462": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/Face-02.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/Back-02.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/PDF-Face-02.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/PDF-Back-02.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -777,7 +777,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Might Makes Right",
-          "Description": "[92CCEF]NOBZ MOB[-]   /   Faction rules   /   PDF p. 5\nNon-Grot / Fight twice",
+          "Description": "[FF793F]NOBZ MOB[-]   /   Faction rules   /   PDF p. 5\nF to flip   /   PDF p. 5",
           "GMNotes": "https://assets.warhammer-community.com/eng_09-12_kill_team_team_rules_nobz_mob-vlroswi1qu-kypyw8wxyg.pdf#page=5",
           "AltLookAngle": {
             "x": 0.0,
@@ -808,12 +808,12 @@
           "CardID": 446201,
           "CustomDeck": {
             "4462": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/Face-02.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/Back-02.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/PDF-Face-02.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/PDF-Back-02.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -833,7 +833,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Ammo Runt",
-          "Description": "[92CCEF]NOBZ MOB[-]   /   Faction rules   /   PDF p. 6\nGrot / Conceal and cover protection",
+          "Description": "[FF793F]NOBZ MOB[-]   /   Faction rules   /   PDF p. 6",
           "GMNotes": "https://assets.warhammer-community.com/eng_09-12_kill_team_team_rules_nobz_mob-vlroswi1qu-kypyw8wxyg.pdf#page=6",
           "AltLookAngle": {
             "x": 0.0,
@@ -864,12 +864,12 @@
           "CardID": 446202,
           "CustomDeck": {
             "4462": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/Face-02.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/Back-02.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/PDF-Face-02.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/PDF-Back-02.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -888,8 +888,8 @@
             "scaleY": 1.0,
             "scaleZ": 1.27
           },
-          "Nickname": "Token guide",
-          "Description": "[92CCEF]NOBZ MOB[-]   /   Faction rules   /   PDF p. 6\nNUMBER KEYS   /   SWITCH STATES",
+          "Nickname": "Marker/Token Guide",
+          "Description": "[FF793F]NOBZ MOB[-]   /   Faction rules   /   PDF p. 6",
           "GMNotes": "https://assets.warhammer-community.com/eng_09-12_kill_team_team_rules_nobz_mob-vlroswi1qu-kypyw8wxyg.pdf#page=6",
           "AltLookAngle": {
             "x": 0.0,
@@ -920,12 +920,12 @@
           "CardID": 446203,
           "CustomDeck": {
             "4462": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/Face-02.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/Back-02.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/PDF-Face-02.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/PDF-Back-02.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -947,7 +947,7 @@
         "scaleZ": 1.27
       },
       "Nickname": "Nobz Mob - Strategy Ploys",
-      "Description": "[FFCC6E]NOBZ MOB[-]   /   4 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
+      "Description": "[FF793F]NOBZ MOB[-]   /   4 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
       "GMNotes": "https://assets.warhammer-community.com/eng_09-12_kill_team_team_rules_nobz_mob-vlroswi1qu-kypyw8wxyg.pdf",
       "AltLookAngle": {
         "x": 0.0,
@@ -977,8 +977,8 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "4463": {
-          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/Face-03.jpg",
-          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/Back-03.jpg",
+          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/PDF-Face-03.jpg",
+          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/PDF-Back-03.jpg",
           "NumWidth": 3,
           "NumHeight": 2,
           "BackIsHidden": true,
@@ -1008,7 +1008,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Dakka! Dakka! Dakka!",
-          "Description": "[FFCC6E]NOBZ MOB[-]   /   Strategy ploys   /   PDF p. 6\nShooting / Punishing",
+          "Description": "[FF793F]NOBZ MOB[-]   /   Strategy ploys   /   PDF p. 6",
           "GMNotes": "https://assets.warhammer-community.com/eng_09-12_kill_team_team_rules_nobz_mob-vlroswi1qu-kypyw8wxyg.pdf#page=6",
           "AltLookAngle": {
             "x": 0.0,
@@ -1039,8 +1039,8 @@
           "CardID": 446300,
           "CustomDeck": {
             "4463": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/Face-03.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/Back-03.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/PDF-Face-03.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/PDF-Back-03.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1064,7 +1064,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Waaagh!",
-          "Description": "[FFCC6E]NOBZ MOB[-]   /   Strategy ploys   /   PDF p. 6\nMelee / Balanced",
+          "Description": "[FF793F]NOBZ MOB[-]   /   Strategy ploys   /   PDF p. 6",
           "GMNotes": "https://assets.warhammer-community.com/eng_09-12_kill_team_team_rules_nobz_mob-vlroswi1qu-kypyw8wxyg.pdf#page=6",
           "AltLookAngle": {
             "x": 0.0,
@@ -1095,8 +1095,8 @@
           "CardID": 446301,
           "CustomDeck": {
             "4463": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/Face-03.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/Back-03.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/PDF-Face-03.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/PDF-Back-03.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1120,7 +1120,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Get Stuck In",
-          "Description": "[FFCC6E]NOBZ MOB[-]   /   Strategy ploys   /   PDF p. 7\nEngage / Free offensive action",
+          "Description": "[FF793F]NOBZ MOB[-]   /   Strategy ploys   /   PDF p. 7",
           "GMNotes": "https://assets.warhammer-community.com/eng_09-12_kill_team_team_rules_nobz_mob-vlroswi1qu-kypyw8wxyg.pdf#page=7",
           "AltLookAngle": {
             "x": 0.0,
@@ -1151,8 +1151,8 @@
           "CardID": 446302,
           "CustomDeck": {
             "4463": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/Face-03.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/Back-03.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/PDF-Face-03.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/PDF-Back-03.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1176,7 +1176,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Orks Is Never Beaten",
-          "Description": "[FFCC6E]NOBZ MOB[-]   /   Strategy ploys   /   PDF p. 7\nIncoming shot / Match attack rerolls",
+          "Description": "[FF793F]NOBZ MOB[-]   /   Strategy ploys   /   PDF p. 7",
           "GMNotes": "https://assets.warhammer-community.com/eng_09-12_kill_team_team_rules_nobz_mob-vlroswi1qu-kypyw8wxyg.pdf#page=7",
           "AltLookAngle": {
             "x": 0.0,
@@ -1207,8 +1207,8 @@
           "CardID": 446303,
           "CustomDeck": {
             "4463": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/Face-03.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/Back-03.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/PDF-Face-03.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/PDF-Back-03.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1234,7 +1234,7 @@
         "scaleZ": 1.27
       },
       "Nickname": "Nobz Mob - Firefight Ploys",
-      "Description": "[73CAFA]NOBZ MOB[-]   /   4 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
+      "Description": "[FF793F]NOBZ MOB[-]   /   4 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
       "GMNotes": "https://assets.warhammer-community.com/eng_09-12_kill_team_team_rules_nobz_mob-vlroswi1qu-kypyw8wxyg.pdf",
       "AltLookAngle": {
         "x": 0.0,
@@ -1264,8 +1264,8 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "4464": {
-          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/Face-04.jpg",
-          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/Back-04.jpg",
+          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/PDF-Face-04.jpg",
+          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/PDF-Back-04.jpg",
           "NumWidth": 3,
           "NumHeight": 2,
           "BackIsHidden": true,
@@ -1295,7 +1295,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Up For A Scrap",
-          "Description": "[73CAFA]NOBZ MOB[-]   /   Firefight ploys   /   PDF p. 7\nSurvive nearby hit / D3+1 response",
+          "Description": "[FF793F]NOBZ MOB[-]   /   Firefight ploys   /   PDF p. 7",
           "GMNotes": "https://assets.warhammer-community.com/eng_09-12_kill_team_team_rules_nobz_mob-vlroswi1qu-kypyw8wxyg.pdf#page=7",
           "AltLookAngle": {
             "x": 0.0,
@@ -1326,8 +1326,8 @@
           "CardID": 446400,
           "CustomDeck": {
             "4464": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/Face-04.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/Back-04.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/PDF-Face-04.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/PDF-Back-04.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1351,7 +1351,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Lucky Grot",
-          "Description": "[73CAFA]NOBZ MOB[-]   /   Firefight ploys   /   PDF p. 7\nGrot / Copy die and drop failures",
+          "Description": "[FF793F]NOBZ MOB[-]   /   Firefight ploys   /   PDF p. 7",
           "GMNotes": "https://assets.warhammer-community.com/eng_09-12_kill_team_team_rules_nobz_mob-vlroswi1qu-kypyw8wxyg.pdf#page=7",
           "AltLookAngle": {
             "x": 0.0,
@@ -1382,8 +1382,8 @@
           "CardID": 446401,
           "CustomDeck": {
             "4464": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/Face-04.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/Back-04.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/PDF-Face-04.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/PDF-Back-04.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1407,7 +1407,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Duff Up",
-          "Description": "[73CAFA]NOBZ MOB[-]   /   Firefight ploys   /   PDF p. 8\nFight / No blocks",
+          "Description": "[FF793F]NOBZ MOB[-]   /   Firefight ploys   /   PDF p. 8",
           "GMNotes": "https://assets.warhammer-community.com/eng_09-12_kill_team_team_rules_nobz_mob-vlroswi1qu-kypyw8wxyg.pdf#page=8",
           "AltLookAngle": {
             "x": 0.0,
@@ -1438,8 +1438,8 @@
           "CardID": 446402,
           "CustomDeck": {
             "4464": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/Face-04.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/Back-04.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/PDF-Face-04.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/PDF-Back-04.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1463,7 +1463,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "'Ere We Go!",
-          "Description": "[73CAFA]NOBZ MOB[-]   /   Firefight ploys   /   PDF p. 8\nFight kill after Charge / Charge again if clear",
+          "Description": "[FF793F]NOBZ MOB[-]   /   Firefight ploys   /   PDF p. 8",
           "GMNotes": "https://assets.warhammer-community.com/eng_09-12_kill_team_team_rules_nobz_mob-vlroswi1qu-kypyw8wxyg.pdf#page=8",
           "AltLookAngle": {
             "x": 0.0,
@@ -1494,8 +1494,8 @@
           "CardID": 446403,
           "CustomDeck": {
             "4464": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/Face-04.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/Back-04.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/PDF-Face-04.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/PDF-Back-04.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1521,7 +1521,7 @@
         "scaleZ": 1.27
       },
       "Nickname": "Nobz Mob - Faction Equipment",
-      "Description": "[F29FBB]NOBZ MOB[-]   /   4 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
+      "Description": "[FF793F]NOBZ MOB[-]   /   4 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
       "GMNotes": "https://assets.warhammer-community.com/eng_09-12_kill_team_team_rules_nobz_mob-vlroswi1qu-kypyw8wxyg.pdf",
       "AltLookAngle": {
         "x": 0.0,
@@ -1551,8 +1551,8 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "4465": {
-          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/Face-05.jpg",
-          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/Back-05.jpg",
+          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/PDF-Face-05.jpg",
+          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/PDF-Back-05.jpg",
           "NumWidth": 3,
           "NumHeight": 2,
           "BackIsHidden": true,
@@ -1582,7 +1582,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Bosspoles",
-          "Description": "[F29FBB]NOBZ MOB[-]   /   Faction equipment   /   PDF p. 8\nResist APL loss / Hit cap 5+",
+          "Description": "[FF793F]NOBZ MOB[-]   /   Faction equipment   /   PDF p. 8",
           "GMNotes": "https://assets.warhammer-community.com/eng_09-12_kill_team_team_rules_nobz_mob-vlroswi1qu-kypyw8wxyg.pdf#page=8",
           "AltLookAngle": {
             "x": 0.0,
@@ -1613,8 +1613,8 @@
           "CardID": 446500,
           "CustomDeck": {
             "4465": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/Face-05.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/Back-05.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/PDF-Face-05.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/PDF-Back-05.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1638,7 +1638,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Skav Squig",
-          "Description": "[F29FBB]NOBZ MOB[-]   /   Faction equipment   /   PDF p. 8\nD6 beats nearby APL / Reduce it",
+          "Description": "[FF793F]NOBZ MOB[-]   /   Faction equipment   /   PDF p. 8",
           "GMNotes": "https://assets.warhammer-community.com/eng_09-12_kill_team_team_rules_nobz_mob-vlroswi1qu-kypyw8wxyg.pdf#page=8",
           "AltLookAngle": {
             "x": 0.0,
@@ -1669,8 +1669,8 @@
           "CardID": 446501,
           "CustomDeck": {
             "4465": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/Face-05.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/Back-05.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/PDF-Face-05.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/PDF-Back-05.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1694,7 +1694,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Mek Speshul",
-          "Description": "[F29FBB]NOBZ MOB[-]   /   Faction equipment   /   PDF p. 9\nExtra gun damage / Misses risk wounds",
+          "Description": "[FF793F]NOBZ MOB[-]   /   Faction equipment   /   PDF p. 9",
           "GMNotes": "https://assets.warhammer-community.com/eng_09-12_kill_team_team_rules_nobz_mob-vlroswi1qu-kypyw8wxyg.pdf#page=9",
           "AltLookAngle": {
             "x": 0.0,
@@ -1725,8 +1725,8 @@
           "CardID": 446502,
           "CustomDeck": {
             "4465": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/Face-05.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/Back-05.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/PDF-Face-05.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/PDF-Back-05.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1750,7 +1750,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "'Eavy Armour",
-          "Description": "[F29FBB]NOBZ MOB[-]   /   Faction equipment   /   PDF p. 9\nLose 1″ Move / Improve Save by 1",
+          "Description": "[FF793F]NOBZ MOB[-]   /   Faction equipment   /   PDF p. 9",
           "GMNotes": "https://assets.warhammer-community.com/eng_09-12_kill_team_team_rules_nobz_mob-vlroswi1qu-kypyw8wxyg.pdf#page=9",
           "AltLookAngle": {
             "x": 0.0,
@@ -1781,8 +1781,8 @@
           "CardID": 446503,
           "CustomDeck": {
             "4465": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/Face-05.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/Back-05.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/PDF-Face-05.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/nobz-mob/Art/PDF-Back-05.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,

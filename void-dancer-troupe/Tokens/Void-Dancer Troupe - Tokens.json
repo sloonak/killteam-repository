@@ -17,7 +17,7 @@
   "XmlUI": "",
   "ObjectStates": [
     {
-      "GUID": "50c019",
+      "GUID": "50c018",
       "Name": "Custom_Token",
       "Transform": {
         "posX": -3.55,
@@ -31,8 +31,8 @@
         "scaleZ": 0.206
       },
       "Nickname": "Pivotal Role",
-      "Description": "Void-Dancer Troupe\n[FFCF8C]1  Ready    2  Used[-]",
-      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_void-dancer_troupe-ssx3dictyj-wqetugnbsb.pdf",
+      "Description": "Void-Dancer Troupe  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_void-dancer_troupe-ssx3dictyj-wqetugnbsb.pdf#page=1",
       "AltLookAngle": {
         "x": 0.0,
         "y": 0.0,
@@ -59,7 +59,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/void-dancer-troupe/Tokens/Art/pivotal-role.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/void-dancer-troupe/Tokens/Art/pdf-team-emblem.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -72,7 +72,7 @@
       },
       "States": {
         "2": {
-          "GUID": "50c01a",
+          "GUID": "50c019",
           "Name": "Custom_Token",
           "Transform": {
             "posX": -3.55,
@@ -86,17 +86,17 @@
             "scaleZ": 0.206
           },
           "Nickname": "Pivotal Role - Used",
-          "Description": "Void-Dancer Troupe\n[FFCF8C]1  Ready    2  Used[-]",
-          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_void-dancer_troupe-ssx3dictyj-wqetugnbsb.pdf",
+          "Description": "Void-Dancer Troupe  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_void-dancer_troupe-ssx3dictyj-wqetugnbsb.pdf#page=1",
           "AltLookAngle": {
             "x": 0.0,
             "y": 0.0,
             "z": 0.0
           },
           "ColorDiffuse": {
-            "r": 1.0,
-            "g": 1.0,
-            "b": 1.0
+            "r": 0.255,
+            "g": 0.255,
+            "b": 0.255
           },
           "Tags": [],
           "LayoutGroupSortIndex": 0,
@@ -114,7 +114,7 @@
           "HideWhenFaceDown": false,
           "Hands": false,
           "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/void-dancer-troupe/Tokens/Art/pivotal-role-2.png",
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/void-dancer-troupe/Tokens/Art/pdf-team-emblem.png",
             "ImageSecondaryURL": "",
             "ImageScalar": 1.0,
             "WidthScale": 0.0,
@@ -129,7 +129,7 @@
       }
     },
     {
-      "GUID": "50c01b",
+      "GUID": "50c01a",
       "Name": "Custom_Token",
       "Transform": {
         "posX": -2.13,
@@ -143,8 +143,8 @@
         "scaleZ": 0.206
       },
       "Nickname": "Performance",
-      "Description": "Void-Dancer Troupe\n[FFCF8C]1  Ready    2  Used[-]",
-      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_void-dancer_troupe-ssx3dictyj-wqetugnbsb.pdf",
+      "Description": "Void-Dancer Troupe  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_void-dancer_troupe-ssx3dictyj-wqetugnbsb.pdf#page=1",
       "AltLookAngle": {
         "x": 0.0,
         "y": 0.0,
@@ -171,7 +171,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/void-dancer-troupe/Tokens/Art/performance.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/void-dancer-troupe/Tokens/Art/pdf-team-emblem.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -184,7 +184,7 @@
       },
       "States": {
         "2": {
-          "GUID": "50c01c",
+          "GUID": "50c01b",
           "Name": "Custom_Token",
           "Transform": {
             "posX": -2.13,
@@ -198,17 +198,17 @@
             "scaleZ": 0.206
           },
           "Nickname": "Performance - Used",
-          "Description": "Void-Dancer Troupe\n[FFCF8C]1  Ready    2  Used[-]",
-          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_void-dancer_troupe-ssx3dictyj-wqetugnbsb.pdf",
+          "Description": "Void-Dancer Troupe  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_void-dancer_troupe-ssx3dictyj-wqetugnbsb.pdf#page=1",
           "AltLookAngle": {
             "x": 0.0,
             "y": 0.0,
             "z": 0.0
           },
           "ColorDiffuse": {
-            "r": 1.0,
-            "g": 1.0,
-            "b": 1.0
+            "r": 0.255,
+            "g": 0.255,
+            "b": 0.255
           },
           "Tags": [],
           "LayoutGroupSortIndex": 0,
@@ -226,7 +226,7 @@
           "HideWhenFaceDown": false,
           "Hands": false,
           "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/void-dancer-troupe/Tokens/Art/performance-2.png",
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/void-dancer-troupe/Tokens/Art/pdf-team-emblem.png",
             "ImageSecondaryURL": "",
             "ImageScalar": 1.0,
             "WidthScale": 0.0,
@@ -241,7 +241,7 @@
       }
     },
     {
-      "GUID": "50c01d",
+      "GUID": "50c01c",
       "Name": "Custom_Token",
       "Transform": {
         "posX": -0.71,
@@ -255,8 +255,8 @@
         "scaleZ": 0.206
       },
       "Nickname": "Accolade",
-      "Description": "Void-Dancer Troupe\n[FFCF8C]1  Ready    2  Used[-]",
-      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_void-dancer_troupe-ssx3dictyj-wqetugnbsb.pdf",
+      "Description": "Void-Dancer Troupe  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_void-dancer_troupe-ssx3dictyj-wqetugnbsb.pdf#page=1",
       "AltLookAngle": {
         "x": 0.0,
         "y": 0.0,
@@ -283,7 +283,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/void-dancer-troupe/Tokens/Art/accolade.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/void-dancer-troupe/Tokens/Art/pdf-team-emblem.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -296,7 +296,7 @@
       },
       "States": {
         "2": {
-          "GUID": "50c01e",
+          "GUID": "50c01d",
           "Name": "Custom_Token",
           "Transform": {
             "posX": -0.71,
@@ -310,17 +310,17 @@
             "scaleZ": 0.206
           },
           "Nickname": "Accolade - Used",
-          "Description": "Void-Dancer Troupe\n[FFCF8C]1  Ready    2  Used[-]",
-          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_void-dancer_troupe-ssx3dictyj-wqetugnbsb.pdf",
+          "Description": "Void-Dancer Troupe  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_void-dancer_troupe-ssx3dictyj-wqetugnbsb.pdf#page=1",
           "AltLookAngle": {
             "x": 0.0,
             "y": 0.0,
             "z": 0.0
           },
           "ColorDiffuse": {
-            "r": 1.0,
-            "g": 1.0,
-            "b": 1.0
+            "r": 0.255,
+            "g": 0.255,
+            "b": 0.255
           },
           "Tags": [],
           "LayoutGroupSortIndex": 0,
@@ -338,7 +338,7 @@
           "HideWhenFaceDown": false,
           "Hands": false,
           "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/void-dancer-troupe/Tokens/Art/accolade-2.png",
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/void-dancer-troupe/Tokens/Art/pdf-team-emblem.png",
             "ImageSecondaryURL": "",
             "ImageScalar": 1.0,
             "WidthScale": 0.0,
@@ -353,7 +353,7 @@
       }
     },
     {
-      "GUID": "50c01f",
+      "GUID": "50c01e",
       "Name": "Custom_Token",
       "Transform": {
         "posX": 0.71,
@@ -367,8 +367,8 @@
         "scaleZ": 0.206
       },
       "Nickname": "Accolade",
-      "Description": "Void-Dancer Troupe\n[FFCF8C]1  Ready    2  Used[-]",
-      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_void-dancer_troupe-ssx3dictyj-wqetugnbsb.pdf",
+      "Description": "Void-Dancer Troupe  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_void-dancer_troupe-ssx3dictyj-wqetugnbsb.pdf#page=1",
       "AltLookAngle": {
         "x": 0.0,
         "y": 0.0,
@@ -395,7 +395,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/void-dancer-troupe/Tokens/Art/accolade.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/void-dancer-troupe/Tokens/Art/pdf-team-emblem.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -408,7 +408,7 @@
       },
       "States": {
         "2": {
-          "GUID": "50c020",
+          "GUID": "50c01f",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 0.71,
@@ -422,17 +422,17 @@
             "scaleZ": 0.206
           },
           "Nickname": "Accolade - Used",
-          "Description": "Void-Dancer Troupe\n[FFCF8C]1  Ready    2  Used[-]",
-          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_void-dancer_troupe-ssx3dictyj-wqetugnbsb.pdf",
+          "Description": "Void-Dancer Troupe  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_void-dancer_troupe-ssx3dictyj-wqetugnbsb.pdf#page=1",
           "AltLookAngle": {
             "x": 0.0,
             "y": 0.0,
             "z": 0.0
           },
           "ColorDiffuse": {
-            "r": 1.0,
-            "g": 1.0,
-            "b": 1.0
+            "r": 0.255,
+            "g": 0.255,
+            "b": 0.255
           },
           "Tags": [],
           "LayoutGroupSortIndex": 0,
@@ -450,7 +450,7 @@
           "HideWhenFaceDown": false,
           "Hands": false,
           "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/void-dancer-troupe/Tokens/Art/accolade-2.png",
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/void-dancer-troupe/Tokens/Art/pdf-team-emblem.png",
             "ImageSecondaryURL": "",
             "ImageScalar": 1.0,
             "WidthScale": 0.0,
@@ -465,7 +465,7 @@
       }
     },
     {
-      "GUID": "50c021",
+      "GUID": "50c020",
       "Name": "Custom_Token",
       "Transform": {
         "posX": 2.13,
@@ -479,8 +479,8 @@
         "scaleZ": 0.206
       },
       "Nickname": "Accolade",
-      "Description": "Void-Dancer Troupe\n[FFCF8C]1  Ready    2  Used[-]",
-      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_void-dancer_troupe-ssx3dictyj-wqetugnbsb.pdf",
+      "Description": "Void-Dancer Troupe  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_void-dancer_troupe-ssx3dictyj-wqetugnbsb.pdf#page=1",
       "AltLookAngle": {
         "x": 0.0,
         "y": 0.0,
@@ -507,7 +507,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/void-dancer-troupe/Tokens/Art/accolade.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/void-dancer-troupe/Tokens/Art/pdf-team-emblem.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -520,7 +520,7 @@
       },
       "States": {
         "2": {
-          "GUID": "50c022",
+          "GUID": "50c021",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 2.13,
@@ -534,17 +534,17 @@
             "scaleZ": 0.206
           },
           "Nickname": "Accolade - Used",
-          "Description": "Void-Dancer Troupe\n[FFCF8C]1  Ready    2  Used[-]",
-          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_void-dancer_troupe-ssx3dictyj-wqetugnbsb.pdf",
+          "Description": "Void-Dancer Troupe  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_void-dancer_troupe-ssx3dictyj-wqetugnbsb.pdf#page=1",
           "AltLookAngle": {
             "x": 0.0,
             "y": 0.0,
             "z": 0.0
           },
           "ColorDiffuse": {
-            "r": 1.0,
-            "g": 1.0,
-            "b": 1.0
+            "r": 0.255,
+            "g": 0.255,
+            "b": 0.255
           },
           "Tags": [],
           "LayoutGroupSortIndex": 0,
@@ -562,7 +562,7 @@
           "HideWhenFaceDown": false,
           "Hands": false,
           "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/void-dancer-troupe/Tokens/Art/accolade-2.png",
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/void-dancer-troupe/Tokens/Art/pdf-team-emblem.png",
             "ImageSecondaryURL": "",
             "ImageScalar": 1.0,
             "WidthScale": 0.0,
@@ -577,7 +577,7 @@
       }
     },
     {
-      "GUID": "50c023",
+      "GUID": "50c022",
       "Name": "Custom_Token",
       "Transform": {
         "posX": 3.55,
@@ -591,8 +591,8 @@
         "scaleZ": 0.206
       },
       "Nickname": "Accolade",
-      "Description": "Void-Dancer Troupe\n[FFCF8C]1  Ready    2  Used[-]",
-      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_void-dancer_troupe-ssx3dictyj-wqetugnbsb.pdf",
+      "Description": "Void-Dancer Troupe  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_void-dancer_troupe-ssx3dictyj-wqetugnbsb.pdf#page=1",
       "AltLookAngle": {
         "x": 0.0,
         "y": 0.0,
@@ -619,7 +619,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/void-dancer-troupe/Tokens/Art/accolade.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/void-dancer-troupe/Tokens/Art/pdf-team-emblem.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -632,7 +632,7 @@
       },
       "States": {
         "2": {
-          "GUID": "50c024",
+          "GUID": "50c023",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 3.55,
@@ -646,17 +646,17 @@
             "scaleZ": 0.206
           },
           "Nickname": "Accolade - Used",
-          "Description": "Void-Dancer Troupe\n[FFCF8C]1  Ready    2  Used[-]",
-          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_void-dancer_troupe-ssx3dictyj-wqetugnbsb.pdf",
+          "Description": "Void-Dancer Troupe  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_void-dancer_troupe-ssx3dictyj-wqetugnbsb.pdf#page=1",
           "AltLookAngle": {
             "x": 0.0,
             "y": 0.0,
             "z": 0.0
           },
           "ColorDiffuse": {
-            "r": 1.0,
-            "g": 1.0,
-            "b": 1.0
+            "r": 0.255,
+            "g": 0.255,
+            "b": 0.255
           },
           "Tags": [],
           "LayoutGroupSortIndex": 0,
@@ -674,7 +674,7 @@
           "HideWhenFaceDown": false,
           "Hands": false,
           "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/void-dancer-troupe/Tokens/Art/accolade-2.png",
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/void-dancer-troupe/Tokens/Art/pdf-team-emblem.png",
             "ImageSecondaryURL": "",
             "ImageScalar": 1.0,
             "WidthScale": 0.0,
@@ -689,7 +689,7 @@
       }
     },
     {
-      "GUID": "50c025",
+      "GUID": "50c024",
       "Name": "Custom_Token",
       "Transform": {
         "posX": -2.84,
@@ -703,8 +703,8 @@
         "scaleZ": 0.206
       },
       "Nickname": "Wraithbone Talisman",
-      "Description": "Void-Dancer Troupe\n[FFCF8C]1  Ready    2  Used[-]",
-      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_void-dancer_troupe-ssx3dictyj-wqetugnbsb.pdf",
+      "Description": "Void-Dancer Troupe  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_void-dancer_troupe-ssx3dictyj-wqetugnbsb.pdf#page=1",
       "AltLookAngle": {
         "x": 0.0,
         "y": 0.0,
@@ -731,7 +731,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/void-dancer-troupe/Tokens/Art/wraithbone-talisman.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/void-dancer-troupe/Tokens/Art/pdf-team-emblem.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -744,7 +744,7 @@
       },
       "States": {
         "2": {
-          "GUID": "50c026",
+          "GUID": "50c025",
           "Name": "Custom_Token",
           "Transform": {
             "posX": -2.84,
@@ -758,17 +758,17 @@
             "scaleZ": 0.206
           },
           "Nickname": "Wraithbone Talisman - Used",
-          "Description": "Void-Dancer Troupe\n[FFCF8C]1  Ready    2  Used[-]",
-          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_void-dancer_troupe-ssx3dictyj-wqetugnbsb.pdf",
+          "Description": "Void-Dancer Troupe  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_void-dancer_troupe-ssx3dictyj-wqetugnbsb.pdf#page=1",
           "AltLookAngle": {
             "x": 0.0,
             "y": 0.0,
             "z": 0.0
           },
           "ColorDiffuse": {
-            "r": 1.0,
-            "g": 1.0,
-            "b": 1.0
+            "r": 0.255,
+            "g": 0.255,
+            "b": 0.255
           },
           "Tags": [],
           "LayoutGroupSortIndex": 0,
@@ -786,7 +786,7 @@
           "HideWhenFaceDown": false,
           "Hands": false,
           "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/void-dancer-troupe/Tokens/Art/wraithbone-talisman-2.png",
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/void-dancer-troupe/Tokens/Art/pdf-team-emblem.png",
             "ImageSecondaryURL": "",
             "ImageScalar": 1.0,
             "WidthScale": 0.0,
@@ -801,7 +801,7 @@
       }
     },
     {
-      "GUID": "50c027",
+      "GUID": "50c026",
       "Name": "Custom_Token",
       "Transform": {
         "posX": -1.42,
@@ -815,8 +815,8 @@
         "scaleZ": 0.206
       },
       "Nickname": "Shrieker Toxin Rounds",
-      "Description": "Void-Dancer Troupe\n[FFCF8C]1  Ready    2  Used[-]",
-      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_void-dancer_troupe-ssx3dictyj-wqetugnbsb.pdf",
+      "Description": "Void-Dancer Troupe  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_void-dancer_troupe-ssx3dictyj-wqetugnbsb.pdf#page=1",
       "AltLookAngle": {
         "x": 0.0,
         "y": 0.0,
@@ -843,7 +843,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/void-dancer-troupe/Tokens/Art/shrieker-toxin-rounds.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/void-dancer-troupe/Tokens/Art/pdf-team-emblem.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -856,7 +856,7 @@
       },
       "States": {
         "2": {
-          "GUID": "50c028",
+          "GUID": "50c027",
           "Name": "Custom_Token",
           "Transform": {
             "posX": -1.42,
@@ -870,17 +870,17 @@
             "scaleZ": 0.206
           },
           "Nickname": "Shrieker Toxin Rounds - Used",
-          "Description": "Void-Dancer Troupe\n[FFCF8C]1  Ready    2  Used[-]",
-          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_void-dancer_troupe-ssx3dictyj-wqetugnbsb.pdf",
+          "Description": "Void-Dancer Troupe  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_void-dancer_troupe-ssx3dictyj-wqetugnbsb.pdf#page=1",
           "AltLookAngle": {
             "x": 0.0,
             "y": 0.0,
             "z": 0.0
           },
           "ColorDiffuse": {
-            "r": 1.0,
-            "g": 1.0,
-            "b": 1.0
+            "r": 0.255,
+            "g": 0.255,
+            "b": 0.255
           },
           "Tags": [],
           "LayoutGroupSortIndex": 0,
@@ -898,7 +898,7 @@
           "HideWhenFaceDown": false,
           "Hands": false,
           "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/void-dancer-troupe/Tokens/Art/shrieker-toxin-rounds-2.png",
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/void-dancer-troupe/Tokens/Art/pdf-team-emblem.png",
             "ImageSecondaryURL": "",
             "ImageScalar": 1.0,
             "WidthScale": 0.0,
@@ -913,7 +913,7 @@
       }
     },
     {
-      "GUID": "50c029",
+      "GUID": "50c028",
       "Name": "Custom_Token",
       "Transform": {
         "posX": 0.0,
@@ -927,8 +927,8 @@
         "scaleZ": 0.206
       },
       "Nickname": "Death Mask",
-      "Description": "Void-Dancer Troupe\n[FFCF8C]1  Ready    2  Used[-]",
-      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_void-dancer_troupe-ssx3dictyj-wqetugnbsb.pdf",
+      "Description": "Void-Dancer Troupe  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_void-dancer_troupe-ssx3dictyj-wqetugnbsb.pdf#page=1",
       "AltLookAngle": {
         "x": 0.0,
         "y": 0.0,
@@ -955,7 +955,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/void-dancer-troupe/Tokens/Art/death-mask.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/void-dancer-troupe/Tokens/Art/pdf-team-emblem.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -968,7 +968,7 @@
       },
       "States": {
         "2": {
-          "GUID": "50c02a",
+          "GUID": "50c029",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 0.0,
@@ -982,17 +982,17 @@
             "scaleZ": 0.206
           },
           "Nickname": "Death Mask - Used",
-          "Description": "Void-Dancer Troupe\n[FFCF8C]1  Ready    2  Used[-]",
-          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_void-dancer_troupe-ssx3dictyj-wqetugnbsb.pdf",
+          "Description": "Void-Dancer Troupe  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_void-dancer_troupe-ssx3dictyj-wqetugnbsb.pdf#page=1",
           "AltLookAngle": {
             "x": 0.0,
             "y": 0.0,
             "z": 0.0
           },
           "ColorDiffuse": {
-            "r": 1.0,
-            "g": 1.0,
-            "b": 1.0
+            "r": 0.255,
+            "g": 0.255,
+            "b": 0.255
           },
           "Tags": [],
           "LayoutGroupSortIndex": 0,
@@ -1010,7 +1010,7 @@
           "HideWhenFaceDown": false,
           "Hands": false,
           "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/void-dancer-troupe/Tokens/Art/death-mask-2.png",
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/void-dancer-troupe/Tokens/Art/pdf-team-emblem.png",
             "ImageSecondaryURL": "",
             "ImageScalar": 1.0,
             "WidthScale": 0.0,
@@ -1025,7 +1025,7 @@
       }
     },
     {
-      "GUID": "50c02b",
+      "GUID": "50c02a",
       "Name": "Custom_Token",
       "Transform": {
         "posX": 1.42,
@@ -1039,8 +1039,8 @@
         "scaleZ": 0.206
       },
       "Nickname": "Understudy's Mask",
-      "Description": "Void-Dancer Troupe\n[FFCF8C]1  Ready    2  Used[-]",
-      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_void-dancer_troupe-ssx3dictyj-wqetugnbsb.pdf",
+      "Description": "Void-Dancer Troupe  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_void-dancer_troupe-ssx3dictyj-wqetugnbsb.pdf#page=1",
       "AltLookAngle": {
         "x": 0.0,
         "y": 0.0,
@@ -1067,7 +1067,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/void-dancer-troupe/Tokens/Art/understudy-s-mask.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/void-dancer-troupe/Tokens/Art/pdf-team-emblem.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -1080,7 +1080,7 @@
       },
       "States": {
         "2": {
-          "GUID": "50c02c",
+          "GUID": "50c02b",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 1.42,
@@ -1094,17 +1094,17 @@
             "scaleZ": 0.206
           },
           "Nickname": "Understudy's Mask - Used",
-          "Description": "Void-Dancer Troupe\n[FFCF8C]1  Ready    2  Used[-]",
-          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_void-dancer_troupe-ssx3dictyj-wqetugnbsb.pdf",
+          "Description": "Void-Dancer Troupe  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_void-dancer_troupe-ssx3dictyj-wqetugnbsb.pdf#page=1",
           "AltLookAngle": {
             "x": 0.0,
             "y": 0.0,
             "z": 0.0
           },
           "ColorDiffuse": {
-            "r": 1.0,
-            "g": 1.0,
-            "b": 1.0
+            "r": 0.255,
+            "g": 0.255,
+            "b": 0.255
           },
           "Tags": [],
           "LayoutGroupSortIndex": 0,
@@ -1122,7 +1122,7 @@
           "HideWhenFaceDown": false,
           "Hands": false,
           "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/void-dancer-troupe/Tokens/Art/understudy-s-mask-2.png",
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/void-dancer-troupe/Tokens/Art/pdf-team-emblem.png",
             "ImageSecondaryURL": "",
             "ImageScalar": 1.0,
             "WidthScale": 0.0,
@@ -1137,7 +1137,7 @@
       }
     },
     {
-      "GUID": "50c02d",
+      "GUID": "50c02c",
       "Name": "Custom_Token",
       "Transform": {
         "posX": 2.84,
@@ -1151,8 +1151,8 @@
         "scaleZ": 0.206
       },
       "Nickname": "Humbling Cruelty",
-      "Description": "Void-Dancer Troupe\n[FFCF8C]1  Ready    2  Used[-]",
-      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_void-dancer_troupe-ssx3dictyj-wqetugnbsb.pdf",
+      "Description": "Void-Dancer Troupe  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_void-dancer_troupe-ssx3dictyj-wqetugnbsb.pdf#page=1",
       "AltLookAngle": {
         "x": 0.0,
         "y": 0.0,
@@ -1179,7 +1179,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/void-dancer-troupe/Tokens/Art/humbling-cruelty.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/void-dancer-troupe/Tokens/Art/pdf-team-emblem.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -1192,7 +1192,7 @@
       },
       "States": {
         "2": {
-          "GUID": "50c02e",
+          "GUID": "50c02d",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 2.84,
@@ -1206,17 +1206,17 @@
             "scaleZ": 0.206
           },
           "Nickname": "Humbling Cruelty - Used",
-          "Description": "Void-Dancer Troupe\n[FFCF8C]1  Ready    2  Used[-]",
-          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_void-dancer_troupe-ssx3dictyj-wqetugnbsb.pdf",
+          "Description": "Void-Dancer Troupe  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_void-dancer_troupe-ssx3dictyj-wqetugnbsb.pdf#page=1",
           "AltLookAngle": {
             "x": 0.0,
             "y": 0.0,
             "z": 0.0
           },
           "ColorDiffuse": {
-            "r": 1.0,
-            "g": 1.0,
-            "b": 1.0
+            "r": 0.255,
+            "g": 0.255,
+            "b": 0.255
           },
           "Tags": [],
           "LayoutGroupSortIndex": 0,
@@ -1234,7 +1234,7 @@
           "HideWhenFaceDown": false,
           "Hands": false,
           "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/void-dancer-troupe/Tokens/Art/humbling-cruelty-2.png",
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/void-dancer-troupe/Tokens/Art/pdf-team-emblem.png",
             "ImageSecondaryURL": "",
             "ImageScalar": 1.0,
             "WidthScale": 0.0,

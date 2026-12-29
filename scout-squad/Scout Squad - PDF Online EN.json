@@ -31,7 +31,7 @@
         "scaleZ": 1.27
       },
       "Nickname": "Scout Squad - Operatives",
-      "Description": "[A1DF94]SCOUT SQUAD[-]   /   6 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
+      "Description": "[FF793F]SCOUT SQUAD[-]   /   6 cards   /   EN\nRight-click to search. Hold Alt to inspect. Press F to flip.",
       "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_scout_squad-ypsc7zp9g9-laxgtgda9k.pdf",
       "AltLookAngle": {
         "x": 0.0,
@@ -61,12 +61,12 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "4271": {
-          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/Face-01.jpg",
-          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/Back-01.jpg",
+          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/PDF-Face-01.jpg",
+          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/PDF-Back-01.jpg",
           "NumWidth": 2,
           "NumHeight": 4,
-          "BackIsHidden": true,
-          "UniqueBack": false,
+          "BackIsHidden": false,
+          "UniqueBack": true,
           "Type": 0
         }
       },
@@ -94,7 +94,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Scout Sergeant",
-          "Description": "[A1DF94]SCOUT SQUAD[-]   /   Operatives   /   PDF p. 1\nGuidance and Experience · Astartes",
+          "Description": "[FF793F]SCOUT SQUAD[-]   /   Operatives   /   PDF p. 1",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_scout_squad-ypsc7zp9g9-laxgtgda9k.pdf#page=1",
           "AltLookAngle": {
             "x": 0.0,
@@ -125,12 +125,12 @@
           "CardID": 427100,
           "CustomDeck": {
             "4271": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/PDF-Back-01.jpg",
               "NumWidth": 2,
               "NumHeight": 4,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -150,7 +150,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Scout Heavy Gunner",
-          "Description": "[A1DF94]SCOUT SQUAD[-]   /   Operatives   /   PDF p. 1\nHeavy Weapon Bipod",
+          "Description": "[FF793F]SCOUT SQUAD[-]   /   Operatives   /   PDF p. 1",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_scout_squad-ypsc7zp9g9-laxgtgda9k.pdf#page=1",
           "AltLookAngle": {
             "x": 0.0,
@@ -181,12 +181,12 @@
           "CardID": 427101,
           "CustomDeck": {
             "4271": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/PDF-Back-01.jpg",
               "NumWidth": 2,
               "NumHeight": 4,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -206,7 +206,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Scout Hunter",
-          "Description": "[A1DF94]SCOUT SQUAD[-]   /   Operatives   /   PDF p. 1\nGrapnel Launcher · Grapnel Assault",
+          "Description": "[FF793F]SCOUT SQUAD[-]   /   Operatives   /   PDF p. 1",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_scout_squad-ypsc7zp9g9-laxgtgda9k.pdf#page=1",
           "AltLookAngle": {
             "x": 0.0,
@@ -237,12 +237,12 @@
           "CardID": 427102,
           "CustomDeck": {
             "4271": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/PDF-Back-01.jpg",
               "NumWidth": 2,
               "NumHeight": 4,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -262,7 +262,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Scout Sniper",
-          "Description": "[A1DF94]SCOUT SQUAD[-]   /   Operatives   /   PDF p. 1\nCamo Cloak · OPTICS · 1AP",
+          "Description": "[FF793F]SCOUT SQUAD[-]   /   Operatives   /   PDF p. 1",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_scout_squad-ypsc7zp9g9-laxgtgda9k.pdf#page=1",
           "AltLookAngle": {
             "x": 0.0,
@@ -293,12 +293,12 @@
           "CardID": 427103,
           "CustomDeck": {
             "4271": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/PDF-Back-01.jpg",
               "NumWidth": 2,
               "NumHeight": 4,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -318,7 +318,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Scout Tracker",
-          "Description": "[A1DF94]SCOUT SQUAD[-]   /   Operatives   /   PDF p. 2\nTRACK ENEMY · 1AP · AUSPEX SCAN · 1AP",
+          "Description": "[FF793F]SCOUT SQUAD[-]   /   Operatives   /   PDF p. 2\nF to flip   /   PDF p. 2",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_scout_squad-ypsc7zp9g9-laxgtgda9k.pdf#page=2",
           "AltLookAngle": {
             "x": 0.0,
@@ -349,12 +349,12 @@
           "CardID": 427104,
           "CustomDeck": {
             "4271": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/PDF-Back-01.jpg",
               "NumWidth": 2,
               "NumHeight": 4,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -374,7 +374,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Scout Warrior",
-          "Description": "[A1DF94]SCOUT SQUAD[-]   /   Operatives   /   PDF p. 2\nAdaptive Equipment",
+          "Description": "[FF793F]SCOUT SQUAD[-]   /   Operatives   /   PDF p. 2",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_scout_squad-ypsc7zp9g9-laxgtgda9k.pdf#page=2",
           "AltLookAngle": {
             "x": 0.0,
@@ -405,12 +405,12 @@
           "CardID": 427105,
           "CustomDeck": {
             "4271": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/PDF-Back-01.jpg",
               "NumWidth": 2,
               "NumHeight": 4,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -432,7 +432,7 @@
         "scaleZ": 1.27
       },
       "Nickname": "Scout Squad - Faction Rules",
-      "Description": "[B1A9FF]SCOUT SQUAD[-]   /   6 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
+      "Description": "[FF793F]SCOUT SQUAD[-]   /   6 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
       "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_scout_squad-ypsc7zp9g9-laxgtgda9k.pdf",
       "AltLookAngle": {
         "x": 0.0,
@@ -462,8 +462,8 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "4272": {
-          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/Face-02.jpg",
-          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/Back-02.jpg",
+          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/PDF-Face-02.jpg",
+          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/PDF-Back-02.jpg",
           "NumWidth": 4,
           "NumHeight": 2,
           "BackIsHidden": true,
@@ -494,8 +494,8 @@
             "scaleY": 1.0,
             "scaleZ": 1.27
           },
-          "Nickname": "Operative index",
-          "Description": "[B1A9FF]SCOUT SQUAD[-]   /   Faction rules   /   PDF p. 3\nINFILTRATION, RECON",
+          "Nickname": "Scout Squad Kill Team",
+          "Description": "[FF793F]SCOUT SQUAD[-]   /   Faction rules   /   PDF p. 3",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_scout_squad-ypsc7zp9g9-laxgtgda9k.pdf#page=3",
           "AltLookAngle": {
             "x": 0.0,
@@ -526,8 +526,8 @@
           "CardID": 427200,
           "CustomDeck": {
             "4272": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/Face-02.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/Back-02.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/PDF-Face-02.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/PDF-Back-02.jpg",
               "NumWidth": 4,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -551,7 +551,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Forward Scouting · 1",
-          "Description": "[B1A9FF]SCOUT SQUAD[-]   /   Faction rules   /   PDF p. 3\nAfter setup / Up to six choices",
+          "Description": "[FF793F]SCOUT SQUAD[-]   /   Faction rules   /   PDF p. 3",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_scout_squad-ypsc7zp9g9-laxgtgda9k.pdf#page=3",
           "AltLookAngle": {
             "x": 0.0,
@@ -582,8 +582,8 @@
           "CardID": 427201,
           "CustomDeck": {
             "4272": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/Face-02.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/Back-02.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/PDF-Face-02.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/PDF-Back-02.jpg",
               "NumWidth": 4,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -607,7 +607,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Forward Scouting · 2",
-          "Description": "[B1A9FF]SCOUT SQUAD[-]   /   Faction rules   /   PDF p. 3\nPositioning / Redeploy, Reposition, Trip Alarm",
+          "Description": "[FF793F]SCOUT SQUAD[-]   /   Faction rules   /   PDF p. 3",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_scout_squad-ypsc7zp9g9-laxgtgda9k.pdf#page=3",
           "AltLookAngle": {
             "x": 0.0,
@@ -638,8 +638,8 @@
           "CardID": 427202,
           "CustomDeck": {
             "4272": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/Face-02.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/Back-02.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/PDF-Face-02.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/PDF-Back-02.jpg",
               "NumWidth": 4,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -663,7 +663,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Forward Scouting · 3",
-          "Description": "[B1A9FF]SCOUT SQUAD[-]   /   Faction rules   /   PDF p. 3\nSetup / Booby Trap or Tactical Manoeuvre",
+          "Description": "[FF793F]SCOUT SQUAD[-]   /   Faction rules   /   PDF p. 3",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_scout_squad-ypsc7zp9g9-laxgtgda9k.pdf#page=3",
           "AltLookAngle": {
             "x": 0.0,
@@ -694,8 +694,8 @@
           "CardID": 427203,
           "CustomDeck": {
             "4272": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/Face-02.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/Back-02.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/PDF-Face-02.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/PDF-Back-02.jpg",
               "NumWidth": 4,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -719,7 +719,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Forward Scouting · 4",
-          "Description": "[B1A9FF]SCOUT SQUAD[-]   /   Faction rules   /   PDF p. 4\nIntel / Diversion, Devise Plan, Designate Target, Spy",
+          "Description": "[FF793F]SCOUT SQUAD[-]   /   Faction rules   /   PDF p. 4",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_scout_squad-ypsc7zp9g9-laxgtgda9k.pdf#page=4",
           "AltLookAngle": {
             "x": 0.0,
@@ -750,8 +750,8 @@
           "CardID": 427204,
           "CustomDeck": {
             "4272": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/Face-02.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/Back-02.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/PDF-Face-02.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/PDF-Back-02.jpg",
               "NumWidth": 4,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -774,8 +774,8 @@
             "scaleY": 1.0,
             "scaleZ": 1.27
           },
-          "Nickname": "Token guide",
-          "Description": "[B1A9FF]SCOUT SQUAD[-]   /   Faction rules   /   PDF p. 4\nNUMBER KEYS   /   SWITCH STATES",
+          "Nickname": "Marker/Token Guide",
+          "Description": "[FF793F]SCOUT SQUAD[-]   /   Faction rules   /   PDF p. 4",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_scout_squad-ypsc7zp9g9-laxgtgda9k.pdf#page=4",
           "AltLookAngle": {
             "x": 0.0,
@@ -806,8 +806,8 @@
           "CardID": 427205,
           "CustomDeck": {
             "4272": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/Face-02.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/Back-02.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/PDF-Face-02.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/PDF-Back-02.jpg",
               "NumWidth": 4,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -833,7 +833,7 @@
         "scaleZ": 1.27
       },
       "Nickname": "Scout Squad - Strategy Ploys",
-      "Description": "[FB9569]SCOUT SQUAD[-]   /   4 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
+      "Description": "[FF793F]SCOUT SQUAD[-]   /   4 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
       "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_scout_squad-ypsc7zp9g9-laxgtgda9k.pdf",
       "AltLookAngle": {
         "x": 0.0,
@@ -863,8 +863,8 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "4273": {
-          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/Face-03.jpg",
-          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/Back-03.jpg",
+          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/PDF-Face-03.jpg",
+          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/PDF-Back-03.jpg",
           "NumWidth": 3,
           "NumHeight": 2,
           "BackIsHidden": true,
@@ -894,7 +894,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Guerrilla Engagement",
-          "Description": "[FB9569]SCOUT SQUAD[-]   /   Strategy ploys   /   PDF p. 4\nDistant cover / Reroll defence",
+          "Description": "[FF793F]SCOUT SQUAD[-]   /   Strategy ploys   /   PDF p. 4",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_scout_squad-ypsc7zp9g9-laxgtgda9k.pdf#page=4",
           "AltLookAngle": {
             "x": 0.0,
@@ -925,8 +925,8 @@
           "CardID": 427300,
           "CustomDeck": {
             "4273": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/Face-03.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/Back-03.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/PDF-Face-03.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/PDF-Back-03.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -950,7 +950,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Ambush",
-          "Description": "[FB9569]SCOUT SQUAD[-]   /   Strategy ploys   /   PDF p. 4\nAmbush / Balanced or Ceaseless",
+          "Description": "[FF793F]SCOUT SQUAD[-]   /   Strategy ploys   /   PDF p. 4",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_scout_squad-ypsc7zp9g9-laxgtgda9k.pdf#page=4",
           "AltLookAngle": {
             "x": 0.0,
@@ -981,8 +981,8 @@
           "CardID": 427301,
           "CustomDeck": {
             "4273": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/Face-03.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/Back-03.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/PDF-Face-03.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/PDF-Back-03.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1006,7 +1006,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Adaptable Training",
-          "Description": "[FB9569]SCOUT SQUAD[-]   /   Strategy ploys   /   PDF p. 5\nChange D3 orders beyond 4″",
+          "Description": "[FF793F]SCOUT SQUAD[-]   /   Strategy ploys   /   PDF p. 5",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_scout_squad-ypsc7zp9g9-laxgtgda9k.pdf#page=5",
           "AltLookAngle": {
             "x": 0.0,
@@ -1037,8 +1037,8 @@
           "CardID": 427302,
           "CustomDeck": {
             "4273": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/Face-03.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/Back-03.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/PDF-Face-03.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/PDF-Back-03.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1062,7 +1062,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Stealth Relocation",
-          "Description": "[FB9569]SCOUT SQUAD[-]   /   Strategy ploys   /   PDF p. 5\nConcealed beyond 4″ / Free Dash",
+          "Description": "[FF793F]SCOUT SQUAD[-]   /   Strategy ploys   /   PDF p. 5",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_scout_squad-ypsc7zp9g9-laxgtgda9k.pdf#page=5",
           "AltLookAngle": {
             "x": 0.0,
@@ -1093,8 +1093,8 @@
           "CardID": 427303,
           "CustomDeck": {
             "4273": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/Face-03.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/Back-03.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/PDF-Face-03.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/PDF-Back-03.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1120,7 +1120,7 @@
         "scaleZ": 1.27
       },
       "Nickname": "Scout Squad - Firefight Ploys",
-      "Description": "[ADDF76]SCOUT SQUAD[-]   /   4 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
+      "Description": "[FF793F]SCOUT SQUAD[-]   /   4 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
       "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_scout_squad-ypsc7zp9g9-laxgtgda9k.pdf",
       "AltLookAngle": {
         "x": 0.0,
@@ -1150,8 +1150,8 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "4274": {
-          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/Face-04.jpg",
-          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/Back-04.jpg",
+          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/PDF-Face-04.jpg",
+          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/PDF-Back-04.jpg",
           "NumWidth": 3,
           "NumHeight": 2,
           "BackIsHidden": true,
@@ -1181,7 +1181,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Astartes Training",
-          "Description": "[ADDF76]SCOUT SQUAD[-]   /   Firefight ploys   /   PDF p. 5\nDouble Fight or eligible double Shoot",
+          "Description": "[FF793F]SCOUT SQUAD[-]   /   Firefight ploys   /   PDF p. 5",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_scout_squad-ypsc7zp9g9-laxgtgda9k.pdf#page=5",
           "AltLookAngle": {
             "x": 0.0,
@@ -1212,8 +1212,8 @@
           "CardID": 427400,
           "CustomDeck": {
             "4274": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/Face-04.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/Back-04.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/PDF-Face-04.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/PDF-Back-04.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1237,7 +1237,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Raw Physiology",
-          "Description": "[ADDF76]SCOUT SQUAD[-]   /   Firefight ploys   /   PDF p. 5\nMove +1″ / Ignore injury",
+          "Description": "[FF793F]SCOUT SQUAD[-]   /   Firefight ploys   /   PDF p. 5",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_scout_squad-ypsc7zp9g9-laxgtgda9k.pdf#page=5",
           "AltLookAngle": {
             "x": 0.0,
@@ -1268,8 +1268,8 @@
           "CardID": 427401,
           "CustomDeck": {
             "4274": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/Face-04.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/Back-04.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/PDF-Face-04.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/PDF-Back-04.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1293,7 +1293,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Emboldened Aspirant",
-          "Description": "[ADDF76]SCOUT SQUAD[-]   /   Firefight ploys   /   PDF p. 6\nFirst attack or tougher foe / Upgrade a hit",
+          "Description": "[FF793F]SCOUT SQUAD[-]   /   Firefight ploys   /   PDF p. 6",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_scout_squad-ypsc7zp9g9-laxgtgda9k.pdf#page=6",
           "AltLookAngle": {
             "x": 0.0,
@@ -1324,8 +1324,8 @@
           "CardID": 427402,
           "CustomDeck": {
             "4274": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/Face-04.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/Back-04.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/PDF-Face-04.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/PDF-Back-04.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1349,7 +1349,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Covert Position",
-          "Description": "[ADDF76]SCOUT SQUAD[-]   /   Firefight ploys   /   PDF p. 6\nConcealed in cover / Safe past 2″",
+          "Description": "[FF793F]SCOUT SQUAD[-]   /   Firefight ploys   /   PDF p. 6",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_scout_squad-ypsc7zp9g9-laxgtgda9k.pdf#page=6",
           "AltLookAngle": {
             "x": 0.0,
@@ -1380,8 +1380,8 @@
           "CardID": 427403,
           "CustomDeck": {
             "4274": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/Face-04.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/Back-04.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/PDF-Face-04.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/PDF-Back-04.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1407,7 +1407,7 @@
         "scaleZ": 1.27
       },
       "Nickname": "Scout Squad - Faction Equipment",
-      "Description": "[FFCC6E]SCOUT SQUAD[-]   /   4 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
+      "Description": "[FF793F]SCOUT SQUAD[-]   /   4 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
       "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_scout_squad-ypsc7zp9g9-laxgtgda9k.pdf",
       "AltLookAngle": {
         "x": 0.0,
@@ -1437,8 +1437,8 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "4275": {
-          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/Face-05.jpg",
-          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/Back-05.jpg",
+          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/PDF-Face-05.jpg",
+          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/PDF-Back-05.jpg",
           "NumWidth": 3,
           "NumHeight": 2,
           "BackIsHidden": true,
@@ -1468,7 +1468,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Camo Cloak",
-          "Description": "[FFCC6E]SCOUT SQUAD[-]   /   Faction equipment   /   PDF p. 6\nCover / Extra retained save",
+          "Description": "[FF793F]SCOUT SQUAD[-]   /   Faction equipment   /   PDF p. 6",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_scout_squad-ypsc7zp9g9-laxgtgda9k.pdf#page=6",
           "AltLookAngle": {
             "x": 0.0,
@@ -1499,8 +1499,8 @@
           "CardID": 427500,
           "CustomDeck": {
             "4275": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/Face-05.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/Back-05.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/PDF-Face-05.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/PDF-Back-05.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1524,7 +1524,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Targeting Oculars",
-          "Description": "[FFCC6E]SCOUT SQUAD[-]   /   Faction equipment   /   PDF p. 6\nShoot / Lethal 5+ and Saturate",
+          "Description": "[FF793F]SCOUT SQUAD[-]   /   Faction equipment   /   PDF p. 6",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_scout_squad-ypsc7zp9g9-laxgtgda9k.pdf#page=6",
           "AltLookAngle": {
             "x": 0.0,
@@ -1555,8 +1555,8 @@
           "CardID": 427501,
           "CustomDeck": {
             "4275": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/Face-05.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/Back-05.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/PDF-Face-05.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/PDF-Back-05.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1580,7 +1580,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Combat Blades",
-          "Description": "[FFCC6E]SCOUT SQUAD[-]   /   Faction equipment   /   PDF p. 7\nScouts / Equip blades",
+          "Description": "[FF793F]SCOUT SQUAD[-]   /   Faction equipment   /   PDF p. 7",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_scout_squad-ypsc7zp9g9-laxgtgda9k.pdf#page=7",
           "AltLookAngle": {
             "x": 0.0,
@@ -1611,8 +1611,8 @@
           "CardID": 427502,
           "CustomDeck": {
             "4275": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/Face-05.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/Back-05.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/PDF-Face-05.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/PDF-Back-05.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1636,7 +1636,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Tactical Vox-Link",
-          "Description": "[FFCC6E]SCOUT SQUAD[-]   /   Faction equipment   /   PDF p. 7\nSergeant / Waive selected ploy cost",
+          "Description": "[FF793F]SCOUT SQUAD[-]   /   Faction equipment   /   PDF p. 7",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_scout_squad-ypsc7zp9g9-laxgtgda9k.pdf#page=7",
           "AltLookAngle": {
             "x": 0.0,
@@ -1667,8 +1667,8 @@
           "CardID": 427503,
           "CustomDeck": {
             "4275": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/Face-05.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/Back-05.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/PDF-Face-05.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/scout-squad/Art/PDF-Back-05.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,

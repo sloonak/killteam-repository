@@ -31,7 +31,7 @@
         "scaleZ": 1.27
       },
       "Nickname": "Wolf Scouts - Operatives",
-      "Description": "[F29FBB]WOLF SCOUTS[-]   /   8 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
+      "Description": "[FF793F]WOLF SCOUTS[-]   /   8 cards   /   EN\nRight-click to search. Hold Alt to inspect. Press F to flip.",
       "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_wolf_scouts-peqm4j54jo-qebzpvsikv.pdf",
       "AltLookAngle": {
         "x": 0.0,
@@ -61,12 +61,12 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "4181": {
-          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/Face-01.jpg",
-          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/Back-01.jpg",
+          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/PDF-Face-01.jpg",
+          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/PDF-Back-01.jpg",
           "NumWidth": 3,
           "NumHeight": 3,
-          "BackIsHidden": true,
-          "UniqueBack": false,
+          "BackIsHidden": false,
+          "UniqueBack": true,
           "Type": 0
         }
       },
@@ -96,7 +96,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Wolf Scout Pack Leader",
-          "Description": "[F29FBB]WOLF SCOUTS[-]   /   Operatives   /   PDF p. 1\nLupine Guile · Grizzled Veteran",
+          "Description": "[FF793F]WOLF SCOUTS[-]   /   Operatives   /   PDF p. 1",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_wolf_scouts-peqm4j54jo-qebzpvsikv.pdf#page=1",
           "AltLookAngle": {
             "x": 0.0,
@@ -127,12 +127,12 @@
           "CardID": 418100,
           "CustomDeck": {
             "4181": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/PDF-Back-01.jpg",
               "NumWidth": 3,
               "NumHeight": 3,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -152,7 +152,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Wolf Scout Fangbearer",
-          "Description": "[F29FBB]WOLF SCOUTS[-]   /   Operatives   /   PDF p. 1\nSpiritual Chirurgy · HEALING BALMS · 1AP",
+          "Description": "[FF793F]WOLF SCOUTS[-]   /   Operatives   /   PDF p. 1",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_wolf_scouts-peqm4j54jo-qebzpvsikv.pdf#page=1",
           "AltLookAngle": {
             "x": 0.0,
@@ -183,12 +183,12 @@
           "CardID": 418101,
           "CustomDeck": {
             "4181": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/PDF-Back-01.jpg",
               "NumWidth": 3,
               "NumHeight": 3,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -208,7 +208,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Wolf Scout Frosteye",
-          "Description": "[F29FBB]WOLF SCOUTS[-]   /   Operatives   /   PDF p. 1\nStorm-veiled Execution · HUNTER'S SENSES · 1AP",
+          "Description": "[FF793F]WOLF SCOUTS[-]   /   Operatives   /   PDF p. 1\nF to flip   /   PDF p. 1",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_wolf_scouts-peqm4j54jo-qebzpvsikv.pdf#page=1",
           "AltLookAngle": {
             "x": 0.0,
@@ -239,12 +239,12 @@
           "CardID": 418102,
           "CustomDeck": {
             "4181": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/PDF-Back-01.jpg",
               "NumWidth": 3,
               "NumHeight": 3,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -264,7 +264,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Wolf Scout Gunner",
-          "Description": "[F29FBB]WOLF SCOUTS[-]   /   Operatives   /   PDF p. 2\nTempest's Fury",
+          "Description": "[FF793F]WOLF SCOUTS[-]   /   Operatives   /   PDF p. 2",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_wolf_scouts-peqm4j54jo-qebzpvsikv.pdf#page=2",
           "AltLookAngle": {
             "x": 0.0,
@@ -295,12 +295,12 @@
           "CardID": 418103,
           "CustomDeck": {
             "4181": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/PDF-Back-01.jpg",
               "NumWidth": 3,
               "NumHeight": 3,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -320,7 +320,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Wolf Scout Hunter",
-          "Description": "[F29FBB]WOLF SCOUTS[-]   /   Operatives   /   PDF p. 2\nFierce Temperament",
+          "Description": "[FF793F]WOLF SCOUTS[-]   /   Operatives   /   PDF p. 2",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_wolf_scouts-peqm4j54jo-qebzpvsikv.pdf#page=2",
           "AltLookAngle": {
             "x": 0.0,
@@ -351,12 +351,12 @@
           "CardID": 418104,
           "CustomDeck": {
             "4181": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/PDF-Back-01.jpg",
               "NumWidth": 3,
               "NumHeight": 3,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -376,7 +376,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Wolf Scout Rune Priest Skjald",
-          "Description": "[F29FBB]WOLF SCOUTS[-]   /   Operatives   /   PDF p. 2\nCast the Runes · CALL THE STORM · 1AP",
+          "Description": "[FF793F]WOLF SCOUTS[-]   /   Operatives   /   PDF p. 2\nF to flip   /   PDF p. 2",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_wolf_scouts-peqm4j54jo-qebzpvsikv.pdf#page=2",
           "AltLookAngle": {
             "x": 0.0,
@@ -407,12 +407,12 @@
           "CardID": 418105,
           "CustomDeck": {
             "4181": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/PDF-Back-01.jpg",
               "NumWidth": 3,
               "NumHeight": 3,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -432,7 +432,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Wolf Scout Trapmaster",
-          "Description": "[F29FBB]WOLF SCOUTS[-]   /   Operatives   /   PDF p. 3\nHaywire Mine · Proximity Mine",
+          "Description": "[FF793F]WOLF SCOUTS[-]   /   Operatives   /   PDF p. 3\nF to flip   /   PDF p. 3",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_wolf_scouts-peqm4j54jo-qebzpvsikv.pdf#page=3",
           "AltLookAngle": {
             "x": 0.0,
@@ -463,12 +463,12 @@
           "CardID": 418106,
           "CustomDeck": {
             "4181": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/PDF-Back-01.jpg",
               "NumWidth": 3,
               "NumHeight": 3,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -488,7 +488,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Wolf Scout Fenrisian Wolf",
-          "Description": "[F29FBB]WOLF SCOUTS[-]   /   Operatives   /   PDF p. 3\nInstinctive Predator · Pounce",
+          "Description": "[FF793F]WOLF SCOUTS[-]   /   Operatives   /   PDF p. 3",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_wolf_scouts-peqm4j54jo-qebzpvsikv.pdf#page=3",
           "AltLookAngle": {
             "x": 0.0,
@@ -519,12 +519,12 @@
           "CardID": 418107,
           "CustomDeck": {
             "4181": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/PDF-Back-01.jpg",
               "NumWidth": 3,
               "NumHeight": 3,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -546,7 +546,7 @@
         "scaleZ": 1.27
       },
       "Nickname": "Wolf Scouts - Faction Rules",
-      "Description": "[60DFC8]WOLF SCOUTS[-]   /   4 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
+      "Description": "[FF793F]WOLF SCOUTS[-]   /   4 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
       "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_wolf_scouts-peqm4j54jo-qebzpvsikv.pdf",
       "AltLookAngle": {
         "x": 0.0,
@@ -576,8 +576,8 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "4182": {
-          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/Face-02.jpg",
-          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/Back-02.jpg",
+          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/PDF-Face-02.jpg",
+          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/PDF-Back-02.jpg",
           "NumWidth": 3,
           "NumHeight": 2,
           "BackIsHidden": true,
@@ -606,8 +606,8 @@
             "scaleY": 1.0,
             "scaleZ": 1.27
           },
-          "Nickname": "Operative index",
-          "Description": "[60DFC8]WOLF SCOUTS[-]   /   Faction rules   /   PDF p. 4\nRECON, SEEK & DESTROY",
+          "Nickname": "Wolf Scouts Kill Team",
+          "Description": "[FF793F]WOLF SCOUTS[-]   /   Faction rules   /   PDF p. 4",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_wolf_scouts-peqm4j54jo-qebzpvsikv.pdf#page=4",
           "AltLookAngle": {
             "x": 0.0,
@@ -638,8 +638,8 @@
           "CardID": 418200,
           "CustomDeck": {
             "4182": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/Face-02.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/Back-02.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/PDF-Face-02.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/PDF-Back-02.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -663,7 +663,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Elemental Storm",
-          "Description": "[60DFC8]WOLF SCOUTS[-]   /   Faction rules   /   PDF p. 4\nStorm marker / 6″ horizontal radius",
+          "Description": "[FF793F]WOLF SCOUTS[-]   /   Faction rules   /   PDF p. 4",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_wolf_scouts-peqm4j54jo-qebzpvsikv.pdf#page=4",
           "AltLookAngle": {
             "x": 0.0,
@@ -694,8 +694,8 @@
           "CardID": 418201,
           "CustomDeck": {
             "4182": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/Face-02.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/Back-02.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/PDF-Face-02.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/PDF-Back-02.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -719,7 +719,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Hunting Astartes",
-          "Description": "[60DFC8]WOLF SCOUTS[-]   /   Faction rules   /   PDF p. 4\nSecond shot or double Fight / Check AP cost",
+          "Description": "[FF793F]WOLF SCOUTS[-]   /   Faction rules   /   PDF p. 4",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_wolf_scouts-peqm4j54jo-qebzpvsikv.pdf#page=4",
           "AltLookAngle": {
             "x": 0.0,
@@ -750,8 +750,8 @@
           "CardID": 418202,
           "CustomDeck": {
             "4182": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/Face-02.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/Back-02.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/PDF-Face-02.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/PDF-Back-02.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -774,8 +774,8 @@
             "scaleY": 1.0,
             "scaleZ": 1.27
           },
-          "Nickname": "Token guide",
-          "Description": "[60DFC8]WOLF SCOUTS[-]   /   Faction rules   /   PDF p. 4\nNUMBER KEYS   /   SWITCH STATES",
+          "Nickname": "Marker/Token Guide",
+          "Description": "[FF793F]WOLF SCOUTS[-]   /   Faction rules   /   PDF p. 4",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_wolf_scouts-peqm4j54jo-qebzpvsikv.pdf#page=4",
           "AltLookAngle": {
             "x": 0.0,
@@ -806,8 +806,8 @@
           "CardID": 418203,
           "CustomDeck": {
             "4182": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/Face-02.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/Back-02.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/PDF-Face-02.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/PDF-Back-02.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -833,7 +833,7 @@
         "scaleZ": 1.27
       },
       "Nickname": "Wolf Scouts - Strategy Ploys",
-      "Description": "[92CCEF]WOLF SCOUTS[-]   /   4 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
+      "Description": "[FF793F]WOLF SCOUTS[-]   /   4 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
       "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_wolf_scouts-peqm4j54jo-qebzpvsikv.pdf",
       "AltLookAngle": {
         "x": 0.0,
@@ -863,8 +863,8 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "4183": {
-          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/Face-03.jpg",
-          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/Back-03.jpg",
+          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/PDF-Face-03.jpg",
+          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/PDF-Back-03.jpg",
           "NumWidth": 3,
           "NumHeight": 2,
           "BackIsHidden": true,
@@ -894,7 +894,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Cloaked By The Storm",
-          "Description": "[92CCEF]WOLF SCOUTS[-]   /   Strategy ploys   /   PDF p. 5\nStorm / Reroll defence",
+          "Description": "[FF793F]WOLF SCOUTS[-]   /   Strategy ploys   /   PDF p. 5",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_wolf_scouts-peqm4j54jo-qebzpvsikv.pdf#page=5",
           "AltLookAngle": {
             "x": 0.0,
@@ -925,8 +925,8 @@
           "CardID": 418300,
           "CustomDeck": {
             "4183": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/Face-03.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/Back-03.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/PDF-Face-03.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/PDF-Back-03.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -950,7 +950,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Tempestuous Wrath",
-          "Description": "[92CCEF]WOLF SCOUTS[-]   /   Strategy ploys   /   PDF p. 5\nFight from storm / Balanced",
+          "Description": "[FF793F]WOLF SCOUTS[-]   /   Strategy ploys   /   PDF p. 5",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_wolf_scouts-peqm4j54jo-qebzpvsikv.pdf#page=5",
           "AltLookAngle": {
             "x": 0.0,
@@ -981,8 +981,8 @@
           "CardID": 418301,
           "CustomDeck": {
             "4183": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/Face-03.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/Back-03.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/PDF-Face-03.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/PDF-Back-03.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1006,7 +1006,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Storm's Bite",
-          "Description": "[92CCEF]WOLF SCOUTS[-]   /   Strategy ploys   /   PDF p. 5\nFoe in storm / Subtract a melee attack",
+          "Description": "[FF793F]WOLF SCOUTS[-]   /   Strategy ploys   /   PDF p. 5",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_wolf_scouts-peqm4j54jo-qebzpvsikv.pdf#page=5",
           "AltLookAngle": {
             "x": 0.0,
@@ -1037,8 +1037,8 @@
           "CardID": 418302,
           "CustomDeck": {
             "4183": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/Face-03.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/Back-03.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/PDF-Face-03.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/PDF-Back-03.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1062,7 +1062,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Savage Fighters",
-          "Description": "[92CCEF]WOLF SCOUTS[-]   /   Strategy ploys   /   PDF p. 5\nAfter retaliation / D3+1 damage",
+          "Description": "[FF793F]WOLF SCOUTS[-]   /   Strategy ploys   /   PDF p. 5",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_wolf_scouts-peqm4j54jo-qebzpvsikv.pdf#page=5",
           "AltLookAngle": {
             "x": 0.0,
@@ -1093,8 +1093,8 @@
           "CardID": 418303,
           "CustomDeck": {
             "4183": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/Face-03.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/Back-03.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/PDF-Face-03.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/PDF-Back-03.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1120,7 +1120,7 @@
         "scaleZ": 1.27
       },
       "Nickname": "Wolf Scouts - Firefight Ploys",
-      "Description": "[A1DF94]WOLF SCOUTS[-]   /   4 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
+      "Description": "[FF793F]WOLF SCOUTS[-]   /   4 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
       "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_wolf_scouts-peqm4j54jo-qebzpvsikv.pdf",
       "AltLookAngle": {
         "x": 0.0,
@@ -1150,8 +1150,8 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "4184": {
-          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/Face-04.jpg",
-          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/Back-04.jpg",
+          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/PDF-Face-04.jpg",
+          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/PDF-Back-04.jpg",
           "NumWidth": 3,
           "NumHeight": 2,
           "BackIsHidden": true,
@@ -1181,7 +1181,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Acute Senses",
-          "Description": "[A1DF94]WOLF SCOUTS[-]   /   Firefight ploys   /   PDF p. 6\nRange 6″ / Seek Light, deny obscuring",
+          "Description": "[FF793F]WOLF SCOUTS[-]   /   Firefight ploys   /   PDF p. 6",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_wolf_scouts-peqm4j54jo-qebzpvsikv.pdf#page=6",
           "AltLookAngle": {
             "x": 0.0,
@@ -1212,8 +1212,8 @@
           "CardID": 418400,
           "CustomDeck": {
             "4184": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/Face-04.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/Back-04.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/PDF-Face-04.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/PDF-Back-04.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1237,7 +1237,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Counterattack",
-          "Description": "[A1DF94]WOLF SCOUTS[-]   /   Firefight ploys   /   PDF p. 6\nEnemy ends activation or Fight / Free Fight",
+          "Description": "[FF793F]WOLF SCOUTS[-]   /   Firefight ploys   /   PDF p. 6",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_wolf_scouts-peqm4j54jo-qebzpvsikv.pdf#page=6",
           "AltLookAngle": {
             "x": 0.0,
@@ -1268,8 +1268,8 @@
           "CardID": 418401,
           "CustomDeck": {
             "4184": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/Face-04.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/Back-04.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/PDF-Face-04.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/PDF-Back-04.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1293,7 +1293,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Touched By Lokyar",
-          "Description": "[A1DF94]WOLF SCOUTS[-]   /   Firefight ploys   /   PDF p. 6\nIsolated fighter / Reroll attacks",
+          "Description": "[FF793F]WOLF SCOUTS[-]   /   Firefight ploys   /   PDF p. 6",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_wolf_scouts-peqm4j54jo-qebzpvsikv.pdf#page=6",
           "AltLookAngle": {
             "x": 0.0,
@@ -1324,8 +1324,8 @@
           "CardID": 418402,
           "CustomDeck": {
             "4184": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/Face-04.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/Back-04.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/PDF-Face-04.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/PDF-Back-04.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1349,7 +1349,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Transhuman Physiology",
-          "Description": "[A1DF94]WOLF SCOUTS[-]   /   Firefight ploys   /   PDF p. 6\nIncoming shot / Upgrade a save",
+          "Description": "[FF793F]WOLF SCOUTS[-]   /   Firefight ploys   /   PDF p. 6",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_wolf_scouts-peqm4j54jo-qebzpvsikv.pdf#page=6",
           "AltLookAngle": {
             "x": 0.0,
@@ -1380,8 +1380,8 @@
           "CardID": 418403,
           "CustomDeck": {
             "4184": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/Face-04.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/Back-04.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/PDF-Face-04.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/PDF-Back-04.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1407,7 +1407,7 @@
         "scaleZ": 1.27
       },
       "Nickname": "Wolf Scouts - Faction Equipment",
-      "Description": "[FB9569]WOLF SCOUTS[-]   /   4 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
+      "Description": "[FF793F]WOLF SCOUTS[-]   /   4 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
       "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_wolf_scouts-peqm4j54jo-qebzpvsikv.pdf",
       "AltLookAngle": {
         "x": 0.0,
@@ -1437,8 +1437,8 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "4185": {
-          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/Face-05.jpg",
-          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/Back-05.jpg",
+          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/PDF-Face-05.jpg",
+          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/PDF-Back-05.jpg",
           "NumWidth": 3,
           "NumHeight": 2,
           "BackIsHidden": true,
@@ -1468,7 +1468,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Frost Weapons",
-          "Description": "[FB9569]WOLF SCOUTS[-]   /   Faction equipment   /   PDF p. 7\nStorm / Blade gains Lethal 5+",
+          "Description": "[FF793F]WOLF SCOUTS[-]   /   Faction equipment   /   PDF p. 7",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_wolf_scouts-peqm4j54jo-qebzpvsikv.pdf#page=7",
           "AltLookAngle": {
             "x": 0.0,
@@ -1499,8 +1499,8 @@
           "CardID": 418500,
           "CustomDeck": {
             "4185": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/Face-05.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/Back-05.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/PDF-Face-05.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/PDF-Back-05.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1524,7 +1524,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Runic Charms",
-          "Description": "[FB9569]WOLF SCOUTS[-]   /   Faction equipment   /   PDF p. 7\nStorm / Reduce Piercing by 1",
+          "Description": "[FF793F]WOLF SCOUTS[-]   /   Faction equipment   /   PDF p. 7",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_wolf_scouts-peqm4j54jo-qebzpvsikv.pdf#page=7",
           "AltLookAngle": {
             "x": 0.0,
@@ -1555,8 +1555,8 @@
           "CardID": 418501,
           "CustomDeck": {
             "4185": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/Face-05.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/Back-05.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/PDF-Face-05.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/PDF-Back-05.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1580,7 +1580,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Wolfteeth Necklaces",
-          "Description": "[FB9569]WOLF SCOUTS[-]   /   Faction equipment   /   PDF p. 7\nTwo misses / Salvage a normal hit",
+          "Description": "[FF793F]WOLF SCOUTS[-]   /   Faction equipment   /   PDF p. 7",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_wolf_scouts-peqm4j54jo-qebzpvsikv.pdf#page=7",
           "AltLookAngle": {
             "x": 0.0,
@@ -1611,8 +1611,8 @@
           "CardID": 418502,
           "CustomDeck": {
             "4185": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/Face-05.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/Back-05.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/PDF-Face-05.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/PDF-Back-05.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1636,7 +1636,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Talismanic Trophies",
-          "Description": "[FB9569]WOLF SCOUTS[-]   /   Faction equipment   /   PDF p. 7\nStorm melee / Reduce one hit by 1",
+          "Description": "[FF793F]WOLF SCOUTS[-]   /   Faction equipment   /   PDF p. 7",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_wolf_scouts-peqm4j54jo-qebzpvsikv.pdf#page=7",
           "AltLookAngle": {
             "x": 0.0,
@@ -1667,8 +1667,8 @@
           "CardID": 418503,
           "CustomDeck": {
             "4185": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/Face-05.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/Back-05.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/PDF-Face-05.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wolf-scouts/Art/PDF-Back-05.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,

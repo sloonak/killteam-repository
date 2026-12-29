@@ -31,7 +31,7 @@
         "scaleZ": 1.27
       },
       "Nickname": "Chaos Cult - Operatives",
-      "Description": "[ADDF76]CHAOS CULT[-]   /   7 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
+      "Description": "[FF793F]CHAOS CULT[-]   /   7 cards   /   EN\nRight-click to search. Hold Alt to inspect. Press F to flip.",
       "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kt_team_rules_chaos_cult-klbi4z9dd8-w1mltgicbg.pdf",
       "AltLookAngle": {
         "x": 0.0,
@@ -61,12 +61,12 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "4261": {
-          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/Face-01.jpg",
-          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/Back-01.jpg",
+          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/PDF-Face-01.jpg",
+          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/PDF-Back-01.jpg",
           "NumWidth": 2,
           "NumHeight": 4,
-          "BackIsHidden": true,
-          "UniqueBack": false,
+          "BackIsHidden": false,
+          "UniqueBack": true,
           "Type": 0
         }
       },
@@ -95,7 +95,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Cult Demagogue",
-          "Description": "[ADDF76]CHAOS CULT[-]   /   Operatives   /   PDF p. 1\nINCITE SLAUGHTER · 1AP · INCITE URGENCY · 1AP",
+          "Description": "[FF793F]CHAOS CULT[-]   /   Operatives   /   PDF p. 1",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kt_team_rules_chaos_cult-klbi4z9dd8-w1mltgicbg.pdf#page=1",
           "AltLookAngle": {
             "x": 0.0,
@@ -126,12 +126,12 @@
           "CardID": 426100,
           "CustomDeck": {
             "4261": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/PDF-Back-01.jpg",
               "NumWidth": 2,
               "NumHeight": 4,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -151,7 +151,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Blessed Blade",
-          "Description": "[ADDF76]CHAOS CULT[-]   /   Operatives   /   PDF p. 1\nCut Them Down · Attuned In Purpose",
+          "Description": "[FF793F]CHAOS CULT[-]   /   Operatives   /   PDF p. 1",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kt_team_rules_chaos_cult-klbi4z9dd8-w1mltgicbg.pdf#page=1",
           "AltLookAngle": {
             "x": 0.0,
@@ -182,12 +182,12 @@
           "CardID": 426101,
           "CustomDeck": {
             "4261": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/PDF-Back-01.jpg",
               "NumWidth": 2,
               "NumHeight": 4,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -207,7 +207,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Iconarch",
-          "Description": "[ADDF76]CHAOS CULT[-]   /   Operatives   /   PDF p. 1\nIcon Bearer · RUINOUS ICON · 1AP · Deterioration",
+          "Description": "[FF793F]CHAOS CULT[-]   /   Operatives   /   PDF p. 1\nF to flip   /   PDF p. 1",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kt_team_rules_chaos_cult-klbi4z9dd8-w1mltgicbg.pdf#page=1",
           "AltLookAngle": {
             "x": 0.0,
@@ -238,12 +238,12 @@
           "CardID": 426102,
           "CustomDeck": {
             "4261": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/PDF-Back-01.jpg",
               "NumWidth": 2,
               "NumHeight": 4,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -263,7 +263,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Mindwitch",
-          "Description": "[ADDF76]CHAOS CULT[-]   /   Operatives   /   PDF p. 2\nHEINOUS DELUGE · 1AP · MALEFIC VORTEX · 1AP",
+          "Description": "[FF793F]CHAOS CULT[-]   /   Operatives   /   PDF p. 2",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kt_team_rules_chaos_cult-klbi4z9dd8-w1mltgicbg.pdf#page=2",
           "AltLookAngle": {
             "x": 0.0,
@@ -294,12 +294,12 @@
           "CardID": 426103,
           "CustomDeck": {
             "4261": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/PDF-Back-01.jpg",
               "NumWidth": 2,
               "NumHeight": 4,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -319,7 +319,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Chaos Devotee",
-          "Description": "[ADDF76]CHAOS CULT[-]   /   Operatives   /   PDF p. 2\nGroup Activation",
+          "Description": "[FF793F]CHAOS CULT[-]   /   Operatives   /   PDF p. 2",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kt_team_rules_chaos_cult-klbi4z9dd8-w1mltgicbg.pdf#page=2",
           "AltLookAngle": {
             "x": 0.0,
@@ -350,12 +350,12 @@
           "CardID": 426104,
           "CustomDeck": {
             "4261": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/PDF-Back-01.jpg",
               "NumWidth": 2,
               "NumHeight": 4,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -375,7 +375,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Chaos Mutant",
-          "Description": "[ADDF76]CHAOS CULT[-]   /   Operatives   /   PDF p. 2\nAccursed Mutant · Unnatural Regeneration",
+          "Description": "[FF793F]CHAOS CULT[-]   /   Operatives   /   PDF p. 2",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kt_team_rules_chaos_cult-klbi4z9dd8-w1mltgicbg.pdf#page=2",
           "AltLookAngle": {
             "x": 0.0,
@@ -406,12 +406,12 @@
           "CardID": 426105,
           "CustomDeck": {
             "4261": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/PDF-Back-01.jpg",
               "NumWidth": 2,
               "NumHeight": 4,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -431,7 +431,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Chaos Torment",
-          "Description": "[ADDF76]CHAOS CULT[-]   /   Operatives   /   PDF p. 2\nAccursed Torment · Unnatural Regeneration · Brute",
+          "Description": "[FF793F]CHAOS CULT[-]   /   Operatives   /   PDF p. 2",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kt_team_rules_chaos_cult-klbi4z9dd8-w1mltgicbg.pdf#page=2",
           "AltLookAngle": {
             "x": 0.0,
@@ -462,12 +462,12 @@
           "CardID": 426106,
           "CustomDeck": {
             "4261": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/PDF-Back-01.jpg",
               "NumWidth": 2,
               "NumHeight": 4,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -489,7 +489,7 @@
         "scaleZ": 1.27
       },
       "Nickname": "Chaos Cult - Faction Rules",
-      "Description": "[92CCEF]CHAOS CULT[-]   /   10 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
+      "Description": "[FF793F]CHAOS CULT[-]   /   9 cards   /   EN\nRight-click to search. Hold Alt to inspect. Press F to flip.",
       "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kt_team_rules_chaos_cult-klbi4z9dd8-w1mltgicbg.pdf",
       "AltLookAngle": {
         "x": 0.0,
@@ -519,12 +519,12 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "4262": {
-          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/Face-02.jpg",
-          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/Back-02.jpg",
-          "NumWidth": 4,
-          "NumHeight": 3,
-          "BackIsHidden": true,
-          "UniqueBack": false,
+          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/PDF-Face-02.jpg",
+          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/PDF-Back-02.jpg",
+          "NumWidth": 5,
+          "NumHeight": 2,
+          "BackIsHidden": false,
+          "UniqueBack": true,
           "Type": 0
         }
       },
@@ -537,8 +537,7 @@
         426205,
         426206,
         426207,
-        426208,
-        426209
+        426208
       ],
       "ContainedObjects": [
         {
@@ -555,8 +554,8 @@
             "scaleY": 1.0,
             "scaleZ": 1.27
           },
-          "Nickname": "Operative index",
-          "Description": "[92CCEF]CHAOS CULT[-]   /   Faction rules   /   PDF p. 3\nINFILTRATION, SEEK & DESTROY",
+          "Nickname": "Chaos Cult Kill Team",
+          "Description": "[FF793F]CHAOS CULT[-]   /   Faction rules   /   PDF p. 3",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kt_team_rules_chaos_cult-klbi4z9dd8-w1mltgicbg.pdf#page=3",
           "AltLookAngle": {
             "x": 0.0,
@@ -587,12 +586,12 @@
           "CardID": 426200,
           "CustomDeck": {
             "4262": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/Face-02.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/Back-02.jpg",
-              "NumWidth": 4,
-              "NumHeight": 3,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/PDF-Face-02.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/PDF-Back-02.jpg",
+              "NumWidth": 5,
+              "NumHeight": 2,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -612,7 +611,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Accursed Gifts",
-          "Description": "[92CCEF]CHAOS CULT[-]   /   Faction rules   /   PDF p. 3\nTransform / Gain gifts",
+          "Description": "[FF793F]CHAOS CULT[-]   /   Faction rules   /   PDF p. 3",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kt_team_rules_chaos_cult-klbi4z9dd8-w1mltgicbg.pdf#page=3",
           "AltLookAngle": {
             "x": 0.0,
@@ -643,12 +642,12 @@
           "CardID": 426201,
           "CustomDeck": {
             "4262": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/Face-02.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/Back-02.jpg",
-              "NumWidth": 4,
-              "NumHeight": 3,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/PDF-Face-02.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/PDF-Back-02.jpg",
+              "NumWidth": 5,
+              "NumHeight": 2,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -668,7 +667,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "ACCURSED GIFTS · Deformed Wings",
-          "Description": "[92CCEF]CHAOS CULT[-]   /   Faction rules   /   PDF p. 3\nDeformed Wings / Climb as 2″",
+          "Description": "[FF793F]CHAOS CULT[-]   /   Faction rules   /   PDF p. 3",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kt_team_rules_chaos_cult-klbi4z9dd8-w1mltgicbg.pdf#page=3",
           "AltLookAngle": {
             "x": 0.0,
@@ -699,12 +698,12 @@
           "CardID": 426202,
           "CustomDeck": {
             "4262": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/Face-02.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/Back-02.jpg",
-              "NumWidth": 4,
-              "NumHeight": 3,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/PDF-Face-02.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/PDF-Back-02.jpg",
+              "NumWidth": 5,
+              "NumHeight": 2,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -724,7 +723,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "ACCURSED GIFTS · Fleet",
-          "Description": "[92CCEF]CHAOS CULT[-]   /   Faction rules   /   PDF p. 3\nFleet / Add 1″ to Move",
+          "Description": "[FF793F]CHAOS CULT[-]   /   Faction rules   /   PDF p. 3",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kt_team_rules_chaos_cult-klbi4z9dd8-w1mltgicbg.pdf#page=3",
           "AltLookAngle": {
             "x": 0.0,
@@ -755,12 +754,12 @@
           "CardID": 426203,
           "CustomDeck": {
             "4262": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/Face-02.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/Back-02.jpg",
-              "NumWidth": 4,
-              "NumHeight": 3,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/PDF-Face-02.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/PDF-Back-02.jpg",
+              "NumWidth": 5,
+              "NumHeight": 2,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -780,7 +779,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "ACCURSED GIFTS · Chitinous",
-          "Description": "[92CCEF]CHAOS CULT[-]   /   Faction rules   /   PDF p. 4\nChitinous / Improve Save by 1",
+          "Description": "[FF793F]CHAOS CULT[-]   /   Faction rules   /   PDF p. 4",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kt_team_rules_chaos_cult-klbi4z9dd8-w1mltgicbg.pdf#page=4",
           "AltLookAngle": {
             "x": 0.0,
@@ -811,12 +810,12 @@
           "CardID": 426204,
           "CustomDeck": {
             "4262": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/Face-02.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/Back-02.jpg",
-              "NumWidth": 4,
-              "NumHeight": 3,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/PDF-Face-02.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/PDF-Back-02.jpg",
+              "NumWidth": 5,
+              "NumHeight": 2,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -836,7 +835,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "ACCURSED GIFTS · Horned",
-          "Description": "[92CCEF]CHAOS CULT[-]   /   Faction rules   /   PDF p. 4\nHorned / Charge deals 1 damage, or D3 for Torment",
+          "Description": "[FF793F]CHAOS CULT[-]   /   Faction rules   /   PDF p. 4",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kt_team_rules_chaos_cult-klbi4z9dd8-w1mltgicbg.pdf#page=4",
           "AltLookAngle": {
             "x": 0.0,
@@ -867,12 +866,12 @@
           "CardID": 426205,
           "CustomDeck": {
             "4262": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/Face-02.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/Back-02.jpg",
-              "NumWidth": 4,
-              "NumHeight": 3,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/PDF-Face-02.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/PDF-Back-02.jpg",
+              "NumWidth": 5,
+              "NumHeight": 2,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -892,7 +891,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "ACCURSED GIFTS · Sinewed",
-          "Description": "[92CCEF]CHAOS CULT[-]   /   Faction rules   /   PDF p. 4\nSinewed / Ignore injury Hit penalty in melee",
+          "Description": "[FF793F]CHAOS CULT[-]   /   Faction rules   /   PDF p. 4",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kt_team_rules_chaos_cult-klbi4z9dd8-w1mltgicbg.pdf#page=4",
           "AltLookAngle": {
             "x": 0.0,
@@ -923,12 +922,12 @@
           "CardID": 426206,
           "CustomDeck": {
             "4262": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/Face-02.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/Back-02.jpg",
-              "NumWidth": 4,
-              "NumHeight": 3,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/PDF-Face-02.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/PDF-Back-02.jpg",
+              "NumWidth": 5,
+              "NumHeight": 2,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -948,7 +947,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "ACCURSED GIFTS · Barbed",
-          "Description": "[92CCEF]CHAOS CULT[-]   /   Faction rules   /   PDF p. 4\nBarbed / Deny enemy assistance",
+          "Description": "[FF793F]CHAOS CULT[-]   /   Faction rules   /   PDF p. 4",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kt_team_rules_chaos_cult-klbi4z9dd8-w1mltgicbg.pdf#page=4",
           "AltLookAngle": {
             "x": 0.0,
@@ -979,12 +978,12 @@
           "CardID": 426207,
           "CustomDeck": {
             "4262": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/Face-02.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/Back-02.jpg",
-              "NumWidth": 4,
-              "NumHeight": 3,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/PDF-Face-02.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/PDF-Back-02.jpg",
+              "NumWidth": 5,
+              "NumHeight": 2,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -1004,7 +1003,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Mutation",
-          "Description": "[92CCEF]CHAOS CULT[-]   /   Faction rules   /   PDF p. 5\nDevotee to Mutant / Mutant to Torment",
+          "Description": "[FF793F]CHAOS CULT[-]   /   Faction rules   /   PDF p. 5\nF to flip   /   PDF p. 5",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kt_team_rules_chaos_cult-klbi4z9dd8-w1mltgicbg.pdf#page=5",
           "AltLookAngle": {
             "x": 0.0,
@@ -1035,68 +1034,12 @@
           "CardID": 426208,
           "CustomDeck": {
             "4262": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/Face-02.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/Back-02.jpg",
-              "NumWidth": 4,
-              "NumHeight": 3,
-              "BackIsHidden": true,
-              "UniqueBack": false,
-              "Type": 0
-            }
-          }
-        },
-        {
-          "GUID": "51a012",
-          "Name": "Card",
-          "Transform": {
-            "posX": 0,
-            "posY": 1.5,
-            "posZ": 0,
-            "rotX": 0.0,
-            "rotY": 180.0,
-            "rotZ": 0.0,
-            "scaleX": 1.27,
-            "scaleY": 1.0,
-            "scaleZ": 1.27
-          },
-          "Nickname": "Play aids",
-          "Description": "[92CCEF]CHAOS CULT[-]   /   Faction rules   /   Play aid\nNUMBER KEYS   /   SWITCH STATES",
-          "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kt_team_rules_chaos_cult-klbi4z9dd8-w1mltgicbg.pdf",
-          "AltLookAngle": {
-            "x": 0.0,
-            "y": 0.0,
-            "z": 0.0
-          },
-          "ColorDiffuse": {
-            "r": 0.713235259,
-            "g": 0.713235259,
-            "b": 0.713235259
-          },
-          "Tags": [],
-          "LayoutGroupSortIndex": 0,
-          "Value": 0,
-          "Locked": false,
-          "Grid": true,
-          "Snap": true,
-          "IgnoreFoW": false,
-          "MeasureMovement": false,
-          "DragSelectable": true,
-          "Autoraise": true,
-          "Sticky": true,
-          "Tooltip": true,
-          "GridProjection": false,
-          "HideWhenFaceDown": true,
-          "Hands": true,
-          "SidewaysCard": false,
-          "CardID": 426209,
-          "CustomDeck": {
-            "4262": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/Face-02.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/Back-02.jpg",
-              "NumWidth": 4,
-              "NumHeight": 3,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/PDF-Face-02.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/PDF-Back-02.jpg",
+              "NumWidth": 5,
+              "NumHeight": 2,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -1104,7 +1047,7 @@
       ]
     },
     {
-      "GUID": "51a013",
+      "GUID": "51a012",
       "Name": "DeckCustom",
       "Transform": {
         "posX": 5.65,
@@ -1118,7 +1061,7 @@
         "scaleZ": 1.27
       },
       "Nickname": "Chaos Cult - Strategy Ploys",
-      "Description": "[FFCC6E]CHAOS CULT[-]   /   4 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
+      "Description": "[FF793F]CHAOS CULT[-]   /   4 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
       "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kt_team_rules_chaos_cult-klbi4z9dd8-w1mltgicbg.pdf",
       "AltLookAngle": {
         "x": 0.0,
@@ -1148,8 +1091,8 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "4263": {
-          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/Face-03.jpg",
-          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/Back-03.jpg",
+          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/PDF-Face-03.jpg",
+          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/PDF-Back-03.jpg",
           "NumWidth": 3,
           "NumHeight": 2,
           "BackIsHidden": true,
@@ -1165,7 +1108,7 @@
       ],
       "ContainedObjects": [
         {
-          "GUID": "51a014",
+          "GUID": "51a013",
           "Name": "Card",
           "Transform": {
             "posX": 0,
@@ -1179,7 +1122,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Exaltation In Pain",
-          "Description": "[FFCC6E]CHAOS CULT[-]   /   Strategy ploys   /   PDF p. 5\nInjury Hit protection / Wounded reroll",
+          "Description": "[FF793F]CHAOS CULT[-]   /   Strategy ploys   /   PDF p. 5",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kt_team_rules_chaos_cult-klbi4z9dd8-w1mltgicbg.pdf#page=5",
           "AltLookAngle": {
             "x": 0.0,
@@ -1210,8 +1153,8 @@
           "CardID": 426300,
           "CustomDeck": {
             "4263": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/Face-03.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/Back-03.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/PDF-Face-03.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/PDF-Back-03.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1221,7 +1164,7 @@
           }
         },
         {
-          "GUID": "51a015",
+          "GUID": "51a014",
           "Name": "Card",
           "Transform": {
             "posX": 0,
@@ -1235,7 +1178,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Fervent Onslaught",
-          "Description": "[FFCC6E]CHAOS CULT[-]   /   Strategy ploys   /   PDF p. 5\nMelee / Accurate 1 or 2",
+          "Description": "[FF793F]CHAOS CULT[-]   /   Strategy ploys   /   PDF p. 5",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kt_team_rules_chaos_cult-klbi4z9dd8-w1mltgicbg.pdf#page=5",
           "AltLookAngle": {
             "x": 0.0,
@@ -1266,8 +1209,8 @@
           "CardID": 426301,
           "CustomDeck": {
             "4263": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/Face-03.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/Back-03.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/PDF-Face-03.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/PDF-Back-03.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1277,7 +1220,7 @@
           }
         },
         {
-          "GUID": "51a016",
+          "GUID": "51a015",
           "Name": "Card",
           "Transform": {
             "posX": 0,
@@ -1291,7 +1234,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Creatures Of Nightmare",
-          "Description": "[FFCC6E]CHAOS CULT[-]   /   Strategy ploys   /   PDF p. 6\nMutant or Torment / Reduce enemy control",
+          "Description": "[FF793F]CHAOS CULT[-]   /   Strategy ploys   /   PDF p. 6",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kt_team_rules_chaos_cult-klbi4z9dd8-w1mltgicbg.pdf#page=6",
           "AltLookAngle": {
             "x": 0.0,
@@ -1322,8 +1265,8 @@
           "CardID": 426302,
           "CustomDeck": {
             "4263": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/Face-03.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/Back-03.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/PDF-Face-03.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/PDF-Back-03.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1333,7 +1276,7 @@
           }
         },
         {
-          "GUID": "51a017",
+          "GUID": "51a016",
           "Name": "Card",
           "Transform": {
             "posX": 0,
@@ -1347,7 +1290,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Sickening Aura",
-          "Description": "[FFCC6E]CHAOS CULT[-]   /   Strategy ploys   /   PDF p. 6\nNearby mutant / Worsen enemy Hit",
+          "Description": "[FF793F]CHAOS CULT[-]   /   Strategy ploys   /   PDF p. 6",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kt_team_rules_chaos_cult-klbi4z9dd8-w1mltgicbg.pdf#page=6",
           "AltLookAngle": {
             "x": 0.0,
@@ -1378,8 +1321,8 @@
           "CardID": 426303,
           "CustomDeck": {
             "4263": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/Face-03.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/Back-03.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/PDF-Face-03.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/PDF-Back-03.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1391,7 +1334,7 @@
       ]
     },
     {
-      "GUID": "51a018",
+      "GUID": "51a017",
       "Name": "DeckCustom",
       "Transform": {
         "posX": 0.1,
@@ -1405,7 +1348,7 @@
         "scaleZ": 1.27
       },
       "Nickname": "Chaos Cult - Firefight Ploys",
-      "Description": "[73CAFA]CHAOS CULT[-]   /   4 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
+      "Description": "[FF793F]CHAOS CULT[-]   /   4 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
       "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kt_team_rules_chaos_cult-klbi4z9dd8-w1mltgicbg.pdf",
       "AltLookAngle": {
         "x": 0.0,
@@ -1435,8 +1378,8 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "4264": {
-          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/Face-04.jpg",
-          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/Back-04.jpg",
+          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/PDF-Face-04.jpg",
+          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/PDF-Back-04.jpg",
           "NumWidth": 3,
           "NumHeight": 2,
           "BackIsHidden": true,
@@ -1452,7 +1395,7 @@
       ],
       "ContainedObjects": [
         {
-          "GUID": "51a019",
+          "GUID": "51a018",
           "Name": "Card",
           "Transform": {
             "posX": 0,
@@ -1466,7 +1409,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Faithful Follower",
-          "Description": "[73CAFA]CHAOS CULT[-]   /   Firefight ploys   /   PDF p. 6\nCommune / Ally intercepts shot",
+          "Description": "[FF793F]CHAOS CULT[-]   /   Firefight ploys   /   PDF p. 6",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kt_team_rules_chaos_cult-klbi4z9dd8-w1mltgicbg.pdf#page=6",
           "AltLookAngle": {
             "x": 0.0,
@@ -1497,8 +1440,8 @@
           "CardID": 426400,
           "CustomDeck": {
             "4264": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/Face-04.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/Back-04.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/PDF-Face-04.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/PDF-Back-04.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1508,7 +1451,7 @@
           }
         },
         {
-          "GUID": "51a01a",
+          "GUID": "51a019",
           "Name": "Card",
           "Transform": {
             "posX": 0,
@@ -1522,7 +1465,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Abhorrent Mutation",
-          "Description": "[73CAFA]CHAOS CULT[-]   /   Firefight ploys   /   PDF p. 6\nNon-Commune / Gain a gift",
+          "Description": "[FF793F]CHAOS CULT[-]   /   Firefight ploys   /   PDF p. 6",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kt_team_rules_chaos_cult-klbi4z9dd8-w1mltgicbg.pdf#page=6",
           "AltLookAngle": {
             "x": 0.0,
@@ -1553,8 +1496,8 @@
           "CardID": 426401,
           "CustomDeck": {
             "4264": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/Face-04.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/Back-04.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/PDF-Face-04.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/PDF-Back-04.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1564,7 +1507,7 @@
           }
         },
         {
-          "GUID": "51a01b",
+          "GUID": "51a01a",
           "Name": "Card",
           "Transform": {
             "posX": 0,
@@ -1578,7 +1521,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Frenzied Demise",
-          "Description": "[73CAFA]CHAOS CULT[-]   /   Firefight ploys   /   PDF p. 7\nMutant or Torment death / Nearby damage",
+          "Description": "[FF793F]CHAOS CULT[-]   /   Firefight ploys   /   PDF p. 7",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kt_team_rules_chaos_cult-klbi4z9dd8-w1mltgicbg.pdf#page=7",
           "AltLookAngle": {
             "x": 0.0,
@@ -1609,8 +1552,8 @@
           "CardID": 426402,
           "CustomDeck": {
             "4264": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/Face-04.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/Back-04.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/PDF-Face-04.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/PDF-Back-04.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1620,7 +1563,7 @@
           }
         },
         {
-          "GUID": "51a01c",
+          "GUID": "51a01b",
           "Name": "Card",
           "Transform": {
             "posX": 0,
@@ -1634,7 +1577,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Unleash The Daemon",
-          "Description": "[73CAFA]CHAOS CULT[-]   /   Firefight ploys   /   PDF p. 7\nMutant or Torment / Extra Fight",
+          "Description": "[FF793F]CHAOS CULT[-]   /   Firefight ploys   /   PDF p. 7",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kt_team_rules_chaos_cult-klbi4z9dd8-w1mltgicbg.pdf#page=7",
           "AltLookAngle": {
             "x": 0.0,
@@ -1665,8 +1608,8 @@
           "CardID": 426403,
           "CustomDeck": {
             "4264": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/Face-04.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/Back-04.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/PDF-Face-04.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/PDF-Back-04.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1678,7 +1621,7 @@
       ]
     },
     {
-      "GUID": "51a01d",
+      "GUID": "51a01c",
       "Name": "DeckCustom",
       "Transform": {
         "posX": 5.65,
@@ -1692,7 +1635,7 @@
         "scaleZ": 1.27
       },
       "Nickname": "Chaos Cult - Faction Equipment",
-      "Description": "[F29FBB]CHAOS CULT[-]   /   4 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
+      "Description": "[FF793F]CHAOS CULT[-]   /   4 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
       "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kt_team_rules_chaos_cult-klbi4z9dd8-w1mltgicbg.pdf",
       "AltLookAngle": {
         "x": 0.0,
@@ -1722,8 +1665,8 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "4265": {
-          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/Face-05.jpg",
-          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/Back-05.jpg",
+          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/PDF-Face-05.jpg",
+          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/PDF-Back-05.jpg",
           "NumWidth": 3,
           "NumHeight": 2,
           "BackIsHidden": true,
@@ -1739,7 +1682,7 @@
       ],
       "ContainedObjects": [
         {
-          "GUID": "51a01e",
+          "GUID": "51a01d",
           "Name": "Card",
           "Transform": {
             "posX": 0,
@@ -1753,7 +1696,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Baleful Script",
-          "Description": "[F29FBB]CHAOS CULT[-]   /   Faction equipment   /   PDF p. 7\nOnce per battle / Change gift",
+          "Description": "[FF793F]CHAOS CULT[-]   /   Faction equipment   /   PDF p. 7",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kt_team_rules_chaos_cult-klbi4z9dd8-w1mltgicbg.pdf#page=7",
           "AltLookAngle": {
             "x": 0.0,
@@ -1784,8 +1727,8 @@
           "CardID": 426500,
           "CustomDeck": {
             "4265": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/Face-05.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/Back-05.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/PDF-Face-05.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/PDF-Back-05.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1795,7 +1738,7 @@
           }
         },
         {
-          "GUID": "51a01f",
+          "GUID": "51a01e",
           "Name": "Card",
           "Transform": {
             "posX": 0,
@@ -1809,7 +1752,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Covert Guises",
-          "Description": "[F29FBB]CHAOS CULT[-]   /   Faction equipment   /   PDF p. 7\nFirst TP / Reposition D3 Devotees",
+          "Description": "[FF793F]CHAOS CULT[-]   /   Faction equipment   /   PDF p. 7",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kt_team_rules_chaos_cult-klbi4z9dd8-w1mltgicbg.pdf#page=7",
           "AltLookAngle": {
             "x": 0.0,
@@ -1840,8 +1783,8 @@
           "CardID": 426501,
           "CustomDeck": {
             "4265": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/Face-05.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/Back-05.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/PDF-Face-05.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/PDF-Back-05.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1851,7 +1794,7 @@
           }
         },
         {
-          "GUID": "51a020",
+          "GUID": "51a01f",
           "Name": "Card",
           "Transform": {
             "posX": 0,
@@ -1865,7 +1808,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Unholy Talisman",
-          "Description": "[F29FBB]CHAOS CULT[-]   /   Faction equipment   /   PDF p. 8\nDefence / Upgrade one save",
+          "Description": "[FF793F]CHAOS CULT[-]   /   Faction equipment   /   PDF p. 8",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kt_team_rules_chaos_cult-klbi4z9dd8-w1mltgicbg.pdf#page=8",
           "AltLookAngle": {
             "x": 0.0,
@@ -1896,8 +1839,8 @@
           "CardID": 426502,
           "CustomDeck": {
             "4265": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/Face-05.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/Back-05.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/PDF-Face-05.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/PDF-Back-05.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1907,7 +1850,7 @@
           }
         },
         {
-          "GUID": "51a021",
+          "GUID": "51a020",
           "Name": "Card",
           "Transform": {
             "posX": 0,
@@ -1921,7 +1864,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Vile Blessing",
-          "Description": "[F29FBB]CHAOS CULT[-]   /   Faction equipment   /   PDF p. 8\nNon-Devotee / Ignore normal damage",
+          "Description": "[FF793F]CHAOS CULT[-]   /   Faction equipment   /   PDF p. 8",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kt_team_rules_chaos_cult-klbi4z9dd8-w1mltgicbg.pdf#page=8",
           "AltLookAngle": {
             "x": 0.0,
@@ -1952,8 +1895,8 @@
           "CardID": 426503,
           "CustomDeck": {
             "4265": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/Face-05.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/Back-05.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/PDF-Face-05.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Art/PDF-Back-05.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1965,7 +1908,7 @@
       ]
     },
     {
-      "GUID": "51a022",
+      "GUID": "51a021",
       "Name": "Custom_Token",
       "Transform": {
         "posX": -4.26,
@@ -1979,8 +1922,8 @@
         "scaleZ": 0.206
       },
       "Nickname": "Deformed Wings",
-      "Description": "Chaos Cult\n[FFCF8C]1  Ready    2  Used[-]",
-      "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kt_team_rules_chaos_cult-klbi4z9dd8-w1mltgicbg.pdf",
+      "Description": "Chaos Cult  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+      "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kt_team_rules_chaos_cult-klbi4z9dd8-w1mltgicbg.pdf#page=1",
       "AltLookAngle": {
         "x": 0.0,
         "y": 0.0,
@@ -2007,7 +1950,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Tokens/Art/deformed-wings.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Tokens/Art/pdf-team-emblem.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -2020,7 +1963,7 @@
       },
       "States": {
         "2": {
-          "GUID": "51a023",
+          "GUID": "51a022",
           "Name": "Custom_Token",
           "Transform": {
             "posX": -4.26,
@@ -2034,17 +1977,17 @@
             "scaleZ": 0.206
           },
           "Nickname": "Deformed Wings - Used",
-          "Description": "Chaos Cult\n[FFCF8C]1  Ready    2  Used[-]",
-          "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kt_team_rules_chaos_cult-klbi4z9dd8-w1mltgicbg.pdf",
+          "Description": "Chaos Cult  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kt_team_rules_chaos_cult-klbi4z9dd8-w1mltgicbg.pdf#page=1",
           "AltLookAngle": {
             "x": 0.0,
             "y": 0.0,
             "z": 0.0
           },
           "ColorDiffuse": {
-            "r": 1.0,
-            "g": 1.0,
-            "b": 1.0
+            "r": 0.255,
+            "g": 0.255,
+            "b": 0.255
           },
           "Tags": [],
           "LayoutGroupSortIndex": 0,
@@ -2062,7 +2005,7 @@
           "HideWhenFaceDown": false,
           "Hands": false,
           "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Tokens/Art/deformed-wings-2.png",
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Tokens/Art/pdf-team-emblem.png",
             "ImageSecondaryURL": "",
             "ImageScalar": 1.0,
             "WidthScale": 0.0,
@@ -2077,7 +2020,7 @@
       }
     },
     {
-      "GUID": "51a024",
+      "GUID": "51a023",
       "Name": "Custom_Token",
       "Transform": {
         "posX": -2.84,
@@ -2091,8 +2034,8 @@
         "scaleZ": 0.206
       },
       "Nickname": "Fleet",
-      "Description": "Chaos Cult\n[FFCF8C]1  Ready    2  Used[-]",
-      "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kt_team_rules_chaos_cult-klbi4z9dd8-w1mltgicbg.pdf",
+      "Description": "Chaos Cult  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+      "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kt_team_rules_chaos_cult-klbi4z9dd8-w1mltgicbg.pdf#page=1",
       "AltLookAngle": {
         "x": 0.0,
         "y": 0.0,
@@ -2119,7 +2062,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Tokens/Art/fleet.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Tokens/Art/pdf-team-emblem.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -2132,7 +2075,7 @@
       },
       "States": {
         "2": {
-          "GUID": "51a025",
+          "GUID": "51a024",
           "Name": "Custom_Token",
           "Transform": {
             "posX": -2.84,
@@ -2146,17 +2089,17 @@
             "scaleZ": 0.206
           },
           "Nickname": "Fleet - Used",
-          "Description": "Chaos Cult\n[FFCF8C]1  Ready    2  Used[-]",
-          "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kt_team_rules_chaos_cult-klbi4z9dd8-w1mltgicbg.pdf",
+          "Description": "Chaos Cult  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kt_team_rules_chaos_cult-klbi4z9dd8-w1mltgicbg.pdf#page=1",
           "AltLookAngle": {
             "x": 0.0,
             "y": 0.0,
             "z": 0.0
           },
           "ColorDiffuse": {
-            "r": 1.0,
-            "g": 1.0,
-            "b": 1.0
+            "r": 0.255,
+            "g": 0.255,
+            "b": 0.255
           },
           "Tags": [],
           "LayoutGroupSortIndex": 0,
@@ -2174,7 +2117,7 @@
           "HideWhenFaceDown": false,
           "Hands": false,
           "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Tokens/Art/fleet-2.png",
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Tokens/Art/pdf-team-emblem.png",
             "ImageSecondaryURL": "",
             "ImageScalar": 1.0,
             "WidthScale": 0.0,
@@ -2189,7 +2132,7 @@
       }
     },
     {
-      "GUID": "51a026",
+      "GUID": "51a025",
       "Name": "Custom_Token",
       "Transform": {
         "posX": -1.42,
@@ -2203,8 +2146,8 @@
         "scaleZ": 0.206
       },
       "Nickname": "Chitinous",
-      "Description": "Chaos Cult\n[FFCF8C]1  Ready    2  Used[-]",
-      "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kt_team_rules_chaos_cult-klbi4z9dd8-w1mltgicbg.pdf",
+      "Description": "Chaos Cult  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+      "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kt_team_rules_chaos_cult-klbi4z9dd8-w1mltgicbg.pdf#page=1",
       "AltLookAngle": {
         "x": 0.0,
         "y": 0.0,
@@ -2231,7 +2174,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Tokens/Art/chitinous.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Tokens/Art/pdf-team-emblem.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -2244,7 +2187,7 @@
       },
       "States": {
         "2": {
-          "GUID": "51a027",
+          "GUID": "51a026",
           "Name": "Custom_Token",
           "Transform": {
             "posX": -1.42,
@@ -2258,17 +2201,17 @@
             "scaleZ": 0.206
           },
           "Nickname": "Chitinous - Used",
-          "Description": "Chaos Cult\n[FFCF8C]1  Ready    2  Used[-]",
-          "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kt_team_rules_chaos_cult-klbi4z9dd8-w1mltgicbg.pdf",
+          "Description": "Chaos Cult  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kt_team_rules_chaos_cult-klbi4z9dd8-w1mltgicbg.pdf#page=1",
           "AltLookAngle": {
             "x": 0.0,
             "y": 0.0,
             "z": 0.0
           },
           "ColorDiffuse": {
-            "r": 1.0,
-            "g": 1.0,
-            "b": 1.0
+            "r": 0.255,
+            "g": 0.255,
+            "b": 0.255
           },
           "Tags": [],
           "LayoutGroupSortIndex": 0,
@@ -2286,7 +2229,7 @@
           "HideWhenFaceDown": false,
           "Hands": false,
           "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Tokens/Art/chitinous-2.png",
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Tokens/Art/pdf-team-emblem.png",
             "ImageSecondaryURL": "",
             "ImageScalar": 1.0,
             "WidthScale": 0.0,
@@ -2301,7 +2244,7 @@
       }
     },
     {
-      "GUID": "51a028",
+      "GUID": "51a027",
       "Name": "Custom_Token",
       "Transform": {
         "posX": 0.0,
@@ -2315,8 +2258,8 @@
         "scaleZ": 0.206
       },
       "Nickname": "Horned",
-      "Description": "Chaos Cult\n[FFCF8C]1  Ready    2  Used[-]",
-      "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kt_team_rules_chaos_cult-klbi4z9dd8-w1mltgicbg.pdf",
+      "Description": "Chaos Cult  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+      "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kt_team_rules_chaos_cult-klbi4z9dd8-w1mltgicbg.pdf#page=1",
       "AltLookAngle": {
         "x": 0.0,
         "y": 0.0,
@@ -2343,7 +2286,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Tokens/Art/horned.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Tokens/Art/pdf-team-emblem.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -2356,7 +2299,7 @@
       },
       "States": {
         "2": {
-          "GUID": "51a029",
+          "GUID": "51a028",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 0.0,
@@ -2370,17 +2313,17 @@
             "scaleZ": 0.206
           },
           "Nickname": "Horned - Used",
-          "Description": "Chaos Cult\n[FFCF8C]1  Ready    2  Used[-]",
-          "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kt_team_rules_chaos_cult-klbi4z9dd8-w1mltgicbg.pdf",
+          "Description": "Chaos Cult  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kt_team_rules_chaos_cult-klbi4z9dd8-w1mltgicbg.pdf#page=1",
           "AltLookAngle": {
             "x": 0.0,
             "y": 0.0,
             "z": 0.0
           },
           "ColorDiffuse": {
-            "r": 1.0,
-            "g": 1.0,
-            "b": 1.0
+            "r": 0.255,
+            "g": 0.255,
+            "b": 0.255
           },
           "Tags": [],
           "LayoutGroupSortIndex": 0,
@@ -2398,7 +2341,7 @@
           "HideWhenFaceDown": false,
           "Hands": false,
           "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Tokens/Art/horned-2.png",
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Tokens/Art/pdf-team-emblem.png",
             "ImageSecondaryURL": "",
             "ImageScalar": 1.0,
             "WidthScale": 0.0,
@@ -2413,7 +2356,7 @@
       }
     },
     {
-      "GUID": "51a02a",
+      "GUID": "51a029",
       "Name": "Custom_Token",
       "Transform": {
         "posX": 1.42,
@@ -2427,8 +2370,8 @@
         "scaleZ": 0.206
       },
       "Nickname": "Sinewed",
-      "Description": "Chaos Cult\n[FFCF8C]1  Ready    2  Used[-]",
-      "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kt_team_rules_chaos_cult-klbi4z9dd8-w1mltgicbg.pdf",
+      "Description": "Chaos Cult  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+      "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kt_team_rules_chaos_cult-klbi4z9dd8-w1mltgicbg.pdf#page=1",
       "AltLookAngle": {
         "x": 0.0,
         "y": 0.0,
@@ -2455,7 +2398,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Tokens/Art/sinewed.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Tokens/Art/pdf-team-emblem.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -2468,7 +2411,7 @@
       },
       "States": {
         "2": {
-          "GUID": "51a02b",
+          "GUID": "51a02a",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 1.42,
@@ -2482,17 +2425,17 @@
             "scaleZ": 0.206
           },
           "Nickname": "Sinewed - Used",
-          "Description": "Chaos Cult\n[FFCF8C]1  Ready    2  Used[-]",
-          "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kt_team_rules_chaos_cult-klbi4z9dd8-w1mltgicbg.pdf",
+          "Description": "Chaos Cult  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kt_team_rules_chaos_cult-klbi4z9dd8-w1mltgicbg.pdf#page=1",
           "AltLookAngle": {
             "x": 0.0,
             "y": 0.0,
             "z": 0.0
           },
           "ColorDiffuse": {
-            "r": 1.0,
-            "g": 1.0,
-            "b": 1.0
+            "r": 0.255,
+            "g": 0.255,
+            "b": 0.255
           },
           "Tags": [],
           "LayoutGroupSortIndex": 0,
@@ -2510,7 +2453,7 @@
           "HideWhenFaceDown": false,
           "Hands": false,
           "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Tokens/Art/sinewed-2.png",
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Tokens/Art/pdf-team-emblem.png",
             "ImageSecondaryURL": "",
             "ImageScalar": 1.0,
             "WidthScale": 0.0,
@@ -2525,7 +2468,7 @@
       }
     },
     {
-      "GUID": "51a02c",
+      "GUID": "51a02b",
       "Name": "Custom_Token",
       "Transform": {
         "posX": 2.84,
@@ -2539,8 +2482,8 @@
         "scaleZ": 0.206
       },
       "Nickname": "Barbed",
-      "Description": "Chaos Cult\n[FFCF8C]1  Ready    2  Used[-]",
-      "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kt_team_rules_chaos_cult-klbi4z9dd8-w1mltgicbg.pdf",
+      "Description": "Chaos Cult  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+      "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kt_team_rules_chaos_cult-klbi4z9dd8-w1mltgicbg.pdf#page=1",
       "AltLookAngle": {
         "x": 0.0,
         "y": 0.0,
@@ -2567,7 +2510,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Tokens/Art/barbed.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Tokens/Art/pdf-team-emblem.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -2580,7 +2523,7 @@
       },
       "States": {
         "2": {
-          "GUID": "51a02d",
+          "GUID": "51a02c",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 2.84,
@@ -2594,17 +2537,17 @@
             "scaleZ": 0.206
           },
           "Nickname": "Barbed - Used",
-          "Description": "Chaos Cult\n[FFCF8C]1  Ready    2  Used[-]",
-          "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kt_team_rules_chaos_cult-klbi4z9dd8-w1mltgicbg.pdf",
+          "Description": "Chaos Cult  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kt_team_rules_chaos_cult-klbi4z9dd8-w1mltgicbg.pdf#page=1",
           "AltLookAngle": {
             "x": 0.0,
             "y": 0.0,
             "z": 0.0
           },
           "ColorDiffuse": {
-            "r": 1.0,
-            "g": 1.0,
-            "b": 1.0
+            "r": 0.255,
+            "g": 0.255,
+            "b": 0.255
           },
           "Tags": [],
           "LayoutGroupSortIndex": 0,
@@ -2622,7 +2565,7 @@
           "HideWhenFaceDown": false,
           "Hands": false,
           "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Tokens/Art/barbed-2.png",
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Tokens/Art/pdf-team-emblem.png",
             "ImageSecondaryURL": "",
             "ImageScalar": 1.0,
             "WidthScale": 0.0,
@@ -2637,7 +2580,7 @@
       }
     },
     {
-      "GUID": "51a02e",
+      "GUID": "51a02d",
       "Name": "Custom_Token",
       "Transform": {
         "posX": 4.26,
@@ -2651,8 +2594,8 @@
         "scaleZ": 0.206
       },
       "Nickname": "Mutation",
-      "Description": "Chaos Cult\n[FFCF8C]1  Ready    2  Used[-]",
-      "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kt_team_rules_chaos_cult-klbi4z9dd8-w1mltgicbg.pdf",
+      "Description": "Chaos Cult  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+      "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kt_team_rules_chaos_cult-klbi4z9dd8-w1mltgicbg.pdf#page=1",
       "AltLookAngle": {
         "x": 0.0,
         "y": 0.0,
@@ -2679,7 +2622,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Tokens/Art/mutation.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Tokens/Art/pdf-team-emblem.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -2692,7 +2635,7 @@
       },
       "States": {
         "2": {
-          "GUID": "51a02f",
+          "GUID": "51a02e",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 4.26,
@@ -2706,17 +2649,17 @@
             "scaleZ": 0.206
           },
           "Nickname": "Mutation - Used",
-          "Description": "Chaos Cult\n[FFCF8C]1  Ready    2  Used[-]",
-          "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kt_team_rules_chaos_cult-klbi4z9dd8-w1mltgicbg.pdf",
+          "Description": "Chaos Cult  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kt_team_rules_chaos_cult-klbi4z9dd8-w1mltgicbg.pdf#page=1",
           "AltLookAngle": {
             "x": 0.0,
             "y": 0.0,
             "z": 0.0
           },
           "ColorDiffuse": {
-            "r": 1.0,
-            "g": 1.0,
-            "b": 1.0
+            "r": 0.255,
+            "g": 0.255,
+            "b": 0.255
           },
           "Tags": [],
           "LayoutGroupSortIndex": 0,
@@ -2734,7 +2677,7 @@
           "HideWhenFaceDown": false,
           "Hands": false,
           "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Tokens/Art/mutation-2.png",
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Tokens/Art/pdf-team-emblem.png",
             "ImageSecondaryURL": "",
             "ImageScalar": 1.0,
             "WidthScale": 0.0,
@@ -2749,7 +2692,7 @@
       }
     },
     {
-      "GUID": "51a030",
+      "GUID": "51a02f",
       "Name": "Custom_Token",
       "Transform": {
         "posX": -3.55,
@@ -2763,8 +2706,8 @@
         "scaleZ": 0.206
       },
       "Nickname": "Mutation",
-      "Description": "Chaos Cult\n[FFCF8C]1  Ready    2  Used[-]",
-      "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kt_team_rules_chaos_cult-klbi4z9dd8-w1mltgicbg.pdf",
+      "Description": "Chaos Cult  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+      "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kt_team_rules_chaos_cult-klbi4z9dd8-w1mltgicbg.pdf#page=1",
       "AltLookAngle": {
         "x": 0.0,
         "y": 0.0,
@@ -2791,7 +2734,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Tokens/Art/mutation.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Tokens/Art/pdf-team-emblem.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -2804,7 +2747,7 @@
       },
       "States": {
         "2": {
-          "GUID": "51a031",
+          "GUID": "51a030",
           "Name": "Custom_Token",
           "Transform": {
             "posX": -3.55,
@@ -2818,17 +2761,17 @@
             "scaleZ": 0.206
           },
           "Nickname": "Mutation - Used",
-          "Description": "Chaos Cult\n[FFCF8C]1  Ready    2  Used[-]",
-          "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kt_team_rules_chaos_cult-klbi4z9dd8-w1mltgicbg.pdf",
+          "Description": "Chaos Cult  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kt_team_rules_chaos_cult-klbi4z9dd8-w1mltgicbg.pdf#page=1",
           "AltLookAngle": {
             "x": 0.0,
             "y": 0.0,
             "z": 0.0
           },
           "ColorDiffuse": {
-            "r": 1.0,
-            "g": 1.0,
-            "b": 1.0
+            "r": 0.255,
+            "g": 0.255,
+            "b": 0.255
           },
           "Tags": [],
           "LayoutGroupSortIndex": 0,
@@ -2846,7 +2789,7 @@
           "HideWhenFaceDown": false,
           "Hands": false,
           "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Tokens/Art/mutation-2.png",
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Tokens/Art/pdf-team-emblem.png",
             "ImageSecondaryURL": "",
             "ImageScalar": 1.0,
             "WidthScale": 0.0,
@@ -2861,7 +2804,7 @@
       }
     },
     {
-      "GUID": "51a032",
+      "GUID": "51a031",
       "Name": "Custom_Token",
       "Transform": {
         "posX": -2.13,
@@ -2875,8 +2818,8 @@
         "scaleZ": 0.206
       },
       "Nickname": "Mutation",
-      "Description": "Chaos Cult\n[FFCF8C]1  Ready    2  Used[-]",
-      "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kt_team_rules_chaos_cult-klbi4z9dd8-w1mltgicbg.pdf",
+      "Description": "Chaos Cult  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+      "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kt_team_rules_chaos_cult-klbi4z9dd8-w1mltgicbg.pdf#page=1",
       "AltLookAngle": {
         "x": 0.0,
         "y": 0.0,
@@ -2903,7 +2846,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Tokens/Art/mutation.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Tokens/Art/pdf-team-emblem.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -2916,7 +2859,7 @@
       },
       "States": {
         "2": {
-          "GUID": "51a033",
+          "GUID": "51a032",
           "Name": "Custom_Token",
           "Transform": {
             "posX": -2.13,
@@ -2930,17 +2873,17 @@
             "scaleZ": 0.206
           },
           "Nickname": "Mutation - Used",
-          "Description": "Chaos Cult\n[FFCF8C]1  Ready    2  Used[-]",
-          "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kt_team_rules_chaos_cult-klbi4z9dd8-w1mltgicbg.pdf",
+          "Description": "Chaos Cult  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kt_team_rules_chaos_cult-klbi4z9dd8-w1mltgicbg.pdf#page=1",
           "AltLookAngle": {
             "x": 0.0,
             "y": 0.0,
             "z": 0.0
           },
           "ColorDiffuse": {
-            "r": 1.0,
-            "g": 1.0,
-            "b": 1.0
+            "r": 0.255,
+            "g": 0.255,
+            "b": 0.255
           },
           "Tags": [],
           "LayoutGroupSortIndex": 0,
@@ -2958,7 +2901,7 @@
           "HideWhenFaceDown": false,
           "Hands": false,
           "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Tokens/Art/mutation-2.png",
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Tokens/Art/pdf-team-emblem.png",
             "ImageSecondaryURL": "",
             "ImageScalar": 1.0,
             "WidthScale": 0.0,
@@ -2973,7 +2916,7 @@
       }
     },
     {
-      "GUID": "51a034",
+      "GUID": "51a033",
       "Name": "Custom_Token",
       "Transform": {
         "posX": -0.71,
@@ -2987,8 +2930,8 @@
         "scaleZ": 0.206
       },
       "Nickname": "Baleful Script",
-      "Description": "Chaos Cult\n[FFCF8C]1  Ready    2  Used[-]",
-      "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kt_team_rules_chaos_cult-klbi4z9dd8-w1mltgicbg.pdf",
+      "Description": "Chaos Cult  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+      "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kt_team_rules_chaos_cult-klbi4z9dd8-w1mltgicbg.pdf#page=1",
       "AltLookAngle": {
         "x": 0.0,
         "y": 0.0,
@@ -3015,7 +2958,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Tokens/Art/baleful-script.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Tokens/Art/pdf-team-emblem.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -3028,7 +2971,7 @@
       },
       "States": {
         "2": {
-          "GUID": "51a035",
+          "GUID": "51a034",
           "Name": "Custom_Token",
           "Transform": {
             "posX": -0.71,
@@ -3042,17 +2985,17 @@
             "scaleZ": 0.206
           },
           "Nickname": "Baleful Script - Used",
-          "Description": "Chaos Cult\n[FFCF8C]1  Ready    2  Used[-]",
-          "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kt_team_rules_chaos_cult-klbi4z9dd8-w1mltgicbg.pdf",
+          "Description": "Chaos Cult  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kt_team_rules_chaos_cult-klbi4z9dd8-w1mltgicbg.pdf#page=1",
           "AltLookAngle": {
             "x": 0.0,
             "y": 0.0,
             "z": 0.0
           },
           "ColorDiffuse": {
-            "r": 1.0,
-            "g": 1.0,
-            "b": 1.0
+            "r": 0.255,
+            "g": 0.255,
+            "b": 0.255
           },
           "Tags": [],
           "LayoutGroupSortIndex": 0,
@@ -3070,7 +3013,7 @@
           "HideWhenFaceDown": false,
           "Hands": false,
           "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Tokens/Art/baleful-script-2.png",
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Tokens/Art/pdf-team-emblem.png",
             "ImageSecondaryURL": "",
             "ImageScalar": 1.0,
             "WidthScale": 0.0,
@@ -3085,7 +3028,7 @@
       }
     },
     {
-      "GUID": "51a036",
+      "GUID": "51a035",
       "Name": "Custom_Token",
       "Transform": {
         "posX": 0.71,
@@ -3099,8 +3042,8 @@
         "scaleZ": 0.206
       },
       "Nickname": "Unholy Talisman",
-      "Description": "Chaos Cult\n[FFCF8C]1  Ready    2  Used[-]",
-      "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kt_team_rules_chaos_cult-klbi4z9dd8-w1mltgicbg.pdf",
+      "Description": "Chaos Cult  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+      "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kt_team_rules_chaos_cult-klbi4z9dd8-w1mltgicbg.pdf#page=1",
       "AltLookAngle": {
         "x": 0.0,
         "y": 0.0,
@@ -3127,7 +3070,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Tokens/Art/unholy-talisman.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Tokens/Art/pdf-team-emblem.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -3140,7 +3083,7 @@
       },
       "States": {
         "2": {
-          "GUID": "51a037",
+          "GUID": "51a036",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 0.71,
@@ -3154,17 +3097,17 @@
             "scaleZ": 0.206
           },
           "Nickname": "Unholy Talisman - Used",
-          "Description": "Chaos Cult\n[FFCF8C]1  Ready    2  Used[-]",
-          "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kt_team_rules_chaos_cult-klbi4z9dd8-w1mltgicbg.pdf",
+          "Description": "Chaos Cult  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kt_team_rules_chaos_cult-klbi4z9dd8-w1mltgicbg.pdf#page=1",
           "AltLookAngle": {
             "x": 0.0,
             "y": 0.0,
             "z": 0.0
           },
           "ColorDiffuse": {
-            "r": 1.0,
-            "g": 1.0,
-            "b": 1.0
+            "r": 0.255,
+            "g": 0.255,
+            "b": 0.255
           },
           "Tags": [],
           "LayoutGroupSortIndex": 0,
@@ -3182,7 +3125,7 @@
           "HideWhenFaceDown": false,
           "Hands": false,
           "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Tokens/Art/unholy-talisman-2.png",
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Tokens/Art/pdf-team-emblem.png",
             "ImageSecondaryURL": "",
             "ImageScalar": 1.0,
             "WidthScale": 0.0,
@@ -3197,7 +3140,7 @@
       }
     },
     {
-      "GUID": "51a038",
+      "GUID": "51a037",
       "Name": "Custom_Token",
       "Transform": {
         "posX": 2.13,
@@ -3211,8 +3154,8 @@
         "scaleZ": 0.206
       },
       "Nickname": "Vile Blessing",
-      "Description": "Chaos Cult\n[FFCF8C]1  Ready    2  Used[-]",
-      "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kt_team_rules_chaos_cult-klbi4z9dd8-w1mltgicbg.pdf",
+      "Description": "Chaos Cult  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+      "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kt_team_rules_chaos_cult-klbi4z9dd8-w1mltgicbg.pdf#page=1",
       "AltLookAngle": {
         "x": 0.0,
         "y": 0.0,
@@ -3239,7 +3182,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Tokens/Art/vile-blessing.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Tokens/Art/pdf-team-emblem.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -3252,7 +3195,7 @@
       },
       "States": {
         "2": {
-          "GUID": "51a039",
+          "GUID": "51a038",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 2.13,
@@ -3266,17 +3209,17 @@
             "scaleZ": 0.206
           },
           "Nickname": "Vile Blessing - Used",
-          "Description": "Chaos Cult\n[FFCF8C]1  Ready    2  Used[-]",
-          "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kt_team_rules_chaos_cult-klbi4z9dd8-w1mltgicbg.pdf",
+          "Description": "Chaos Cult  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kt_team_rules_chaos_cult-klbi4z9dd8-w1mltgicbg.pdf#page=1",
           "AltLookAngle": {
             "x": 0.0,
             "y": 0.0,
             "z": 0.0
           },
           "ColorDiffuse": {
-            "r": 1.0,
-            "g": 1.0,
-            "b": 1.0
+            "r": 0.255,
+            "g": 0.255,
+            "b": 0.255
           },
           "Tags": [],
           "LayoutGroupSortIndex": 0,
@@ -3294,7 +3237,7 @@
           "HideWhenFaceDown": false,
           "Hands": false,
           "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Tokens/Art/vile-blessing-2.png",
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Tokens/Art/pdf-team-emblem.png",
             "ImageSecondaryURL": "",
             "ImageScalar": 1.0,
             "WidthScale": 0.0,
@@ -3309,7 +3252,7 @@
       }
     },
     {
-      "GUID": "51a03a",
+      "GUID": "51a039",
       "Name": "Custom_Token",
       "Transform": {
         "posX": 3.55,
@@ -3323,8 +3266,8 @@
         "scaleZ": 0.22784
       },
       "Nickname": "Malefic Vortex Marker",
-      "Description": "Chaos Cult",
-      "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kt_team_rules_chaos_cult-klbi4z9dd8-w1mltgicbg.pdf",
+      "Description": "Chaos Cult  /  Optional reminder using the PDF team emblem",
+      "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kt_team_rules_chaos_cult-klbi4z9dd8-w1mltgicbg.pdf#page=1",
       "AltLookAngle": {
         "x": 0.0,
         "y": 0.0,
@@ -3351,7 +3294,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Tokens/Art/malefic-vortex-marker.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/chaos-cult/Tokens/Art/pdf-team-emblem.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,

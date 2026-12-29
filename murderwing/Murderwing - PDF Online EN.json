@@ -31,7 +31,7 @@
         "scaleZ": 1.27
       },
       "Nickname": "Murderwing - Operatives",
-      "Description": "[FB9569]MURDERWING[-]   /   9 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
+      "Description": "[FF793F]MURDERWING[-]   /   9 cards   /   EN\nRight-click to search. Hold Alt to inspect. Press F to flip.",
       "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_murderwing-zxllmaqp3f-lgnyy66vvq.pdf",
       "AltLookAngle": {
         "x": 0.0,
@@ -61,12 +61,12 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "4001": {
-          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/Face-01.jpg",
-          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/Back-01.jpg",
+          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/PDF-Face-01.jpg",
+          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/PDF-Back-01.jpg",
           "NumWidth": 2,
           "NumHeight": 5,
-          "BackIsHidden": true,
-          "UniqueBack": false,
+          "BackIsHidden": false,
+          "UniqueBack": true,
           "Type": 0
         }
       },
@@ -97,7 +97,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Murderwing Chaos Lord",
-          "Description": "[FB9569]MURDERWING[-]   /   Operatives   /   PDF p. 1\nPath to Damnation · Boons of Damnation",
+          "Description": "[FF793F]MURDERWING[-]   /   Operatives   /   PDF p. 1\nF to flip   /   PDF p. 1",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_murderwing-zxllmaqp3f-lgnyy66vvq.pdf#page=1",
           "AltLookAngle": {
             "x": 0.0,
@@ -128,12 +128,12 @@
           "CardID": 400100,
           "CustomDeck": {
             "4001": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/PDF-Back-01.jpg",
               "NumWidth": 2,
               "NumHeight": 5,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -153,7 +153,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Murderwing Champion",
-          "Description": "[FB9569]MURDERWING[-]   /   Operatives   /   PDF p. 1\nChaos Champion · Path to Glory",
+          "Description": "[FF793F]MURDERWING[-]   /   Operatives   /   PDF p. 1\nF to flip   /   PDF p. 1",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_murderwing-zxllmaqp3f-lgnyy66vvq.pdf#page=1",
           "AltLookAngle": {
             "x": 0.0,
@@ -184,12 +184,12 @@
           "CardID": 400101,
           "CustomDeck": {
             "4001": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/PDF-Back-01.jpg",
               "NumWidth": 2,
               "NumHeight": 5,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -209,7 +209,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Murderwing Curseclaw",
-          "Description": "[FB9569]MURDERWING[-]   /   Operatives   /   PDF p. 2\nFrenzied Attack · SNATCH · 1AP",
+          "Description": "[FF793F]MURDERWING[-]   /   Operatives   /   PDF p. 2\nF to flip   /   PDF p. 2",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_murderwing-zxllmaqp3f-lgnyy66vvq.pdf#page=2",
           "AltLookAngle": {
             "x": 0.0,
@@ -240,12 +240,12 @@
           "CardID": 400102,
           "CustomDeck": {
             "4001": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/PDF-Back-01.jpg",
               "NumWidth": 2,
               "NumHeight": 5,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -265,7 +265,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Murderwing Depredator",
-          "Description": "[FB9569]MURDERWING[-]   /   Operatives   /   PDF p. 2\nHorrifying Dismemberment · CARVING BLOW · 1AP",
+          "Description": "[FF793F]MURDERWING[-]   /   Operatives   /   PDF p. 2\nF to flip   /   PDF p. 2",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_murderwing-zxllmaqp3f-lgnyy66vvq.pdf#page=2",
           "AltLookAngle": {
             "x": 0.0,
@@ -296,12 +296,12 @@
           "CardID": 400103,
           "CustomDeck": {
             "4001": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/PDF-Back-01.jpg",
               "NumWidth": 2,
               "NumHeight": 5,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -321,7 +321,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Murderwing Huntmaster",
-          "Description": "[FB9569]MURDERWING[-]   /   Operatives   /   PDF p. 3\nPinned Prey · STRIKE FROM ABOVE · 1AP",
+          "Description": "[FF793F]MURDERWING[-]   /   Operatives   /   PDF p. 3",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_murderwing-zxllmaqp3f-lgnyy66vvq.pdf#page=3",
           "AltLookAngle": {
             "x": 0.0,
@@ -352,12 +352,12 @@
           "CardID": 400104,
           "CustomDeck": {
             "4001": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/PDF-Back-01.jpg",
               "NumWidth": 2,
               "NumHeight": 5,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -377,7 +377,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Murderwing Raptor",
-          "Description": "[FB9569]MURDERWING[-]   /   Operatives   /   PDF p. 3\nThrill of Flight",
+          "Description": "[FF793F]MURDERWING[-]   /   Operatives   /   PDF p. 3",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_murderwing-zxllmaqp3f-lgnyy66vvq.pdf#page=3",
           "AltLookAngle": {
             "x": 0.0,
@@ -408,12 +408,12 @@
           "CardID": 400105,
           "CustomDeck": {
             "4001": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/PDF-Back-01.jpg",
               "NumWidth": 2,
               "NumHeight": 5,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -433,7 +433,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Murderwing Shrieker",
-          "Description": "[FB9569]MURDERWING[-]   /   Operatives   /   PDF p. 3\nModified Vox-casters · SHRIEK · 1AP",
+          "Description": "[FF793F]MURDERWING[-]   /   Operatives   /   PDF p. 3\nF to flip   /   PDF p. 3",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_murderwing-zxllmaqp3f-lgnyy66vvq.pdf#page=3",
           "AltLookAngle": {
             "x": 0.0,
@@ -464,12 +464,12 @@
           "CardID": 400106,
           "CustomDeck": {
             "4001": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/PDF-Back-01.jpg",
               "NumWidth": 2,
               "NumHeight": 5,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -489,7 +489,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Murderwing Skysear",
-          "Description": "[FB9569]MURDERWING[-]   /   Operatives   /   PDF p. 4",
+          "Description": "[FF793F]MURDERWING[-]   /   Operatives   /   PDF p. 4",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_murderwing-zxllmaqp3f-lgnyy66vvq.pdf#page=4",
           "AltLookAngle": {
             "x": 0.0,
@@ -520,12 +520,12 @@
           "CardID": 400107,
           "CustomDeck": {
             "4001": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/PDF-Back-01.jpg",
               "NumWidth": 2,
               "NumHeight": 5,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -545,7 +545,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Murderwing Warp Talon",
-          "Description": "[FB9569]MURDERWING[-]   /   Operatives   /   PDF p. 4\nSlice the Veil",
+          "Description": "[FF793F]MURDERWING[-]   /   Operatives   /   PDF p. 4",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_murderwing-zxllmaqp3f-lgnyy66vvq.pdf#page=4",
           "AltLookAngle": {
             "x": 0.0,
@@ -576,12 +576,12 @@
           "CardID": 400108,
           "CustomDeck": {
             "4001": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/PDF-Back-01.jpg",
               "NumWidth": 2,
               "NumHeight": 5,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -603,7 +603,7 @@
         "scaleZ": 1.27
       },
       "Nickname": "Murderwing - Faction Rules",
-      "Description": "[73CAFA]MURDERWING[-]   /   7 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
+      "Description": "[FF793F]MURDERWING[-]   /   7 cards   /   EN\nRight-click to search. Hold Alt to inspect. Press F to flip.",
       "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_murderwing-zxllmaqp3f-lgnyy66vvq.pdf",
       "AltLookAngle": {
         "x": 0.0,
@@ -633,12 +633,12 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "4002": {
-          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/Face-02.jpg",
-          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/Back-02.jpg",
+          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/PDF-Face-02.jpg",
+          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/PDF-Back-02.jpg",
           "NumWidth": 4,
           "NumHeight": 2,
-          "BackIsHidden": true,
-          "UniqueBack": false,
+          "BackIsHidden": false,
+          "UniqueBack": true,
           "Type": 0
         }
       },
@@ -666,8 +666,8 @@
             "scaleY": 1.0,
             "scaleZ": 1.27
           },
-          "Nickname": "Operative index",
-          "Description": "[73CAFA]MURDERWING[-]   /   Faction rules   /   PDF p. 5\nRECON, SEEK & DESTROY",
+          "Nickname": "Murderwing Kill Team",
+          "Description": "[FF793F]MURDERWING[-]   /   Faction rules   /   PDF p. 5\nF to flip   /   PDF p. 5",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_murderwing-zxllmaqp3f-lgnyy66vvq.pdf#page=5",
           "AltLookAngle": {
             "x": 0.0,
@@ -698,12 +698,12 @@
           "CardID": 400200,
           "CustomDeck": {
             "4002": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/Face-02.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/Back-02.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/PDF-Face-02.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/PDF-Back-02.jpg",
               "NumWidth": 4,
               "NumHeight": 2,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -723,7 +723,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Jump Pack",
-          "Description": "[73CAFA]MURDERWING[-]   /   Faction rules   /   PDF p. 5\nCharge, Fall Back or Reposition / Check boost range",
+          "Description": "[FF793F]MURDERWING[-]   /   Faction rules   /   PDF p. 5\nF to flip   /   PDF p. 5",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_murderwing-zxllmaqp3f-lgnyy66vvq.pdf#page=5",
           "AltLookAngle": {
             "x": 0.0,
@@ -754,12 +754,12 @@
           "CardID": 400201,
           "CustomDeck": {
             "4002": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/Face-02.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/Back-02.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/PDF-Face-02.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/PDF-Back-02.jpg",
               "NumWidth": 4,
               "NumHeight": 2,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -779,7 +779,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Jump Pack Example",
-          "Description": "[73CAFA]MURDERWING[-]   /   Faction rules   /   PDF p. 6\nBoost example / Find the starting position",
+          "Description": "[FF793F]MURDERWING[-]   /   Faction rules   /   PDF p. 6",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_murderwing-zxllmaqp3f-lgnyy66vvq.pdf#page=6",
           "AltLookAngle": {
             "x": 0.0,
@@ -810,12 +810,12 @@
           "CardID": 400202,
           "CustomDeck": {
             "4002": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/Face-02.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/Back-02.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/PDF-Face-02.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/PDF-Back-02.jpg",
               "NumWidth": 4,
               "NumHeight": 2,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -835,7 +835,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Boost Actions",
-          "Description": "[73CAFA]MURDERWING[-]   /   Faction rules   /   PDF p. 6\nWhile boosting / Check available actions",
+          "Description": "[FF793F]MURDERWING[-]   /   Faction rules   /   PDF p. 6",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_murderwing-zxllmaqp3f-lgnyy66vvq.pdf#page=6",
           "AltLookAngle": {
             "x": 0.0,
@@ -866,12 +866,12 @@
           "CardID": 400203,
           "CustomDeck": {
             "4002": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/Face-02.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/Back-02.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/PDF-Face-02.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/PDF-Back-02.jpg",
               "NumWidth": 4,
               "NumHeight": 2,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -891,7 +891,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Boost Actions Example",
-          "Description": "[73CAFA]MURDERWING[-]   /   Faction rules   /   PDF p. 6\nBoost example / Compare the base to the boost zone",
+          "Description": "[FF793F]MURDERWING[-]   /   Faction rules   /   PDF p. 6",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_murderwing-zxllmaqp3f-lgnyy66vvq.pdf#page=6",
           "AltLookAngle": {
             "x": 0.0,
@@ -922,12 +922,12 @@
           "CardID": 400204,
           "CustomDeck": {
             "4002": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/Face-02.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/Back-02.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/PDF-Face-02.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/PDF-Back-02.jpg",
               "NumWidth": 4,
               "NumHeight": 2,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -947,7 +947,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Astartes",
-          "Description": "[73CAFA]MURDERWING[-]   /   Faction rules   /   PDF p. 6\nDouble Shoot or double Fight / Check weapon limits",
+          "Description": "[FF793F]MURDERWING[-]   /   Faction rules   /   PDF p. 6",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_murderwing-zxllmaqp3f-lgnyy66vvq.pdf#page=6",
           "AltLookAngle": {
             "x": 0.0,
@@ -978,12 +978,12 @@
           "CardID": 400205,
           "CustomDeck": {
             "4002": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/Face-02.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/Back-02.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/PDF-Face-02.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/PDF-Back-02.jpg",
               "NumWidth": 4,
               "NumHeight": 2,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -1002,8 +1002,8 @@
             "scaleY": 1.0,
             "scaleZ": 1.27
           },
-          "Nickname": "Token guide",
-          "Description": "[73CAFA]MURDERWING[-]   /   Faction rules   /   PDF p. 7\nNUMBER KEYS   /   SWITCH STATES",
+          "Nickname": "Marker/Token Guide",
+          "Description": "[FF793F]MURDERWING[-]   /   Faction rules   /   PDF p. 7",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_murderwing-zxllmaqp3f-lgnyy66vvq.pdf#page=7",
           "AltLookAngle": {
             "x": 0.0,
@@ -1034,12 +1034,12 @@
           "CardID": 400206,
           "CustomDeck": {
             "4002": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/Face-02.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/Back-02.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/PDF-Face-02.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/PDF-Back-02.jpg",
               "NumWidth": 4,
               "NumHeight": 2,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -1061,7 +1061,7 @@
         "scaleZ": 1.27
       },
       "Nickname": "Murderwing - Strategy Ploys",
-      "Description": "[60DFC8]MURDERWING[-]   /   4 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
+      "Description": "[FF793F]MURDERWING[-]   /   4 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
       "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_murderwing-zxllmaqp3f-lgnyy66vvq.pdf",
       "AltLookAngle": {
         "x": 0.0,
@@ -1091,8 +1091,8 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "4003": {
-          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/Face-03.jpg",
-          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/Back-03.jpg",
+          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/PDF-Face-03.jpg",
+          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/PDF-Back-03.jpg",
           "NumWidth": 3,
           "NumHeight": 2,
           "BackIsHidden": true,
@@ -1122,7 +1122,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Predators Above",
-          "Description": "[60DFC8]MURDERWING[-]   /   Strategy ploys   /   PDF p. 7\nElevation 2″+ or Boost / Balanced",
+          "Description": "[FF793F]MURDERWING[-]   /   Strategy ploys   /   PDF p. 7",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_murderwing-zxllmaqp3f-lgnyy66vvq.pdf#page=7",
           "AltLookAngle": {
             "x": 0.0,
@@ -1153,8 +1153,8 @@
           "CardID": 400300,
           "CustomDeck": {
             "4003": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/Face-03.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/Back-03.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/PDF-Face-03.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/PDF-Back-03.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1178,7 +1178,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Cull The Weak",
-          "Description": "[60DFC8]MURDERWING[-]   /   Strategy ploys   /   PDF p. 7\nLower, reduced APL or wounded / Punishing",
+          "Description": "[FF793F]MURDERWING[-]   /   Strategy ploys   /   PDF p. 7",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_murderwing-zxllmaqp3f-lgnyy66vvq.pdf#page=7",
           "AltLookAngle": {
             "x": 0.0,
@@ -1209,8 +1209,8 @@
           "CardID": 400301,
           "CustomDeck": {
             "4003": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/Face-03.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/Back-03.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/PDF-Face-03.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/PDF-Back-03.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1234,7 +1234,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Nightmare On High",
-          "Description": "[60DFC8]MURDERWING[-]   /   Strategy ploys   /   PDF p. 7\nHigh or boosted / Defence reroll",
+          "Description": "[FF793F]MURDERWING[-]   /   Strategy ploys   /   PDF p. 7",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_murderwing-zxllmaqp3f-lgnyy66vvq.pdf#page=7",
           "AltLookAngle": {
             "x": 0.0,
@@ -1265,8 +1265,8 @@
           "CardID": 400302,
           "CustomDeck": {
             "4003": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/Face-03.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/Back-03.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/PDF-Face-03.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/PDF-Back-03.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1290,7 +1290,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Instil Fear",
-          "Description": "[60DFC8]MURDERWING[-]   /   Strategy ploys   /   PDF p. 8\nMelee / Reduce normal damage of 3+ by 1",
+          "Description": "[FF793F]MURDERWING[-]   /   Strategy ploys   /   PDF p. 8",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_murderwing-zxllmaqp3f-lgnyy66vvq.pdf#page=8",
           "AltLookAngle": {
             "x": 0.0,
@@ -1321,8 +1321,8 @@
           "CardID": 400303,
           "CustomDeck": {
             "4003": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/Face-03.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/Back-03.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/PDF-Face-03.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/PDF-Back-03.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1348,7 +1348,7 @@
         "scaleZ": 1.27
       },
       "Nickname": "Murderwing - Firefight Ploys",
-      "Description": "[FFCC6E]MURDERWING[-]   /   4 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
+      "Description": "[FF793F]MURDERWING[-]   /   4 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
       "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_murderwing-zxllmaqp3f-lgnyy66vvq.pdf",
       "AltLookAngle": {
         "x": 0.0,
@@ -1378,8 +1378,8 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "4004": {
-          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/Face-04.jpg",
-          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/Back-04.jpg",
+          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/PDF-Face-04.jpg",
+          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/PDF-Back-04.jpg",
           "NumWidth": 3,
           "NumHeight": 2,
           "BackIsHidden": true,
@@ -1409,7 +1409,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Malicious Narcissism",
-          "Description": "[FFCC6E]MURDERWING[-]   /   Firefight ploys   /   PDF p. 8\nLast ready fighter / Delay activation",
+          "Description": "[FF793F]MURDERWING[-]   /   Firefight ploys   /   PDF p. 8",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_murderwing-zxllmaqp3f-lgnyy66vvq.pdf#page=8",
           "AltLookAngle": {
             "x": 0.0,
@@ -1440,8 +1440,8 @@
           "CardID": 400400,
           "CustomDeck": {
             "4004": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/Face-04.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/Back-04.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/PDF-Face-04.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/PDF-Back-04.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1465,7 +1465,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Murderous Descent",
-          "Description": "[FFCC6E]MURDERWING[-]   /   Firefight ploys   /   PDF p. 8\nEnemy finishes below / Reaction charge",
+          "Description": "[FF793F]MURDERWING[-]   /   Firefight ploys   /   PDF p. 8",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_murderwing-zxllmaqp3f-lgnyy66vvq.pdf#page=8",
           "AltLookAngle": {
             "x": 0.0,
@@ -1496,8 +1496,8 @@
           "CardID": 400401,
           "CustomDeck": {
             "4004": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/Face-04.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/Back-04.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/PDF-Face-04.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/PDF-Back-04.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1521,7 +1521,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Long Forgotten Honour",
-          "Description": "[FFCC6E]MURDERWING[-]   /   Firefight ploys   /   PDF p. 8\nSpend melee crit / Free 3″ withdrawal",
+          "Description": "[FF793F]MURDERWING[-]   /   Firefight ploys   /   PDF p. 8",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_murderwing-zxllmaqp3f-lgnyy66vvq.pdf#page=8",
           "AltLookAngle": {
             "x": 0.0,
@@ -1552,8 +1552,8 @@
           "CardID": 400402,
           "CustomDeck": {
             "4004": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/Face-04.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/Back-04.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/PDF-Face-04.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/PDF-Back-04.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1577,7 +1577,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Wings Of Darkness",
-          "Description": "[FFCC6E]MURDERWING[-]   /   Firefight ploys   /   PDF p. 9\nBoosted movement +3″ / No attacks",
+          "Description": "[FF793F]MURDERWING[-]   /   Firefight ploys   /   PDF p. 9",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_murderwing-zxllmaqp3f-lgnyy66vvq.pdf#page=9",
           "AltLookAngle": {
             "x": 0.0,
@@ -1608,8 +1608,8 @@
           "CardID": 400403,
           "CustomDeck": {
             "4004": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/Face-04.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/Back-04.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/PDF-Face-04.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/PDF-Back-04.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1635,7 +1635,7 @@
         "scaleZ": 1.27
       },
       "Nickname": "Murderwing - Faction Equipment",
-      "Description": "[B1A9FF]MURDERWING[-]   /   4 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
+      "Description": "[FF793F]MURDERWING[-]   /   4 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
       "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_murderwing-zxllmaqp3f-lgnyy66vvq.pdf",
       "AltLookAngle": {
         "x": 0.0,
@@ -1665,8 +1665,8 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "4005": {
-          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/Face-05.jpg",
-          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/Back-05.jpg",
+          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/PDF-Face-05.jpg",
+          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/PDF-Back-05.jpg",
           "NumWidth": 3,
           "NumHeight": 2,
           "BackIsHidden": true,
@@ -1696,7 +1696,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Bladefins",
-          "Description": "[B1A9FF]MURDERWING[-]   /   Faction equipment   /   PDF p. 9\nSlice from Above / 1 AP, D3+1 damage",
+          "Description": "[FF793F]MURDERWING[-]   /   Faction equipment   /   PDF p. 9",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_murderwing-zxllmaqp3f-lgnyy66vvq.pdf#page=9",
           "AltLookAngle": {
             "x": 0.0,
@@ -1727,8 +1727,8 @@
           "CardID": 400500,
           "CustomDeck": {
             "4005": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/Face-05.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/Back-05.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/PDF-Face-05.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/PDF-Back-05.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1752,7 +1752,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Clawed Armour",
-          "Description": "[B1A9FF]MURDERWING[-]   /   Faction equipment   /   PDF p. 9\nBoost into contact / 1 damage",
+          "Description": "[FF793F]MURDERWING[-]   /   Faction equipment   /   PDF p. 9",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_murderwing-zxllmaqp3f-lgnyy66vvq.pdf#page=9",
           "AltLookAngle": {
             "x": 0.0,
@@ -1783,8 +1783,8 @@
           "CardID": 400501,
           "CustomDeck": {
             "4005": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/Face-05.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/Back-05.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/PDF-Face-05.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/PDF-Back-05.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1808,7 +1808,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Warp Fuel",
-          "Description": "[B1A9FF]MURDERWING[-]   /   Faction equipment   /   PDF p. 9\nEnemy withdraws / Move up to 3″",
+          "Description": "[FF793F]MURDERWING[-]   /   Faction equipment   /   PDF p. 9",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_murderwing-zxllmaqp3f-lgnyy66vvq.pdf#page=9",
           "AltLookAngle": {
             "x": 0.0,
@@ -1839,8 +1839,8 @@
           "CardID": 400502,
           "CustomDeck": {
             "4005": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/Face-05.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/Back-05.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/PDF-Face-05.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/PDF-Back-05.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1864,7 +1864,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Vox-Casters",
-          "Description": "[B1A9FF]MURDERWING[-]   /   Faction equipment   /   PDF p. 10\nVox-cry / Stun check within 2″",
+          "Description": "[FF793F]MURDERWING[-]   /   Faction equipment   /   PDF p. 10",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_murderwing-zxllmaqp3f-lgnyy66vvq.pdf#page=10",
           "AltLookAngle": {
             "x": 0.0,
@@ -1895,8 +1895,8 @@
           "CardID": 400503,
           "CustomDeck": {
             "4005": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/Face-05.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/Back-05.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/PDF-Face-05.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Art/PDF-Back-05.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,

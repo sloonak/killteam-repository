@@ -31,7 +31,7 @@
         "scaleZ": 1.27
       },
       "Nickname": "Raveners - Operatives",
-      "Description": "[A1DF94]RAVENERS[-]   /   6 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
+      "Description": "[FF793F]RAVENERS[-]   /   6 cards   /   EN\nRight-click to search. Hold Alt to inspect. Press F to flip.",
       "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_raveners-h8bosc0ksi-2kdh46uw2b.pdf",
       "AltLookAngle": {
         "x": 0.0,
@@ -61,12 +61,12 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "4371": {
-          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/Face-01.jpg",
-          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/Back-01.jpg",
+          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/PDF-Face-01.jpg",
+          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/PDF-Back-01.jpg",
           "NumWidth": 2,
           "NumHeight": 4,
-          "BackIsHidden": true,
-          "UniqueBack": false,
+          "BackIsHidden": false,
+          "UniqueBack": true,
           "Type": 0
         }
       },
@@ -94,7 +94,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Ravener Prime",
-          "Description": "[A1DF94]RAVENERS[-]   /   Operatives   /   PDF p. 1\nNeuropredatory Crest · Synaptic Link",
+          "Description": "[FF793F]RAVENERS[-]   /   Operatives   /   PDF p. 1",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_raveners-h8bosc0ksi-2kdh46uw2b.pdf#page=1",
           "AltLookAngle": {
             "x": 0.0,
@@ -125,12 +125,12 @@
           "CardID": 437100,
           "CustomDeck": {
             "4371": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/PDF-Back-01.jpg",
               "NumWidth": 2,
               "NumHeight": 4,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -150,7 +150,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Ravener Felltalon",
-          "Description": "[A1DF94]RAVENERS[-]   /   Operatives   /   PDF p. 1\nPoison · TOXIC LUNGE · 1AP",
+          "Description": "[FF793F]RAVENERS[-]   /   Operatives   /   PDF p. 1\nF to flip   /   PDF p. 1",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_raveners-h8bosc0ksi-2kdh46uw2b.pdf#page=1",
           "AltLookAngle": {
             "x": 0.0,
@@ -181,12 +181,12 @@
           "CardID": 437101,
           "CustomDeck": {
             "4371": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/PDF-Back-01.jpg",
               "NumWidth": 2,
               "NumHeight": 4,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -206,7 +206,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Ravener Tremorscythe",
-          "Description": "[A1DF94]RAVENERS[-]   /   Operatives   /   PDF p. 1\nSubterranean Ambush · Hypersensory Hunter",
+          "Description": "[FF793F]RAVENERS[-]   /   Operatives   /   PDF p. 1",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_raveners-h8bosc0ksi-2kdh46uw2b.pdf#page=1",
           "AltLookAngle": {
             "x": 0.0,
@@ -237,12 +237,12 @@
           "CardID": 437102,
           "CustomDeck": {
             "4371": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/PDF-Back-01.jpg",
               "NumWidth": 2,
               "NumHeight": 4,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -262,7 +262,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Ravener Venomspitter",
-          "Description": "[A1DF94]RAVENERS[-]   /   Operatives   /   PDF p. 2\nPoison · DISTEND DORSAL SAC · 1AP",
+          "Description": "[FF793F]RAVENERS[-]   /   Operatives   /   PDF p. 2",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_raveners-h8bosc0ksi-2kdh46uw2b.pdf#page=2",
           "AltLookAngle": {
             "x": 0.0,
@@ -293,12 +293,12 @@
           "CardID": 437103,
           "CustomDeck": {
             "4371": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/PDF-Back-01.jpg",
               "NumWidth": 2,
               "NumHeight": 4,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -318,7 +318,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Ravener Warrior",
-          "Description": "[A1DF94]RAVENERS[-]   /   Operatives   /   PDF p. 2\nInstinctive Behaviour",
+          "Description": "[FF793F]RAVENERS[-]   /   Operatives   /   PDF p. 2",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_raveners-h8bosc0ksi-2kdh46uw2b.pdf#page=2",
           "AltLookAngle": {
             "x": 0.0,
@@ -349,12 +349,12 @@
           "CardID": 437104,
           "CustomDeck": {
             "4371": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/PDF-Back-01.jpg",
               "NumWidth": 2,
               "NumHeight": 4,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -374,7 +374,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Ravener Wrecker",
-          "Description": "[A1DF94]RAVENERS[-]   /   Operatives   /   PDF p. 2\nReinforced Carapace · Crush",
+          "Description": "[FF793F]RAVENERS[-]   /   Operatives   /   PDF p. 2",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_raveners-h8bosc0ksi-2kdh46uw2b.pdf#page=2",
           "AltLookAngle": {
             "x": 0.0,
@@ -405,12 +405,12 @@
           "CardID": 437105,
           "CustomDeck": {
             "4371": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/PDF-Back-01.jpg",
               "NumWidth": 2,
               "NumHeight": 4,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -432,7 +432,7 @@
         "scaleZ": 1.27
       },
       "Nickname": "Raveners - Faction Rules",
-      "Description": "[B1A9FF]RAVENERS[-]   /   5 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
+      "Description": "[FF793F]RAVENERS[-]   /   5 cards   /   EN\nRight-click to search. Hold Alt to inspect. Press F to flip.",
       "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_raveners-h8bosc0ksi-2kdh46uw2b.pdf",
       "AltLookAngle": {
         "x": 0.0,
@@ -462,12 +462,12 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "4372": {
-          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/Face-02.jpg",
-          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/Back-02.jpg",
+          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/PDF-Face-02.jpg",
+          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/PDF-Back-02.jpg",
           "NumWidth": 3,
           "NumHeight": 2,
-          "BackIsHidden": true,
-          "UniqueBack": false,
+          "BackIsHidden": false,
+          "UniqueBack": true,
           "Type": 0
         }
       },
@@ -493,8 +493,8 @@
             "scaleY": 1.0,
             "scaleZ": 1.27
           },
-          "Nickname": "Operative index",
-          "Description": "[B1A9FF]RAVENERS[-]   /   Faction rules   /   PDF p. 3\nINFILTRATION, SEEK & DESTROY",
+          "Nickname": "Raveners Kill Team",
+          "Description": "[FF793F]RAVENERS[-]   /   Faction rules   /   PDF p. 3",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_raveners-h8bosc0ksi-2kdh46uw2b.pdf#page=3",
           "AltLookAngle": {
             "x": 0.0,
@@ -525,12 +525,12 @@
           "CardID": 437200,
           "CustomDeck": {
             "4372": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/Face-02.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/Back-02.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/PDF-Face-02.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/PDF-Back-02.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -550,7 +550,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Burrow",
-          "Description": "[B1A9FF]RAVENERS[-]   /   Faction rules   /   PDF p. 3\nUNIQUE ACTION    /    1 AP",
+          "Description": "[FF793F]RAVENERS[-]   /   Faction rules   /   PDF p. 3\nF to flip   /   PDF p. 3",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_raveners-h8bosc0ksi-2kdh46uw2b.pdf#page=3",
           "AltLookAngle": {
             "x": 0.0,
@@ -581,12 +581,12 @@
           "CardID": 437201,
           "CustomDeck": {
             "4372": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/Face-02.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/Back-02.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/PDF-Face-02.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/PDF-Back-02.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -606,7 +606,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Tunnel",
-          "Description": "[B1A9FF]RAVENERS[-]   /   Faction rules   /   PDF p. 3\nStart at 0 / Extend to 4 in 5″ steps",
+          "Description": "[FF793F]RAVENERS[-]   /   Faction rules   /   PDF p. 3\nF to flip   /   PDF p. 4",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_raveners-h8bosc0ksi-2kdh46uw2b.pdf#page=3",
           "AltLookAngle": {
             "x": 0.0,
@@ -637,12 +637,12 @@
           "CardID": 437202,
           "CustomDeck": {
             "4372": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/Face-02.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/Back-02.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/PDF-Face-02.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/PDF-Back-02.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -662,7 +662,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Predatory Instincts",
-          "Description": "[B1A9FF]RAVENERS[-]   /   Faction rules   /   PDF p. 4\nFight twice / Counteract on either order",
+          "Description": "[FF793F]RAVENERS[-]   /   Faction rules   /   PDF p. 4",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_raveners-h8bosc0ksi-2kdh46uw2b.pdf#page=4",
           "AltLookAngle": {
             "x": 0.0,
@@ -693,12 +693,12 @@
           "CardID": 437203,
           "CustomDeck": {
             "4372": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/Face-02.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/Back-02.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/PDF-Face-02.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/PDF-Back-02.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -717,8 +717,8 @@
             "scaleY": 1.0,
             "scaleZ": 1.27
           },
-          "Nickname": "Token guide",
-          "Description": "[B1A9FF]RAVENERS[-]   /   Faction rules   /   PDF p. 4\nNUMBER KEYS   /   SWITCH STATES",
+          "Nickname": "Marker/Token Guide",
+          "Description": "[FF793F]RAVENERS[-]   /   Faction rules   /   PDF p. 4",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_raveners-h8bosc0ksi-2kdh46uw2b.pdf#page=4",
           "AltLookAngle": {
             "x": 0.0,
@@ -749,12 +749,12 @@
           "CardID": 437204,
           "CustomDeck": {
             "4372": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/Face-02.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/Back-02.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/PDF-Face-02.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/PDF-Back-02.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -776,7 +776,7 @@
         "scaleZ": 1.27
       },
       "Nickname": "Raveners - Strategy Ploys",
-      "Description": "[FB9569]RAVENERS[-]   /   4 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
+      "Description": "[FF793F]RAVENERS[-]   /   4 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
       "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_raveners-h8bosc0ksi-2kdh46uw2b.pdf",
       "AltLookAngle": {
         "x": 0.0,
@@ -806,8 +806,8 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "4373": {
-          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/Face-03.jpg",
-          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/Back-03.jpg",
+          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/PDF-Face-03.jpg",
+          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/PDF-Back-03.jpg",
           "NumWidth": 3,
           "NumHeight": 2,
           "BackIsHidden": true,
@@ -837,7 +837,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Death From Below",
-          "Description": "[FB9569]RAVENERS[-]   /   Strategy ploys   /   PDF p. 4\nFight after Burrow / Balanced, tunnel Ceaseless",
+          "Description": "[FF793F]RAVENERS[-]   /   Strategy ploys   /   PDF p. 4",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_raveners-h8bosc0ksi-2kdh46uw2b.pdf#page=4",
           "AltLookAngle": {
             "x": 0.0,
@@ -868,8 +868,8 @@
           "CardID": 437300,
           "CustomDeck": {
             "4373": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/Face-03.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/Back-03.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/PDF-Face-03.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/PDF-Back-03.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -893,7 +893,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Whipcord Emergence",
-          "Description": "[FB9569]RAVENERS[-]   /   Strategy ploys   /   PDF p. 5\nEmerge / Defence reroll",
+          "Description": "[FF793F]RAVENERS[-]   /   Strategy ploys   /   PDF p. 5",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_raveners-h8bosc0ksi-2kdh46uw2b.pdf#page=5",
           "AltLookAngle": {
             "x": 0.0,
@@ -924,8 +924,8 @@
           "CardID": 437301,
           "CustomDeck": {
             "4373": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/Face-03.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/Back-03.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/PDF-Face-03.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/PDF-Back-03.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -949,7 +949,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Writhe Out Of Sight",
-          "Description": "[FB9569]RAVENERS[-]   /   Strategy ploys   /   PDF p. 5\nFree Burrow / Tunnel movement option",
+          "Description": "[FF793F]RAVENERS[-]   /   Strategy ploys   /   PDF p. 5",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_raveners-h8bosc0ksi-2kdh46uw2b.pdf#page=5",
           "AltLookAngle": {
             "x": 0.0,
@@ -980,8 +980,8 @@
           "CardID": 437302,
           "CustomDeck": {
             "4373": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/Face-03.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/Back-03.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/PDF-Face-03.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/PDF-Back-03.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1005,7 +1005,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Tunnel Lurkers",
-          "Description": "[FB9569]RAVENERS[-]   /   Strategy ploys   /   PDF p. 5\nTunnel / Cover beyond 2″",
+          "Description": "[FF793F]RAVENERS[-]   /   Strategy ploys   /   PDF p. 5",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_raveners-h8bosc0ksi-2kdh46uw2b.pdf#page=5",
           "AltLookAngle": {
             "x": 0.0,
@@ -1036,8 +1036,8 @@
           "CardID": 437303,
           "CustomDeck": {
             "4373": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/Face-03.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/Back-03.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/PDF-Face-03.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/PDF-Back-03.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1063,7 +1063,7 @@
         "scaleZ": 1.27
       },
       "Nickname": "Raveners - Firefight Ploys",
-      "Description": "[ADDF76]RAVENERS[-]   /   4 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
+      "Description": "[FF793F]RAVENERS[-]   /   4 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
       "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_raveners-h8bosc0ksi-2kdh46uw2b.pdf",
       "AltLookAngle": {
         "x": 0.0,
@@ -1093,8 +1093,8 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "4374": {
-          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/Face-04.jpg",
-          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/Back-04.jpg",
+          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/PDF-Face-04.jpg",
+          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/PDF-Back-04.jpg",
           "NumWidth": 3,
           "NumHeight": 2,
           "BackIsHidden": true,
@@ -1124,7 +1124,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Slithering Evasion",
-          "Description": "[ADDF76]RAVENERS[-]   /   Firefight ploys   /   PDF p. 5\nCheaper withdrawal or Charge in contact",
+          "Description": "[FF793F]RAVENERS[-]   /   Firefight ploys   /   PDF p. 5",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_raveners-h8bosc0ksi-2kdh46uw2b.pdf#page=5",
           "AltLookAngle": {
             "x": 0.0,
@@ -1155,8 +1155,8 @@
           "CardID": 437400,
           "CustomDeck": {
             "4374": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/Face-04.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/Back-04.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/PDF-Face-04.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/PDF-Back-04.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1180,7 +1180,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Subterranean Horror",
-          "Description": "[ADDF76]RAVENERS[-]   /   Firefight ploys   /   PDF p. 6\nDefend tunnel / Resolve first",
+          "Description": "[FF793F]RAVENERS[-]   /   Firefight ploys   /   PDF p. 6",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_raveners-h8bosc0ksi-2kdh46uw2b.pdf#page=6",
           "AltLookAngle": {
             "x": 0.0,
@@ -1211,8 +1211,8 @@
           "CardID": 437401,
           "CustomDeck": {
             "4374": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/Face-04.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/Back-04.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/PDF-Face-04.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/PDF-Back-04.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1236,7 +1236,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Burrowing Strike",
-          "Description": "[ADDF76]RAVENERS[-]   /   Firefight ploys   /   PDF p. 6\nBurrow / D3+1 area damage",
+          "Description": "[FF793F]RAVENERS[-]   /   Firefight ploys   /   PDF p. 6",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_raveners-h8bosc0ksi-2kdh46uw2b.pdf#page=6",
           "AltLookAngle": {
             "x": 0.0,
@@ -1267,8 +1267,8 @@
           "CardID": 437402,
           "CustomDeck": {
             "4374": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/Face-04.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/Back-04.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/PDF-Face-04.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/PDF-Back-04.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1292,7 +1292,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Death Frenzy",
-          "Description": "[ADDF76]RAVENERS[-]   /   Firefight ploys   /   PDF p. 6\nDeath / D3 area damage",
+          "Description": "[FF793F]RAVENERS[-]   /   Firefight ploys   /   PDF p. 6",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_raveners-h8bosc0ksi-2kdh46uw2b.pdf#page=6",
           "AltLookAngle": {
             "x": 0.0,
@@ -1323,8 +1323,8 @@
           "CardID": 437403,
           "CustomDeck": {
             "4374": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/Face-04.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/Back-04.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/PDF-Face-04.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/PDF-Back-04.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1350,7 +1350,7 @@
         "scaleZ": 1.27
       },
       "Nickname": "Raveners - Faction Equipment",
-      "Description": "[FFCC6E]RAVENERS[-]   /   4 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
+      "Description": "[FF793F]RAVENERS[-]   /   4 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
       "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_raveners-h8bosc0ksi-2kdh46uw2b.pdf",
       "AltLookAngle": {
         "x": 0.0,
@@ -1380,8 +1380,8 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "4375": {
-          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/Face-05.jpg",
-          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/Back-05.jpg",
+          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/PDF-Face-05.jpg",
+          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/PDF-Back-05.jpg",
           "NumWidth": 3,
           "NumHeight": 2,
           "BackIsHidden": true,
@@ -1411,7 +1411,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Chromatospore Camouflage",
-          "Description": "[FFCC6E]RAVENERS[-]   /   Faction equipment   /   PDF p. 6\nCover / Retain extra save",
+          "Description": "[FF793F]RAVENERS[-]   /   Faction equipment   /   PDF p. 6",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_raveners-h8bosc0ksi-2kdh46uw2b.pdf#page=6",
           "AltLookAngle": {
             "x": 0.0,
@@ -1442,8 +1442,8 @@
           "CardID": 437500,
           "CustomDeck": {
             "4375": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/Face-05.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/Back-05.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/PDF-Face-05.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/PDF-Back-05.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1467,7 +1467,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Acid Blood",
-          "Description": "[FFCC6E]RAVENERS[-]   /   Faction equipment   /   PDF p. 7\nMelee damage / Reflect 1 on 5+",
+          "Description": "[FF793F]RAVENERS[-]   /   Faction equipment   /   PDF p. 7",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_raveners-h8bosc0ksi-2kdh46uw2b.pdf#page=7",
           "AltLookAngle": {
             "x": 0.0,
@@ -1498,8 +1498,8 @@
           "CardID": 437501,
           "CustomDeck": {
             "4375": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/Face-05.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/Back-05.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/PDF-Face-05.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/PDF-Back-05.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1523,7 +1523,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Metamorphic Flesh",
-          "Description": "[FFCC6E]RAVENERS[-]   /   Faction equipment   /   PDF p. 7\nActivate / Heal D3",
+          "Description": "[FF793F]RAVENERS[-]   /   Faction equipment   /   PDF p. 7",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_raveners-h8bosc0ksi-2kdh46uw2b.pdf#page=7",
           "AltLookAngle": {
             "x": 0.0,
@@ -1554,8 +1554,8 @@
           "CardID": 437502,
           "CustomDeck": {
             "4375": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/Face-05.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/Back-05.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/PDF-Face-05.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/PDF-Back-05.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1579,7 +1579,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Heightened Senses",
-          "Description": "[FFCC6E]RAVENERS[-]   /   Faction equipment   /   PDF p. 7\nUnderground / Initiative reroll",
+          "Description": "[FF793F]RAVENERS[-]   /   Faction equipment   /   PDF p. 7",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_raveners-h8bosc0ksi-2kdh46uw2b.pdf#page=7",
           "AltLookAngle": {
             "x": 0.0,
@@ -1610,8 +1610,8 @@
           "CardID": 437503,
           "CustomDeck": {
             "4375": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/Face-05.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/Back-05.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/PDF-Face-05.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Art/PDF-Back-05.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1665,7 +1665,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Tokens/Art/poison.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Tokens/Art/pdf-poison.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -1700,9 +1700,9 @@
             "z": 0.0
           },
           "ColorDiffuse": {
-            "r": 1.0,
-            "g": 1.0,
-            "b": 1.0
+            "r": 0.255,
+            "g": 0.255,
+            "b": 0.255
           },
           "Tags": [],
           "LayoutGroupSortIndex": 0,
@@ -1720,7 +1720,7 @@
           "HideWhenFaceDown": false,
           "Hands": false,
           "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Tokens/Art/poison-2.png",
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Tokens/Art/pdf-poison.png",
             "ImageSecondaryURL": "",
             "ImageScalar": 1.0,
             "WidthScale": 0.0,
@@ -1777,7 +1777,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Tokens/Art/poison.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Tokens/Art/pdf-poison.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -1812,9 +1812,9 @@
             "z": 0.0
           },
           "ColorDiffuse": {
-            "r": 1.0,
-            "g": 1.0,
-            "b": 1.0
+            "r": 0.255,
+            "g": 0.255,
+            "b": 0.255
           },
           "Tags": [],
           "LayoutGroupSortIndex": 0,
@@ -1832,7 +1832,7 @@
           "HideWhenFaceDown": false,
           "Hands": false,
           "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Tokens/Art/poison-2.png",
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Tokens/Art/pdf-poison.png",
             "ImageSecondaryURL": "",
             "ImageScalar": 1.0,
             "WidthScale": 0.0,
@@ -1889,7 +1889,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Tokens/Art/poison.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Tokens/Art/pdf-poison.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -1924,9 +1924,9 @@
             "z": 0.0
           },
           "ColorDiffuse": {
-            "r": 1.0,
-            "g": 1.0,
-            "b": 1.0
+            "r": 0.255,
+            "g": 0.255,
+            "b": 0.255
           },
           "Tags": [],
           "LayoutGroupSortIndex": 0,
@@ -1944,7 +1944,7 @@
           "HideWhenFaceDown": false,
           "Hands": false,
           "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Tokens/Art/poison-2.png",
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Tokens/Art/pdf-poison.png",
             "ImageSecondaryURL": "",
             "ImageScalar": 1.0,
             "WidthScale": 0.0,
@@ -2001,7 +2001,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Tokens/Art/distend-dorsal-sac.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Tokens/Art/pdf-distend-dorsal-sac.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -2036,9 +2036,9 @@
             "z": 0.0
           },
           "ColorDiffuse": {
-            "r": 1.0,
-            "g": 1.0,
-            "b": 1.0
+            "r": 0.255,
+            "g": 0.255,
+            "b": 0.255
           },
           "Tags": [],
           "LayoutGroupSortIndex": 0,
@@ -2056,7 +2056,7 @@
           "HideWhenFaceDown": false,
           "Hands": false,
           "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Tokens/Art/distend-dorsal-sac-2.png",
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Tokens/Art/pdf-distend-dorsal-sac.png",
             "ImageSecondaryURL": "",
             "ImageScalar": 1.0,
             "WidthScale": 0.0,
@@ -2113,7 +2113,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Tokens/Art/subterranean-ambush.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Tokens/Art/pdf-subterranean-ambush.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -2148,9 +2148,9 @@
             "z": 0.0
           },
           "ColorDiffuse": {
-            "r": 1.0,
-            "g": 1.0,
-            "b": 1.0
+            "r": 0.255,
+            "g": 0.255,
+            "b": 0.255
           },
           "Tags": [],
           "LayoutGroupSortIndex": 0,
@@ -2168,7 +2168,7 @@
           "HideWhenFaceDown": false,
           "Hands": false,
           "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Tokens/Art/subterranean-ambush-2.png",
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Tokens/Art/pdf-subterranean-ambush.png",
             "ImageSecondaryURL": "",
             "ImageScalar": 1.0,
             "WidthScale": 0.0,
@@ -2225,7 +2225,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Tokens/Art/heightened-senses.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Tokens/Art/pdf-heightened-senses.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -2260,9 +2260,9 @@
             "z": 0.0
           },
           "ColorDiffuse": {
-            "r": 1.0,
-            "g": 1.0,
-            "b": 1.0
+            "r": 0.255,
+            "g": 0.255,
+            "b": 0.255
           },
           "Tags": [],
           "LayoutGroupSortIndex": 0,
@@ -2280,7 +2280,7 @@
           "HideWhenFaceDown": false,
           "Hands": false,
           "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Tokens/Art/heightened-senses-2.png",
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Tokens/Art/pdf-heightened-senses.png",
             "ImageSecondaryURL": "",
             "ImageScalar": 1.0,
             "WidthScale": 0.0,
@@ -2337,7 +2337,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Tokens/Art/tunnel-0-marker.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Tokens/Art/pdf-tunnel-0-marker.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -2392,7 +2392,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Tokens/Art/tunnel-1-marker.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Tokens/Art/pdf-tunnel-1-marker.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -2447,7 +2447,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Tokens/Art/tunnel-2-marker.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Tokens/Art/pdf-tunnel-2-marker.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -2502,7 +2502,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Tokens/Art/tunnel-3-marker.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Tokens/Art/pdf-tunnel-3-marker.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -2557,7 +2557,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Tokens/Art/tunnel-4-marker.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/raveners/Tokens/Art/pdf-tunnel-4-marker.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,

@@ -31,7 +31,7 @@
         "scaleZ": 1.27
       },
       "Nickname": "Hunter Clade - Operatives",
-      "Description": "[92CCEF]HUNTER CLADE[-]   /   14 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
+      "Description": "[FF793F]HUNTER CLADE[-]   /   14 cards   /   EN\nRight-click to search. Hold Alt to inspect. Press F to flip.",
       "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_hunter_clade-il3f52n0it-vhedoh7wxc.pdf",
       "AltLookAngle": {
         "x": 0.0,
@@ -61,12 +61,12 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "4211": {
-          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/Face-01.jpg",
-          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/Back-01.jpg",
+          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/PDF-Face-01.jpg",
+          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/PDF-Back-01.jpg",
           "NumWidth": 3,
           "NumHeight": 5,
-          "BackIsHidden": true,
-          "UniqueBack": false,
+          "BackIsHidden": false,
+          "UniqueBack": true,
           "Type": 0
         }
       },
@@ -102,7 +102,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Sicarian Ruststalker Princeps",
-          "Description": "[92CCEF]HUNTER CLADE[-]   /   Operatives   /   PDF p. 1\nCanticle of Destruction · Control Protocol · Wasteland Stalker",
+          "Description": "[FF793F]HUNTER CLADE[-]   /   Operatives   /   PDF p. 1",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_hunter_clade-il3f52n0it-vhedoh7wxc.pdf#page=1",
           "AltLookAngle": {
             "x": 0.0,
@@ -133,12 +133,12 @@
           "CardID": 421100,
           "CustomDeck": {
             "4211": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/PDF-Back-01.jpg",
               "NumWidth": 3,
               "NumHeight": 5,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -158,7 +158,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Sicarian Infiltrator Princeps",
-          "Description": "[92CCEF]HUNTER CLADE[-]   /   Operatives   /   PDF p. 1\nCanticle of Shroudpsalm · Control Protocol",
+          "Description": "[FF793F]HUNTER CLADE[-]   /   Operatives   /   PDF p. 1",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_hunter_clade-il3f52n0it-vhedoh7wxc.pdf#page=1",
           "AltLookAngle": {
             "x": 0.0,
@@ -189,12 +189,12 @@
           "CardID": 421101,
           "CustomDeck": {
             "4211": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/PDF-Back-01.jpg",
               "NumWidth": 3,
               "NumHeight": 5,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -214,7 +214,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Skitarii Ranger Alpha",
-          "Description": "[92CCEF]HUNTER CLADE[-]   /   Operatives   /   PDF p. 1\nCanticle of Elimination · Control Protocol · Targeting Protocol",
+          "Description": "[FF793F]HUNTER CLADE[-]   /   Operatives   /   PDF p. 1\nF to flip   /   PDF p. 1",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_hunter_clade-il3f52n0it-vhedoh7wxc.pdf#page=1",
           "AltLookAngle": {
             "x": 0.0,
@@ -245,12 +245,12 @@
           "CardID": 421102,
           "CustomDeck": {
             "4211": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/PDF-Back-01.jpg",
               "NumWidth": 3,
               "NumHeight": 5,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -270,7 +270,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Skitarii Vanguard Alpha",
-          "Description": "[92CCEF]HUNTER CLADE[-]   /   Operatives   /   PDF p. 2\nCanticle of the Glow · Control Protocol · Rad-Saturation",
+          "Description": "[FF793F]HUNTER CLADE[-]   /   Operatives   /   PDF p. 2\nF to flip   /   PDF p. 2",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_hunter_clade-il3f52n0it-vhedoh7wxc.pdf#page=2",
           "AltLookAngle": {
             "x": 0.0,
@@ -301,12 +301,12 @@
           "CardID": 421103,
           "CustomDeck": {
             "4211": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/PDF-Back-01.jpg",
               "NumWidth": 3,
               "NumHeight": 5,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -326,7 +326,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Sicarian Infiltrator Warrior",
-          "Description": "[92CCEF]HUNTER CLADE[-]   /   Operatives   /   PDF p. 2",
+          "Description": "[FF793F]HUNTER CLADE[-]   /   Operatives   /   PDF p. 2",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_hunter_clade-il3f52n0it-vhedoh7wxc.pdf#page=2",
           "AltLookAngle": {
             "x": 0.0,
@@ -357,12 +357,12 @@
           "CardID": 421104,
           "CustomDeck": {
             "4211": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/PDF-Back-01.jpg",
               "NumWidth": 3,
               "NumHeight": 5,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -382,7 +382,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Sicarian Ruststalker Warrior",
-          "Description": "[92CCEF]HUNTER CLADE[-]   /   Operatives   /   PDF p. 2\nWasteland Stalker",
+          "Description": "[FF793F]HUNTER CLADE[-]   /   Operatives   /   PDF p. 2",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_hunter_clade-il3f52n0it-vhedoh7wxc.pdf#page=2",
           "AltLookAngle": {
             "x": 0.0,
@@ -413,12 +413,12 @@
           "CardID": 421105,
           "CustomDeck": {
             "4211": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/PDF-Back-01.jpg",
               "NumWidth": 3,
               "NumHeight": 5,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -438,7 +438,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Skitarii Ranger Diktat",
-          "Description": "[92CCEF]HUNTER CLADE[-]   /   Operatives   /   PDF p. 3\nTargeting Protocol · SIGNAL · 1AP",
+          "Description": "[FF793F]HUNTER CLADE[-]   /   Operatives   /   PDF p. 3",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_hunter_clade-il3f52n0it-vhedoh7wxc.pdf#page=3",
           "AltLookAngle": {
             "x": 0.0,
@@ -469,12 +469,12 @@
           "CardID": 421106,
           "CustomDeck": {
             "4211": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/PDF-Back-01.jpg",
               "NumWidth": 3,
               "NumHeight": 5,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -494,7 +494,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Skitarii Ranger Gunner",
-          "Description": "[92CCEF]HUNTER CLADE[-]   /   Operatives   /   PDF p. 3\nTargeting Protocol",
+          "Description": "[FF793F]HUNTER CLADE[-]   /   Operatives   /   PDF p. 3",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_hunter_clade-il3f52n0it-vhedoh7wxc.pdf#page=3",
           "AltLookAngle": {
             "x": 0.0,
@@ -525,12 +525,12 @@
           "CardID": 421107,
           "CustomDeck": {
             "4211": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/PDF-Back-01.jpg",
               "NumWidth": 3,
               "NumHeight": 5,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -550,7 +550,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Skitarii Ranger Surveyor",
-          "Description": "[92CCEF]HUNTER CLADE[-]   /   Operatives   /   PDF p. 3\nTargeting Protocol · SPOT · 1AP",
+          "Description": "[FF793F]HUNTER CLADE[-]   /   Operatives   /   PDF p. 3",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_hunter_clade-il3f52n0it-vhedoh7wxc.pdf#page=3",
           "AltLookAngle": {
             "x": 0.0,
@@ -581,12 +581,12 @@
           "CardID": 421108,
           "CustomDeck": {
             "4211": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/PDF-Back-01.jpg",
               "NumWidth": 3,
               "NumHeight": 5,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -606,7 +606,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Skitarii Ranger Warrior",
-          "Description": "[92CCEF]HUNTER CLADE[-]   /   Operatives   /   PDF p. 3\nTargeting Protocol",
+          "Description": "[FF793F]HUNTER CLADE[-]   /   Operatives   /   PDF p. 3",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_hunter_clade-il3f52n0it-vhedoh7wxc.pdf#page=3",
           "AltLookAngle": {
             "x": 0.0,
@@ -637,12 +637,12 @@
           "CardID": 421109,
           "CustomDeck": {
             "4211": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/PDF-Back-01.jpg",
               "NumWidth": 3,
               "NumHeight": 5,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -662,7 +662,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Skitarii Vanguard Diktat",
-          "Description": "[92CCEF]HUNTER CLADE[-]   /   Operatives   /   PDF p. 4\nRad-Saturation · SIGNAL · 1AP",
+          "Description": "[FF793F]HUNTER CLADE[-]   /   Operatives   /   PDF p. 4",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_hunter_clade-il3f52n0it-vhedoh7wxc.pdf#page=4",
           "AltLookAngle": {
             "x": 0.0,
@@ -693,12 +693,12 @@
           "CardID": 421110,
           "CustomDeck": {
             "4211": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/PDF-Back-01.jpg",
               "NumWidth": 3,
               "NumHeight": 5,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -718,7 +718,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Skitarii Vanguard Gunner",
-          "Description": "[92CCEF]HUNTER CLADE[-]   /   Operatives   /   PDF p. 4\nRad-Saturation",
+          "Description": "[FF793F]HUNTER CLADE[-]   /   Operatives   /   PDF p. 4",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_hunter_clade-il3f52n0it-vhedoh7wxc.pdf#page=4",
           "AltLookAngle": {
             "x": 0.0,
@@ -749,12 +749,12 @@
           "CardID": 421111,
           "CustomDeck": {
             "4211": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/PDF-Back-01.jpg",
               "NumWidth": 3,
               "NumHeight": 5,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -774,7 +774,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Skitarii Vanguard Surveyor",
-          "Description": "[92CCEF]HUNTER CLADE[-]   /   Operatives   /   PDF p. 4\nRad-Saturation · SPOT · 1AP",
+          "Description": "[FF793F]HUNTER CLADE[-]   /   Operatives   /   PDF p. 4",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_hunter_clade-il3f52n0it-vhedoh7wxc.pdf#page=4",
           "AltLookAngle": {
             "x": 0.0,
@@ -805,12 +805,12 @@
           "CardID": 421112,
           "CustomDeck": {
             "4211": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/PDF-Back-01.jpg",
               "NumWidth": 3,
               "NumHeight": 5,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -830,7 +830,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Skitarii Vanguard Warrior",
-          "Description": "[92CCEF]HUNTER CLADE[-]   /   Operatives   /   PDF p. 4\nRad-Saturation",
+          "Description": "[FF793F]HUNTER CLADE[-]   /   Operatives   /   PDF p. 4",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_hunter_clade-il3f52n0it-vhedoh7wxc.pdf#page=4",
           "AltLookAngle": {
             "x": 0.0,
@@ -861,12 +861,12 @@
           "CardID": 421113,
           "CustomDeck": {
             "4211": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/PDF-Back-01.jpg",
               "NumWidth": 3,
               "NumHeight": 5,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -888,7 +888,7 @@
         "scaleZ": 1.27
       },
       "Nickname": "Hunter Clade - Faction Rules",
-      "Description": "[ADDF76]HUNTER CLADE[-]   /   3 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
+      "Description": "[FF793F]HUNTER CLADE[-]   /   4 cards   /   EN\nRight-click to search. Hold Alt to inspect. Press F to flip.",
       "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_hunter_clade-il3f52n0it-vhedoh7wxc.pdf",
       "AltLookAngle": {
         "x": 0.0,
@@ -918,19 +918,20 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "4212": {
-          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/Face-02.jpg",
-          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/Back-02.jpg",
-          "NumWidth": 2,
+          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/PDF-Face-02.jpg",
+          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/PDF-Back-02.jpg",
+          "NumWidth": 3,
           "NumHeight": 2,
-          "BackIsHidden": true,
-          "UniqueBack": false,
+          "BackIsHidden": false,
+          "UniqueBack": true,
           "Type": 0
         }
       },
       "DeckIDs": [
         421200,
         421201,
-        421202
+        421202,
+        421203
       ],
       "ContainedObjects": [
         {
@@ -947,8 +948,8 @@
             "scaleY": 1.0,
             "scaleZ": 1.27
           },
-          "Nickname": "Operative index",
-          "Description": "[ADDF76]HUNTER CLADE[-]   /   Faction rules   /   PDF p. 5\nRECON, SEEK & DESTROY",
+          "Nickname": "Hunter Clade Kill Team",
+          "Description": "[FF793F]HUNTER CLADE[-]   /   Faction rules   /   PDF p. 5\nF to flip   /   PDF p. 5\nContinues on the next card.",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_hunter_clade-il3f52n0it-vhedoh7wxc.pdf#page=5",
           "AltLookAngle": {
             "x": 0.0,
@@ -979,12 +980,12 @@
           "CardID": 421200,
           "CustomDeck": {
             "4212": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/Face-02.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/Back-02.jpg",
-              "NumWidth": 2,
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/PDF-Face-02.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/PDF-Back-02.jpg",
+              "NumWidth": 3,
               "NumHeight": 2,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -1003,8 +1004,8 @@
             "scaleY": 1.0,
             "scaleZ": 1.27
           },
-          "Nickname": "Doctrina Imperatives",
-          "Description": "[ADDF76]HUNTER CLADE[-]   /   Faction rules   /   PDF p. 5\nPrimary mode / Ignore its Deprecation once per battle",
+          "Nickname": "Hunter Clade Kill Team (cont.)",
+          "Description": "[FF793F]HUNTER CLADE[-]   /   Faction rules   /   PDF p. 5",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_hunter_clade-il3f52n0it-vhedoh7wxc.pdf#page=5",
           "AltLookAngle": {
             "x": 0.0,
@@ -1035,12 +1036,12 @@
           "CardID": 421201,
           "CustomDeck": {
             "4212": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/Face-02.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/Back-02.jpg",
-              "NumWidth": 2,
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/PDF-Face-02.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/PDF-Back-02.jpg",
+              "NumWidth": 3,
               "NumHeight": 2,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -1059,9 +1060,9 @@
             "scaleY": 1.0,
             "scaleZ": 1.27
           },
-          "Nickname": "Play aids",
-          "Description": "[ADDF76]HUNTER CLADE[-]   /   Faction rules   /   Play aid\nNUMBER KEYS   /   SWITCH STATES",
-          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_hunter_clade-il3f52n0it-vhedoh7wxc.pdf",
+          "Nickname": "Doctrina Imperatives",
+          "Description": "[FF793F]HUNTER CLADE[-]   /   Faction rules   /   PDF p. 5",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_hunter_clade-il3f52n0it-vhedoh7wxc.pdf#page=5",
           "AltLookAngle": {
             "x": 0.0,
             "y": 0.0,
@@ -1091,12 +1092,68 @@
           "CardID": 421202,
           "CustomDeck": {
             "4212": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/Face-02.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/Back-02.jpg",
-              "NumWidth": 2,
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/PDF-Face-02.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/PDF-Back-02.jpg",
+              "NumWidth": 3,
               "NumHeight": 2,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
+              "Type": 0
+            }
+          }
+        },
+        {
+          "GUID": "515013",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0,
+            "posY": 1.5,
+            "posZ": 0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Doctrina Imperatives (Effects)",
+          "Description": "[FF793F]HUNTER CLADE[-]   /   Faction rules   /   PDF p. 6\nF to flip   /   PDF p. 6",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_hunter_clade-il3f52n0it-vhedoh7wxc.pdf#page=6",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CardID": 421203,
+          "CustomDeck": {
+            "4212": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/PDF-Face-02.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/PDF-Back-02.jpg",
+              "NumWidth": 3,
+              "NumHeight": 2,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -1104,7 +1161,7 @@
       ]
     },
     {
-      "GUID": "515013",
+      "GUID": "515014",
       "Name": "DeckCustom",
       "Transform": {
         "posX": 5.65,
@@ -1118,7 +1175,7 @@
         "scaleZ": 1.27
       },
       "Nickname": "Hunter Clade - Strategy Ploys",
-      "Description": "[F3C662]HUNTER CLADE[-]   /   4 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
+      "Description": "[FF793F]HUNTER CLADE[-]   /   4 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
       "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_hunter_clade-il3f52n0it-vhedoh7wxc.pdf",
       "AltLookAngle": {
         "x": 0.0,
@@ -1148,8 +1205,8 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "4213": {
-          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/Face-03.jpg",
-          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/Back-03.jpg",
+          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/PDF-Face-03.jpg",
+          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/PDF-Back-03.jpg",
           "NumWidth": 3,
           "NumHeight": 2,
           "BackIsHidden": true,
@@ -1165,7 +1222,7 @@
       ],
       "ContainedObjects": [
         {
-          "GUID": "515014",
+          "GUID": "515015",
           "Name": "Card",
           "Transform": {
             "posX": 0,
@@ -1179,7 +1236,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Debilitating Irradiation",
-          "Description": "[F3C662]HUNTER CLADE[-]   /   Strategy ploys   /   PDF p. 6\nVanguard / Reduce normal damage",
+          "Description": "[FF793F]HUNTER CLADE[-]   /   Strategy ploys   /   PDF p. 6",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_hunter_clade-il3f52n0it-vhedoh7wxc.pdf#page=6",
           "AltLookAngle": {
             "x": 0.0,
@@ -1210,8 +1267,8 @@
           "CardID": 421300,
           "CustomDeck": {
             "4213": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/Face-03.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/Back-03.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/PDF-Face-03.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/PDF-Back-03.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1221,7 +1278,7 @@
           }
         },
         {
-          "GUID": "515015",
+          "GUID": "515016",
           "Name": "Card",
           "Transform": {
             "posX": 0,
@@ -1235,7 +1292,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Neurostatic Interference",
-          "Description": "[F3C662]HUNTER CLADE[-]   /   Strategy ploys   /   PDF p. 6\nNear Infiltrator / Deny attack rerolls",
+          "Description": "[FF793F]HUNTER CLADE[-]   /   Strategy ploys   /   PDF p. 6",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_hunter_clade-il3f52n0it-vhedoh7wxc.pdf#page=6",
           "AltLookAngle": {
             "x": 0.0,
@@ -1266,8 +1323,8 @@
           "CardID": 421301,
           "CustomDeck": {
             "4213": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/Face-03.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/Back-03.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/PDF-Face-03.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/PDF-Back-03.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1277,7 +1334,7 @@
           }
         },
         {
-          "GUID": "515016",
+          "GUID": "515017",
           "Name": "Card",
           "Transform": {
             "posX": 0,
@@ -1291,7 +1348,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Scouting Protocol",
-          "Description": "[F3C662]HUNTER CLADE[-]   /   Strategy ploys   /   PDF p. 7\nHidden Ranger / Dash beyond 6″",
+          "Description": "[FF793F]HUNTER CLADE[-]   /   Strategy ploys   /   PDF p. 7",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_hunter_clade-il3f52n0it-vhedoh7wxc.pdf#page=7",
           "AltLookAngle": {
             "x": 0.0,
@@ -1322,8 +1379,8 @@
           "CardID": 421302,
           "CustomDeck": {
             "4213": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/Face-03.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/Back-03.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/PDF-Face-03.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/PDF-Back-03.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1333,7 +1390,7 @@
           }
         },
         {
-          "GUID": "515017",
+          "GUID": "515018",
           "Name": "Card",
           "Transform": {
             "posX": 0,
@@ -1347,7 +1404,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Accelerant Agents",
-          "Description": "[F3C662]HUNTER CLADE[-]   /   Strategy ploys   /   PDF p. 7\nRuststalker / Fight twice, one free",
+          "Description": "[FF793F]HUNTER CLADE[-]   /   Strategy ploys   /   PDF p. 7",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_hunter_clade-il3f52n0it-vhedoh7wxc.pdf#page=7",
           "AltLookAngle": {
             "x": 0.0,
@@ -1378,8 +1435,8 @@
           "CardID": 421303,
           "CustomDeck": {
             "4213": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/Face-03.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/Back-03.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/PDF-Face-03.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/PDF-Back-03.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1391,7 +1448,7 @@
       ]
     },
     {
-      "GUID": "515018",
+      "GUID": "515019",
       "Name": "DeckCustom",
       "Transform": {
         "posX": 0.1,
@@ -1405,7 +1462,7 @@
         "scaleZ": 1.27
       },
       "Nickname": "Hunter Clade - Firefight Ploys",
-      "Description": "[FB9569]HUNTER CLADE[-]   /   4 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
+      "Description": "[FF793F]HUNTER CLADE[-]   /   4 cards   /   EN\nRight-click to search. Hold Alt to inspect. Press F to flip.",
       "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_hunter_clade-il3f52n0it-vhedoh7wxc.pdf",
       "AltLookAngle": {
         "x": 0.0,
@@ -1435,12 +1492,12 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "4214": {
-          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/Face-04.jpg",
-          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/Back-04.jpg",
+          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/PDF-Face-04.jpg",
+          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/PDF-Back-04.jpg",
           "NumWidth": 3,
           "NumHeight": 2,
-          "BackIsHidden": true,
-          "UniqueBack": false,
+          "BackIsHidden": false,
+          "UniqueBack": true,
           "Type": 0
         }
       },
@@ -1452,7 +1509,7 @@
       ],
       "ContainedObjects": [
         {
-          "GUID": "515019",
+          "GUID": "51501a",
           "Name": "Card",
           "Transform": {
             "posX": 0,
@@ -1466,7 +1523,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Control Edict",
-          "Description": "[FB9569]HUNTER CLADE[-]   /   Firefight ploys   /   PDF p. 7\nLeader and ally / Chain activations",
+          "Description": "[FF793F]HUNTER CLADE[-]   /   Firefight ploys   /   PDF p. 7",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_hunter_clade-il3f52n0it-vhedoh7wxc.pdf#page=7",
           "AltLookAngle": {
             "x": 0.0,
@@ -1497,18 +1554,18 @@
           "CardID": 421400,
           "CustomDeck": {
             "4214": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/Face-04.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/Back-04.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/PDF-Face-04.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/PDF-Back-04.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
         },
         {
-          "GUID": "51501a",
+          "GUID": "51501b",
           "Name": "Card",
           "Transform": {
             "posX": 0,
@@ -1522,7 +1579,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Scrapcode Overload",
-          "Description": "[FB9569]HUNTER CLADE[-]   /   Firefight ploys   /   PDF p. 7\nInfiltrator / Reduce enemy control",
+          "Description": "[FF793F]HUNTER CLADE[-]   /   Firefight ploys   /   PDF p. 7",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_hunter_clade-il3f52n0it-vhedoh7wxc.pdf#page=7",
           "AltLookAngle": {
             "x": 0.0,
@@ -1553,18 +1610,18 @@
           "CardID": 421401,
           "CustomDeck": {
             "4214": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/Face-04.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/Back-04.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/PDF-Face-04.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/PDF-Back-04.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
         },
         {
-          "GUID": "51501b",
+          "GUID": "51501c",
           "Name": "Card",
           "Transform": {
             "posX": 0,
@@ -1578,7 +1635,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Command Override",
-          "Description": "[FB9569]HUNTER CLADE[-]   /   Firefight ploys   /   PDF p. 8\nActivate / Change Doctrina",
+          "Description": "[FF793F]HUNTER CLADE[-]   /   Firefight ploys   /   PDF p. 8",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_hunter_clade-il3f52n0it-vhedoh7wxc.pdf#page=8",
           "AltLookAngle": {
             "x": 0.0,
@@ -1609,18 +1666,18 @@
           "CardID": 421402,
           "CustomDeck": {
             "4214": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/Face-04.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/Back-04.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/PDF-Face-04.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/PDF-Back-04.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
         },
         {
-          "GUID": "51501c",
+          "GUID": "51501d",
           "Name": "Card",
           "Transform": {
             "posX": 0,
@@ -1634,7 +1691,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Omnissiah's Imperative",
-          "Description": "[FB9569]HUNTER CLADE[-]   /   Firefight ploys   /   PDF p. 8\nDoctrina / Severe or early melee hit",
+          "Description": "[FF793F]HUNTER CLADE[-]   /   Firefight ploys   /   PDF p. 8\nF to flip   /   PDF p. 8",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_hunter_clade-il3f52n0it-vhedoh7wxc.pdf#page=8",
           "AltLookAngle": {
             "x": 0.0,
@@ -1665,12 +1722,12 @@
           "CardID": 421403,
           "CustomDeck": {
             "4214": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/Face-04.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/Back-04.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/PDF-Face-04.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/PDF-Back-04.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -1678,7 +1735,7 @@
       ]
     },
     {
-      "GUID": "51501d",
+      "GUID": "51501e",
       "Name": "DeckCustom",
       "Transform": {
         "posX": 5.65,
@@ -1692,7 +1749,7 @@
         "scaleZ": 1.27
       },
       "Nickname": "Hunter Clade - Faction Equipment",
-      "Description": "[60DFC8]HUNTER CLADE[-]   /   4 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
+      "Description": "[FF793F]HUNTER CLADE[-]   /   4 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
       "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_hunter_clade-il3f52n0it-vhedoh7wxc.pdf",
       "AltLookAngle": {
         "x": 0.0,
@@ -1722,8 +1779,8 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "4215": {
-          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/Face-05.jpg",
-          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/Back-05.jpg",
+          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/PDF-Face-05.jpg",
+          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/PDF-Back-05.jpg",
           "NumWidth": 3,
           "NumHeight": 2,
           "BackIsHidden": true,
@@ -1739,7 +1796,7 @@
       ],
       "ContainedObjects": [
         {
-          "GUID": "51501e",
+          "GUID": "51501f",
           "Name": "Card",
           "Transform": {
             "posX": 0,
@@ -1753,7 +1810,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Rad Bombardment",
-          "Description": "[60DFC8]HUNTER CLADE[-]   /   Faction equipment   /   PDF p. 8\nLater TP / Bombard a location",
+          "Description": "[FF793F]HUNTER CLADE[-]   /   Faction equipment   /   PDF p. 8",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_hunter_clade-il3f52n0it-vhedoh7wxc.pdf#page=8",
           "AltLookAngle": {
             "x": 0.0,
@@ -1784,8 +1841,8 @@
           "CardID": 421500,
           "CustomDeck": {
             "4215": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/Face-05.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/Back-05.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/PDF-Face-05.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/PDF-Back-05.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1795,7 +1852,7 @@
           }
         },
         {
-          "GUID": "51501f",
+          "GUID": "515020",
           "Name": "Card",
           "Transform": {
             "posX": 0,
@@ -1809,7 +1866,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Redundancy Systems",
-          "Description": "[60DFC8]HUNTER CLADE[-]   /   Faction equipment   /   PDF p. 9\nSafe activation / Heal D3+2",
+          "Description": "[FF793F]HUNTER CLADE[-]   /   Faction equipment   /   PDF p. 9",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_hunter_clade-il3f52n0it-vhedoh7wxc.pdf#page=9",
           "AltLookAngle": {
             "x": 0.0,
@@ -1840,8 +1897,8 @@
           "CardID": 421501,
           "CustomDeck": {
             "4215": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/Face-05.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/Back-05.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/PDF-Face-05.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/PDF-Back-05.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1851,7 +1908,7 @@
           }
         },
         {
-          "GUID": "515020",
+          "GUID": "515021",
           "Name": "Card",
           "Transform": {
             "posX": 0,
@@ -1865,7 +1922,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Refractor Field",
-          "Description": "[60DFC8]HUNTER CLADE[-]   /   Faction equipment   /   PDF p. 9\nIncoming shot / Reduce Piercing by 1",
+          "Description": "[FF793F]HUNTER CLADE[-]   /   Faction equipment   /   PDF p. 9",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_hunter_clade-il3f52n0it-vhedoh7wxc.pdf#page=9",
           "AltLookAngle": {
             "x": 0.0,
@@ -1896,8 +1953,8 @@
           "CardID": 421502,
           "CustomDeck": {
             "4215": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/Face-05.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/Back-05.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/PDF-Face-05.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/PDF-Back-05.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1907,7 +1964,7 @@
           }
         },
         {
-          "GUID": "515021",
+          "GUID": "515022",
           "Name": "Card",
           "Transform": {
             "posX": 0,
@@ -1921,7 +1978,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Extremis Mind-Link",
-          "Description": "[60DFC8]HUNTER CLADE[-]   /   Faction equipment   /   PDF p. 9\nControl Edict / Activate together",
+          "Description": "[FF793F]HUNTER CLADE[-]   /   Faction equipment   /   PDF p. 9",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_hunter_clade-il3f52n0it-vhedoh7wxc.pdf#page=9",
           "AltLookAngle": {
             "x": 0.0,
@@ -1952,8 +2009,8 @@
           "CardID": 421503,
           "CustomDeck": {
             "4215": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/Face-05.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/Back-05.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/PDF-Face-05.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Art/PDF-Back-05.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1965,7 +2022,7 @@
       ]
     },
     {
-      "GUID": "515022",
+      "GUID": "515023",
       "Name": "Custom_Token",
       "Transform": {
         "posX": -4.26,
@@ -1979,8 +2036,8 @@
         "scaleZ": 0.206
       },
       "Nickname": "Doctrina",
-      "Description": "Hunter Clade\n[FFCF8C]1  Ready    2  Used[-]",
-      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_hunter_clade-il3f52n0it-vhedoh7wxc.pdf",
+      "Description": "Hunter Clade  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_hunter_clade-il3f52n0it-vhedoh7wxc.pdf#page=1",
       "AltLookAngle": {
         "x": 0.0,
         "y": 0.0,
@@ -2007,7 +2064,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Tokens/Art/doctrina.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Tokens/Art/pdf-team-emblem.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -2020,7 +2077,7 @@
       },
       "States": {
         "2": {
-          "GUID": "515023",
+          "GUID": "515024",
           "Name": "Custom_Token",
           "Transform": {
             "posX": -4.26,
@@ -2034,17 +2091,17 @@
             "scaleZ": 0.206
           },
           "Nickname": "Doctrina - Used",
-          "Description": "Hunter Clade\n[FFCF8C]1  Ready    2  Used[-]",
-          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_hunter_clade-il3f52n0it-vhedoh7wxc.pdf",
+          "Description": "Hunter Clade  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_hunter_clade-il3f52n0it-vhedoh7wxc.pdf#page=1",
           "AltLookAngle": {
             "x": 0.0,
             "y": 0.0,
             "z": 0.0
           },
           "ColorDiffuse": {
-            "r": 1.0,
-            "g": 1.0,
-            "b": 1.0
+            "r": 0.255,
+            "g": 0.255,
+            "b": 0.255
           },
           "Tags": [],
           "LayoutGroupSortIndex": 0,
@@ -2062,7 +2119,7 @@
           "HideWhenFaceDown": false,
           "Hands": false,
           "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Tokens/Art/doctrina-2.png",
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Tokens/Art/pdf-team-emblem.png",
             "ImageSecondaryURL": "",
             "ImageScalar": 1.0,
             "WidthScale": 0.0,
@@ -2077,7 +2134,7 @@
       }
     },
     {
-      "GUID": "515024",
+      "GUID": "515025",
       "Name": "Custom_Token",
       "Transform": {
         "posX": -2.84,
@@ -2091,8 +2148,8 @@
         "scaleZ": 0.206
       },
       "Nickname": "Control Edict",
-      "Description": "Hunter Clade\n[FFCF8C]1  Ready    2  Used[-]",
-      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_hunter_clade-il3f52n0it-vhedoh7wxc.pdf",
+      "Description": "Hunter Clade  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_hunter_clade-il3f52n0it-vhedoh7wxc.pdf#page=1",
       "AltLookAngle": {
         "x": 0.0,
         "y": 0.0,
@@ -2119,7 +2176,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Tokens/Art/control-edict.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Tokens/Art/pdf-team-emblem.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -2132,7 +2189,7 @@
       },
       "States": {
         "2": {
-          "GUID": "515025",
+          "GUID": "515026",
           "Name": "Custom_Token",
           "Transform": {
             "posX": -2.84,
@@ -2146,17 +2203,17 @@
             "scaleZ": 0.206
           },
           "Nickname": "Control Edict - Used",
-          "Description": "Hunter Clade\n[FFCF8C]1  Ready    2  Used[-]",
-          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_hunter_clade-il3f52n0it-vhedoh7wxc.pdf",
+          "Description": "Hunter Clade  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_hunter_clade-il3f52n0it-vhedoh7wxc.pdf#page=1",
           "AltLookAngle": {
             "x": 0.0,
             "y": 0.0,
             "z": 0.0
           },
           "ColorDiffuse": {
-            "r": 1.0,
-            "g": 1.0,
-            "b": 1.0
+            "r": 0.255,
+            "g": 0.255,
+            "b": 0.255
           },
           "Tags": [],
           "LayoutGroupSortIndex": 0,
@@ -2174,7 +2231,7 @@
           "HideWhenFaceDown": false,
           "Hands": false,
           "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Tokens/Art/control-edict-2.png",
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Tokens/Art/pdf-team-emblem.png",
             "ImageSecondaryURL": "",
             "ImageScalar": 1.0,
             "WidthScale": 0.0,
@@ -2189,7 +2246,7 @@
       }
     },
     {
-      "GUID": "515026",
+      "GUID": "515027",
       "Name": "Custom_Token",
       "Transform": {
         "posX": -1.42,
@@ -2203,8 +2260,8 @@
         "scaleZ": 0.206
       },
       "Nickname": "Scrapcode Overload",
-      "Description": "Hunter Clade\n[FFCF8C]1  Ready    2  Used[-]",
-      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_hunter_clade-il3f52n0it-vhedoh7wxc.pdf",
+      "Description": "Hunter Clade  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_hunter_clade-il3f52n0it-vhedoh7wxc.pdf#page=1",
       "AltLookAngle": {
         "x": 0.0,
         "y": 0.0,
@@ -2231,7 +2288,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Tokens/Art/scrapcode-overload.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Tokens/Art/pdf-team-emblem.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -2244,7 +2301,7 @@
       },
       "States": {
         "2": {
-          "GUID": "515027",
+          "GUID": "515028",
           "Name": "Custom_Token",
           "Transform": {
             "posX": -1.42,
@@ -2258,17 +2315,17 @@
             "scaleZ": 0.206
           },
           "Nickname": "Scrapcode Overload - Used",
-          "Description": "Hunter Clade\n[FFCF8C]1  Ready    2  Used[-]",
-          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_hunter_clade-il3f52n0it-vhedoh7wxc.pdf",
+          "Description": "Hunter Clade  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_hunter_clade-il3f52n0it-vhedoh7wxc.pdf#page=1",
           "AltLookAngle": {
             "x": 0.0,
             "y": 0.0,
             "z": 0.0
           },
           "ColorDiffuse": {
-            "r": 1.0,
-            "g": 1.0,
-            "b": 1.0
+            "r": 0.255,
+            "g": 0.255,
+            "b": 0.255
           },
           "Tags": [],
           "LayoutGroupSortIndex": 0,
@@ -2286,7 +2343,7 @@
           "HideWhenFaceDown": false,
           "Hands": false,
           "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Tokens/Art/scrapcode-overload-2.png",
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Tokens/Art/pdf-team-emblem.png",
             "ImageSecondaryURL": "",
             "ImageScalar": 1.0,
             "WidthScale": 0.0,
@@ -2301,7 +2358,7 @@
       }
     },
     {
-      "GUID": "515028",
+      "GUID": "515029",
       "Name": "Custom_Token",
       "Transform": {
         "posX": 0.0,
@@ -2315,8 +2372,8 @@
         "scaleZ": 0.206
       },
       "Nickname": "Rad Bombardment",
-      "Description": "Hunter Clade\n[FFCF8C]1  Ready    2  Used[-]",
-      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_hunter_clade-il3f52n0it-vhedoh7wxc.pdf",
+      "Description": "Hunter Clade  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_hunter_clade-il3f52n0it-vhedoh7wxc.pdf#page=1",
       "AltLookAngle": {
         "x": 0.0,
         "y": 0.0,
@@ -2343,7 +2400,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Tokens/Art/rad-bombardment.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Tokens/Art/pdf-team-emblem.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -2356,7 +2413,7 @@
       },
       "States": {
         "2": {
-          "GUID": "515029",
+          "GUID": "51502a",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 0.0,
@@ -2370,17 +2427,17 @@
             "scaleZ": 0.206
           },
           "Nickname": "Rad Bombardment - Used",
-          "Description": "Hunter Clade\n[FFCF8C]1  Ready    2  Used[-]",
-          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_hunter_clade-il3f52n0it-vhedoh7wxc.pdf",
+          "Description": "Hunter Clade  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_hunter_clade-il3f52n0it-vhedoh7wxc.pdf#page=1",
           "AltLookAngle": {
             "x": 0.0,
             "y": 0.0,
             "z": 0.0
           },
           "ColorDiffuse": {
-            "r": 1.0,
-            "g": 1.0,
-            "b": 1.0
+            "r": 0.255,
+            "g": 0.255,
+            "b": 0.255
           },
           "Tags": [],
           "LayoutGroupSortIndex": 0,
@@ -2398,7 +2455,7 @@
           "HideWhenFaceDown": false,
           "Hands": false,
           "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Tokens/Art/rad-bombardment-2.png",
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Tokens/Art/pdf-team-emblem.png",
             "ImageSecondaryURL": "",
             "ImageScalar": 1.0,
             "WidthScale": 0.0,
@@ -2413,7 +2470,7 @@
       }
     },
     {
-      "GUID": "51502a",
+      "GUID": "51502b",
       "Name": "Custom_Token",
       "Transform": {
         "posX": 1.42,
@@ -2427,8 +2484,8 @@
         "scaleZ": 0.206
       },
       "Nickname": "Redundancy Systems",
-      "Description": "Hunter Clade\n[FFCF8C]1  Ready    2  Used[-]",
-      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_hunter_clade-il3f52n0it-vhedoh7wxc.pdf",
+      "Description": "Hunter Clade  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_hunter_clade-il3f52n0it-vhedoh7wxc.pdf#page=1",
       "AltLookAngle": {
         "x": 0.0,
         "y": 0.0,
@@ -2455,7 +2512,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Tokens/Art/redundancy-systems.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Tokens/Art/pdf-team-emblem.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -2468,7 +2525,7 @@
       },
       "States": {
         "2": {
-          "GUID": "51502b",
+          "GUID": "51502c",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 1.42,
@@ -2482,17 +2539,17 @@
             "scaleZ": 0.206
           },
           "Nickname": "Redundancy Systems - Used",
-          "Description": "Hunter Clade\n[FFCF8C]1  Ready    2  Used[-]",
-          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_hunter_clade-il3f52n0it-vhedoh7wxc.pdf",
+          "Description": "Hunter Clade  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_hunter_clade-il3f52n0it-vhedoh7wxc.pdf#page=1",
           "AltLookAngle": {
             "x": 0.0,
             "y": 0.0,
             "z": 0.0
           },
           "ColorDiffuse": {
-            "r": 1.0,
-            "g": 1.0,
-            "b": 1.0
+            "r": 0.255,
+            "g": 0.255,
+            "b": 0.255
           },
           "Tags": [],
           "LayoutGroupSortIndex": 0,
@@ -2510,7 +2567,7 @@
           "HideWhenFaceDown": false,
           "Hands": false,
           "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Tokens/Art/redundancy-systems-2.png",
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Tokens/Art/pdf-team-emblem.png",
             "ImageSecondaryURL": "",
             "ImageScalar": 1.0,
             "WidthScale": 0.0,
@@ -2525,7 +2582,7 @@
       }
     },
     {
-      "GUID": "51502c",
+      "GUID": "51502d",
       "Name": "Custom_Token",
       "Transform": {
         "posX": 2.84,
@@ -2539,8 +2596,8 @@
         "scaleZ": 0.206
       },
       "Nickname": "Refractor Field",
-      "Description": "Hunter Clade\n[FFCF8C]1  Ready    2  Used[-]",
-      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_hunter_clade-il3f52n0it-vhedoh7wxc.pdf",
+      "Description": "Hunter Clade  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_hunter_clade-il3f52n0it-vhedoh7wxc.pdf#page=1",
       "AltLookAngle": {
         "x": 0.0,
         "y": 0.0,
@@ -2567,7 +2624,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Tokens/Art/refractor-field.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Tokens/Art/pdf-team-emblem.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -2580,7 +2637,7 @@
       },
       "States": {
         "2": {
-          "GUID": "51502d",
+          "GUID": "51502e",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 2.84,
@@ -2594,17 +2651,17 @@
             "scaleZ": 0.206
           },
           "Nickname": "Refractor Field - Used",
-          "Description": "Hunter Clade\n[FFCF8C]1  Ready    2  Used[-]",
-          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_hunter_clade-il3f52n0it-vhedoh7wxc.pdf",
+          "Description": "Hunter Clade  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_hunter_clade-il3f52n0it-vhedoh7wxc.pdf#page=1",
           "AltLookAngle": {
             "x": 0.0,
             "y": 0.0,
             "z": 0.0
           },
           "ColorDiffuse": {
-            "r": 1.0,
-            "g": 1.0,
-            "b": 1.0
+            "r": 0.255,
+            "g": 0.255,
+            "b": 0.255
           },
           "Tags": [],
           "LayoutGroupSortIndex": 0,
@@ -2622,7 +2679,7 @@
           "HideWhenFaceDown": false,
           "Hands": false,
           "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Tokens/Art/refractor-field-2.png",
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Tokens/Art/pdf-team-emblem.png",
             "ImageSecondaryURL": "",
             "ImageScalar": 1.0,
             "WidthScale": 0.0,
@@ -2637,7 +2694,7 @@
       }
     },
     {
-      "GUID": "51502e",
+      "GUID": "51502f",
       "Name": "Custom_Token",
       "Transform": {
         "posX": 4.26,
@@ -2651,8 +2708,8 @@
         "scaleZ": 0.206
       },
       "Nickname": "Extremis Mind-link",
-      "Description": "Hunter Clade\n[FFCF8C]1  Ready    2  Used[-]",
-      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_hunter_clade-il3f52n0it-vhedoh7wxc.pdf",
+      "Description": "Hunter Clade  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_hunter_clade-il3f52n0it-vhedoh7wxc.pdf#page=1",
       "AltLookAngle": {
         "x": 0.0,
         "y": 0.0,
@@ -2679,7 +2736,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Tokens/Art/extremis-mind-link.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Tokens/Art/pdf-team-emblem.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -2692,7 +2749,7 @@
       },
       "States": {
         "2": {
-          "GUID": "51502f",
+          "GUID": "515030",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 4.26,
@@ -2706,17 +2763,17 @@
             "scaleZ": 0.206
           },
           "Nickname": "Extremis Mind-link - Used",
-          "Description": "Hunter Clade\n[FFCF8C]1  Ready    2  Used[-]",
-          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_hunter_clade-il3f52n0it-vhedoh7wxc.pdf",
+          "Description": "Hunter Clade  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_hunter_clade-il3f52n0it-vhedoh7wxc.pdf#page=1",
           "AltLookAngle": {
             "x": 0.0,
             "y": 0.0,
             "z": 0.0
           },
           "ColorDiffuse": {
-            "r": 1.0,
-            "g": 1.0,
-            "b": 1.0
+            "r": 0.255,
+            "g": 0.255,
+            "b": 0.255
           },
           "Tags": [],
           "LayoutGroupSortIndex": 0,
@@ -2734,7 +2791,7 @@
           "HideWhenFaceDown": false,
           "Hands": false,
           "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Tokens/Art/extremis-mind-link-2.png",
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/hunter-clade/Tokens/Art/pdf-team-emblem.png",
             "ImageSecondaryURL": "",
             "ImageScalar": 1.0,
             "WidthScale": 0.0,

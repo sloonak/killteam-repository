@@ -31,7 +31,7 @@
         "scaleZ": 1.27
       },
       "Nickname": "Spectre Squad - Operatives",
-      "Description": "[F3C662]SPECTRE SQUAD[-]   /   12 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
+      "Description": "[FF793F]SPECTRE SQUAD[-]   /   12 cards   /   EN\nRight-click to search. Hold Alt to inspect. Press F to flip.",
       "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_spectre_squad-tjajenyi2s-jtwwg4lnyv.pdf",
       "AltLookAngle": {
         "x": 0.0,
@@ -61,12 +61,12 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "4441": {
-          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/Face-01.jpg",
-          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/Back-01.jpg",
+          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/PDF-Face-01.jpg",
+          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/PDF-Back-01.jpg",
           "NumWidth": 3,
           "NumHeight": 5,
-          "BackIsHidden": true,
-          "UniqueBack": false,
+          "BackIsHidden": false,
+          "UniqueBack": true,
           "Type": 0
         }
       },
@@ -100,7 +100,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Spectre Veteran Sergeant",
-          "Description": "[F3C662]SPECTRE SQUAD[-]   /   Operatives   /   PDF p. 1\nISSUE MISSION · 0AP",
+          "Description": "[FF793F]SPECTRE SQUAD[-]   /   Operatives   /   PDF p. 1",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_spectre_squad-tjajenyi2s-jtwwg4lnyv.pdf#page=1",
           "AltLookAngle": {
             "x": 0.0,
@@ -131,12 +131,12 @@
           "CardID": 444100,
           "CustomDeck": {
             "4441": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/PDF-Back-01.jpg",
               "NumWidth": 3,
               "NumHeight": 5,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -156,7 +156,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Spectre Field Medicae",
-          "Description": "[F3C662]SPECTRE SQUAD[-]   /   Operatives   /   PDF p. 1\nMedic! · MEDIKIT · 0AP",
+          "Description": "[FF793F]SPECTRE SQUAD[-]   /   Operatives   /   PDF p. 1\nF to flip   /   PDF p. 1",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_spectre_squad-tjajenyi2s-jtwwg4lnyv.pdf#page=1",
           "AltLookAngle": {
             "x": 0.0,
@@ -187,12 +187,12 @@
           "CardID": 444101,
           "CustomDeck": {
             "4441": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/PDF-Back-01.jpg",
               "NumWidth": 3,
               "NumHeight": 5,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -212,7 +212,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Spectre Grenadier",
-          "Description": "[F3C662]SPECTRE SQUAD[-]   /   Operatives   /   PDF p. 1\nGrenadier · Melta Mine · Proximity Mine",
+          "Description": "[FF793F]SPECTRE SQUAD[-]   /   Operatives   /   PDF p. 1\nF to flip   /   PDF p. 2",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_spectre_squad-tjajenyi2s-jtwwg4lnyv.pdf#page=1",
           "AltLookAngle": {
             "x": 0.0,
@@ -243,12 +243,12 @@
           "CardID": 444102,
           "CustomDeck": {
             "4441": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/PDF-Back-01.jpg",
               "NumWidth": 3,
               "NumHeight": 5,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -268,7 +268,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Spectre Guide",
-          "Description": "[F3C662]SPECTRE SQUAD[-]   /   Operatives   /   PDF p. 2\nPrepared Killzone · Scout Terrain",
+          "Description": "[FF793F]SPECTRE SQUAD[-]   /   Operatives   /   PDF p. 2",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_spectre_squad-tjajenyi2s-jtwwg4lnyv.pdf#page=2",
           "AltLookAngle": {
             "x": 0.0,
@@ -299,12 +299,12 @@
           "CardID": 444103,
           "CustomDeck": {
             "4441": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/PDF-Back-01.jpg",
               "NumWidth": 3,
               "NumHeight": 5,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -324,7 +324,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Spectre Gunner",
-          "Description": "[F3C662]SPECTRE SQUAD[-]   /   Operatives   /   PDF p. 2",
+          "Description": "[FF793F]SPECTRE SQUAD[-]   /   Operatives   /   PDF p. 2",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_spectre_squad-tjajenyi2s-jtwwg4lnyv.pdf#page=2",
           "AltLookAngle": {
             "x": 0.0,
@@ -355,12 +355,12 @@
           "CardID": 444104,
           "CustomDeck": {
             "4441": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/PDF-Back-01.jpg",
               "NumWidth": 3,
               "NumHeight": 5,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -380,7 +380,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Spectre Heavy Gunner",
-          "Description": "[F3C662]SPECTRE SQUAD[-]   /   Operatives   /   PDF p. 2\nWeapons Team",
+          "Description": "[FF793F]SPECTRE SQUAD[-]   /   Operatives   /   PDF p. 2",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_spectre_squad-tjajenyi2s-jtwwg4lnyv.pdf#page=2",
           "AltLookAngle": {
             "x": 0.0,
@@ -411,12 +411,12 @@
           "CardID": 444105,
           "CustomDeck": {
             "4441": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/PDF-Back-01.jpg",
               "NumWidth": 3,
               "NumHeight": 5,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -436,7 +436,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Spectre Loader",
-          "Description": "[F3C662]SPECTRE SQUAD[-]   /   Operatives   /   PDF p. 3\nWeapon Assist · LOAD WEAPON · 1AP",
+          "Description": "[FF793F]SPECTRE SQUAD[-]   /   Operatives   /   PDF p. 3",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_spectre_squad-tjajenyi2s-jtwwg4lnyv.pdf#page=3",
           "AltLookAngle": {
             "x": 0.0,
@@ -467,12 +467,12 @@
           "CardID": 444106,
           "CustomDeck": {
             "4441": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/PDF-Back-01.jpg",
               "NumWidth": 3,
               "NumHeight": 5,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -492,7 +492,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Spectre Sharpshooter",
-          "Description": "[F3C662]SPECTRE SQUAD[-]   /   Operatives   /   PDF p. 3\nConcealed Position",
+          "Description": "[FF793F]SPECTRE SQUAD[-]   /   Operatives   /   PDF p. 3",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_spectre_squad-tjajenyi2s-jtwwg4lnyv.pdf#page=3",
           "AltLookAngle": {
             "x": 0.0,
@@ -523,12 +523,12 @@
           "CardID": 444107,
           "CustomDeck": {
             "4441": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/PDF-Back-01.jpg",
               "NumWidth": 3,
               "NumHeight": 5,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -548,7 +548,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Spectre Stub-Gunner",
-          "Description": "[F3C662]SPECTRE SQUAD[-]   /   Operatives   /   PDF p. 3\nSuppressive Fire",
+          "Description": "[FF793F]SPECTRE SQUAD[-]   /   Operatives   /   PDF p. 3",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_spectre_squad-tjajenyi2s-jtwwg4lnyv.pdf#page=3",
           "AltLookAngle": {
             "x": 0.0,
@@ -579,12 +579,12 @@
           "CardID": 444108,
           "CustomDeck": {
             "4441": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/PDF-Back-01.jpg",
               "NumWidth": 3,
               "NumHeight": 5,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -604,7 +604,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Spectre Trooper",
-          "Description": "[F3C662]SPECTRE SQUAD[-]   /   Operatives   /   PDF p. 3\nCool-Headed",
+          "Description": "[FF793F]SPECTRE SQUAD[-]   /   Operatives   /   PDF p. 3",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_spectre_squad-tjajenyi2s-jtwwg4lnyv.pdf#page=3",
           "AltLookAngle": {
             "x": 0.0,
@@ -635,12 +635,12 @@
           "CardID": 444109,
           "CustomDeck": {
             "4441": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/PDF-Back-01.jpg",
               "NumWidth": 3,
               "NumHeight": 5,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -660,7 +660,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Spectre Vox-Operator",
-          "Description": "[F3C662]SPECTRE SQUAD[-]   /   Operatives   /   PDF p. 4\nSIGNAL · 1AP",
+          "Description": "[FF793F]SPECTRE SQUAD[-]   /   Operatives   /   PDF p. 4",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_spectre_squad-tjajenyi2s-jtwwg4lnyv.pdf#page=4",
           "AltLookAngle": {
             "x": 0.0,
@@ -691,12 +691,12 @@
           "CardID": 444110,
           "CustomDeck": {
             "4441": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/PDF-Back-01.jpg",
               "NumWidth": 3,
               "NumHeight": 5,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -716,7 +716,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Spectre Vox-Relay Beacon",
-          "Description": "[F3C662]SPECTRE SQUAD[-]   /   Operatives   /   PDF p. 4\nPre-Deploy · Expendable · SIGNAL · 1AP",
+          "Description": "[FF793F]SPECTRE SQUAD[-]   /   Operatives   /   PDF p. 4\nF to flip   /   PDF p. 4",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_spectre_squad-tjajenyi2s-jtwwg4lnyv.pdf#page=4",
           "AltLookAngle": {
             "x": 0.0,
@@ -747,12 +747,12 @@
           "CardID": 444111,
           "CustomDeck": {
             "4441": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/PDF-Back-01.jpg",
               "NumWidth": 3,
               "NumHeight": 5,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -774,7 +774,7 @@
         "scaleZ": 1.27
       },
       "Nickname": "Spectre Squad - Faction Rules",
-      "Description": "[FFCC6E]SPECTRE SQUAD[-]   /   6 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
+      "Description": "[FF793F]SPECTRE SQUAD[-]   /   6 cards   /   EN\nRight-click to search. Hold Alt to inspect. Press F to flip.",
       "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_spectre_squad-tjajenyi2s-jtwwg4lnyv.pdf",
       "AltLookAngle": {
         "x": 0.0,
@@ -804,12 +804,12 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "4442": {
-          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/Face-02.jpg",
-          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/Back-02.jpg",
+          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/PDF-Face-02.jpg",
+          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/PDF-Back-02.jpg",
           "NumWidth": 4,
           "NumHeight": 2,
-          "BackIsHidden": true,
-          "UniqueBack": false,
+          "BackIsHidden": false,
+          "UniqueBack": true,
           "Type": 0
         }
       },
@@ -836,8 +836,8 @@
             "scaleY": 1.0,
             "scaleZ": 1.27
           },
-          "Nickname": "Operative index",
-          "Description": "[FFCC6E]SPECTRE SQUAD[-]   /   Faction rules   /   PDF p. 5\nINFILTRATION, RECON",
+          "Nickname": "Spectre Squad Kill Team",
+          "Description": "[FF793F]SPECTRE SQUAD[-]   /   Faction rules   /   PDF p. 5\nF to flip   /   PDF p. 5",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_spectre_squad-tjajenyi2s-jtwwg4lnyv.pdf#page=5",
           "AltLookAngle": {
             "x": 0.0,
@@ -868,12 +868,12 @@
           "CardID": 444200,
           "CustomDeck": {
             "4442": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/Face-02.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/Back-02.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/PDF-Face-02.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/PDF-Back-02.jpg",
               "NumWidth": 4,
               "NumHeight": 2,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -893,7 +893,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Elite Fieldcraft (Card 1/3)",
-          "Description": "[FFCC6E]SPECTRE SQUAD[-]   /   Faction rules   /   PDF p. 5\nReady step / 1 point or 2 with eligible Vox",
+          "Description": "[FF793F]SPECTRE SQUAD[-]   /   Faction rules   /   PDF p. 5\nF to flip   /   PDF p. 5",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_spectre_squad-tjajenyi2s-jtwwg4lnyv.pdf#page=5",
           "AltLookAngle": {
             "x": 0.0,
@@ -924,12 +924,12 @@
           "CardID": 444201,
           "CustomDeck": {
             "4442": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/Face-02.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/Back-02.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/PDF-Face-02.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/PDF-Back-02.jpg",
               "NumWidth": 4,
               "NumHeight": 2,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -949,7 +949,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Elite Fieldcraft (Card 2/3)",
-          "Description": "[FFCC6E]SPECTRE SQUAD[-]   /   Faction rules   /   PDF p. 6\nInterrupt shot / Check order and target",
+          "Description": "[FF793F]SPECTRE SQUAD[-]   /   Faction rules   /   PDF p. 6",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_spectre_squad-tjajenyi2s-jtwwg4lnyv.pdf#page=6",
           "AltLookAngle": {
             "x": 0.0,
@@ -980,12 +980,12 @@
           "CardID": 444202,
           "CustomDeck": {
             "4442": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/Face-02.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/Back-02.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/PDF-Face-02.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/PDF-Back-02.jpg",
               "NumWidth": 4,
               "NumHeight": 2,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -1005,7 +1005,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Elite Fieldcraft (Card 3/3)",
-          "Description": "[FFCC6E]SPECTRE SQUAD[-]   /   Faction rules   /   PDF p. 6\nInterrupt move / Check repeat restriction",
+          "Description": "[FF793F]SPECTRE SQUAD[-]   /   Faction rules   /   PDF p. 6",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_spectre_squad-tjajenyi2s-jtwwg4lnyv.pdf#page=6",
           "AltLookAngle": {
             "x": 0.0,
@@ -1036,12 +1036,12 @@
           "CardID": 444203,
           "CustomDeck": {
             "4442": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/Face-02.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/Back-02.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/PDF-Face-02.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/PDF-Back-02.jpg",
               "NumWidth": 4,
               "NumHeight": 2,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -1061,7 +1061,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Camo Cloaks",
-          "Description": "[FFCC6E]SPECTRE SQUAD[-]   /   Faction rules   /   PDF p. 6\nCover / Extra save or upgrade",
+          "Description": "[FF793F]SPECTRE SQUAD[-]   /   Faction rules   /   PDF p. 6",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_spectre_squad-tjajenyi2s-jtwwg4lnyv.pdf#page=6",
           "AltLookAngle": {
             "x": 0.0,
@@ -1092,12 +1092,12 @@
           "CardID": 444204,
           "CustomDeck": {
             "4442": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/Face-02.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/Back-02.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/PDF-Face-02.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/PDF-Back-02.jpg",
               "NumWidth": 4,
               "NumHeight": 2,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -1116,8 +1116,8 @@
             "scaleY": 1.0,
             "scaleZ": 1.27
           },
-          "Nickname": "Token guide",
-          "Description": "[FFCC6E]SPECTRE SQUAD[-]   /   Faction rules   /   PDF p. 6\nNUMBER KEYS   /   SWITCH STATES",
+          "Nickname": "Marker/Token Guide",
+          "Description": "[FF793F]SPECTRE SQUAD[-]   /   Faction rules   /   PDF p. 6",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_spectre_squad-tjajenyi2s-jtwwg4lnyv.pdf#page=6",
           "AltLookAngle": {
             "x": 0.0,
@@ -1148,12 +1148,12 @@
           "CardID": 444205,
           "CustomDeck": {
             "4442": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/Face-02.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/Back-02.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/PDF-Face-02.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/PDF-Back-02.jpg",
               "NumWidth": 4,
               "NumHeight": 2,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -1175,7 +1175,7 @@
         "scaleZ": 1.27
       },
       "Nickname": "Spectre Squad - Strategy Ploys",
-      "Description": "[A1DF94]SPECTRE SQUAD[-]   /   4 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
+      "Description": "[FF793F]SPECTRE SQUAD[-]   /   4 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
       "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_spectre_squad-tjajenyi2s-jtwwg4lnyv.pdf",
       "AltLookAngle": {
         "x": 0.0,
@@ -1205,8 +1205,8 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "4443": {
-          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/Face-03.jpg",
-          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/Back-03.jpg",
+          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/PDF-Face-03.jpg",
+          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/PDF-Back-03.jpg",
           "NumWidth": 3,
           "NumHeight": 2,
           "BackIsHidden": true,
@@ -1236,7 +1236,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Disappear",
-          "Description": "[A1DF94]SPECTRE SQUAD[-]   /   Strategy ploys   /   PDF p. 7\nReposition away from threat",
+          "Description": "[FF793F]SPECTRE SQUAD[-]   /   Strategy ploys   /   PDF p. 7",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_spectre_squad-tjajenyi2s-jtwwg4lnyv.pdf#page=7",
           "AltLookAngle": {
             "x": 0.0,
@@ -1267,8 +1267,8 @@
           "CardID": 444300,
           "CustomDeck": {
             "4443": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/Face-03.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/Back-03.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/PDF-Face-03.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/PDF-Back-03.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1292,7 +1292,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Hidden Engagement",
-          "Description": "[A1DF94]SPECTRE SQUAD[-]   /   Strategy ploys   /   PDF p. 7\nIn cover / Balanced",
+          "Description": "[FF793F]SPECTRE SQUAD[-]   /   Strategy ploys   /   PDF p. 7",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_spectre_squad-tjajenyi2s-jtwwg4lnyv.pdf#page=7",
           "AltLookAngle": {
             "x": 0.0,
@@ -1323,8 +1323,8 @@
           "CardID": 444301,
           "CustomDeck": {
             "4443": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/Face-03.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/Back-03.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/PDF-Face-03.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/PDF-Back-03.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1348,7 +1348,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Ambushing Volley",
-          "Description": "[A1DF94]SPECTRE SQUAD[-]   /   Strategy ploys   /   PDF p. 7\nHidden beyond 3″ / Devastating 1",
+          "Description": "[FF793F]SPECTRE SQUAD[-]   /   Strategy ploys   /   PDF p. 7",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_spectre_squad-tjajenyi2s-jtwwg4lnyv.pdf#page=7",
           "AltLookAngle": {
             "x": 0.0,
@@ -1379,8 +1379,8 @@
           "CardID": 444302,
           "CustomDeck": {
             "4443": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/Face-03.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/Back-03.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/PDF-Face-03.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/PDF-Back-03.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1404,7 +1404,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Patience",
-          "Description": "[A1DF94]SPECTRE SQUAD[-]   /   Strategy ploys   /   PDF p. 7\nLast activation / Relentless or wait",
+          "Description": "[FF793F]SPECTRE SQUAD[-]   /   Strategy ploys   /   PDF p. 7",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_spectre_squad-tjajenyi2s-jtwwg4lnyv.pdf#page=7",
           "AltLookAngle": {
             "x": 0.0,
@@ -1435,8 +1435,8 @@
           "CardID": 444303,
           "CustomDeck": {
             "4443": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/Face-03.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/Back-03.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/PDF-Face-03.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/PDF-Back-03.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1462,7 +1462,7 @@
         "scaleZ": 1.27
       },
       "Nickname": "Spectre Squad - Firefight Ploys",
-      "Description": "[60DFC8]SPECTRE SQUAD[-]   /   4 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
+      "Description": "[FF793F]SPECTRE SQUAD[-]   /   4 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
       "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_spectre_squad-tjajenyi2s-jtwwg4lnyv.pdf",
       "AltLookAngle": {
         "x": 0.0,
@@ -1492,8 +1492,8 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "4444": {
-          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/Face-04.jpg",
-          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/Back-04.jpg",
+          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/PDF-Face-04.jpg",
+          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/PDF-Back-04.jpg",
           "NumWidth": 3,
           "NumHeight": 2,
           "BackIsHidden": true,
@@ -1523,7 +1523,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Dodge",
-          "Description": "[60DFC8]SPECTRE SQUAD[-]   /   Firefight ploys   /   PDF p. 8\nFall Back / Save 1 AP",
+          "Description": "[FF793F]SPECTRE SQUAD[-]   /   Firefight ploys   /   PDF p. 8",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_spectre_squad-tjajenyi2s-jtwwg4lnyv.pdf#page=8",
           "AltLookAngle": {
             "x": 0.0,
@@ -1554,8 +1554,8 @@
           "CardID": 444400,
           "CustomDeck": {
             "4444": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/Face-04.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/Back-04.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/PDF-Face-04.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/PDF-Back-04.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1579,7 +1579,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Silent Killers",
-          "Description": "[60DFC8]SPECTRE SQUAD[-]   /   Firefight ploys   /   PDF p. 8\nHidden Charge / First strike bonus",
+          "Description": "[FF793F]SPECTRE SQUAD[-]   /   Firefight ploys   /   PDF p. 8",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_spectre_squad-tjajenyi2s-jtwwg4lnyv.pdf#page=8",
           "AltLookAngle": {
             "x": 0.0,
@@ -1610,8 +1610,8 @@
           "CardID": 444401,
           "CustomDeck": {
             "4444": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/Face-04.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/Back-04.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/PDF-Face-04.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/PDF-Back-04.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1635,7 +1635,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Sharp Reactions",
-          "Description": "[60DFC8]SPECTRE SQUAD[-]   /   Firefight ploys   /   PDF p. 8\nEnemy Conceal within 8″ / Interrupt",
+          "Description": "[FF793F]SPECTRE SQUAD[-]   /   Firefight ploys   /   PDF p. 8",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_spectre_squad-tjajenyi2s-jtwwg4lnyv.pdf#page=8",
           "AltLookAngle": {
             "x": 0.0,
@@ -1666,8 +1666,8 @@
           "CardID": 444402,
           "CustomDeck": {
             "4444": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/Face-04.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/Back-04.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/PDF-Face-04.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/PDF-Back-04.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1691,7 +1691,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Prepared Defence",
-          "Description": "[60DFC8]SPECTRE SQUAD[-]   /   Firefight ploys   /   PDF p. 8\nReady or hidden / Early or double block",
+          "Description": "[FF793F]SPECTRE SQUAD[-]   /   Firefight ploys   /   PDF p. 8",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_spectre_squad-tjajenyi2s-jtwwg4lnyv.pdf#page=8",
           "AltLookAngle": {
             "x": 0.0,
@@ -1722,8 +1722,8 @@
           "CardID": 444403,
           "CustomDeck": {
             "4444": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/Face-04.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/Back-04.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/PDF-Face-04.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/PDF-Back-04.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1749,7 +1749,7 @@
         "scaleZ": 1.27
       },
       "Nickname": "Spectre Squad - Faction Equipment",
-      "Description": "[ADDF76]SPECTRE SQUAD[-]   /   4 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
+      "Description": "[FF793F]SPECTRE SQUAD[-]   /   4 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
       "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_spectre_squad-tjajenyi2s-jtwwg4lnyv.pdf",
       "AltLookAngle": {
         "x": 0.0,
@@ -1779,8 +1779,8 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "4445": {
-          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/Face-05.jpg",
-          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/Back-05.jpg",
+          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/PDF-Face-05.jpg",
+          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/PDF-Back-05.jpg",
           "NumWidth": 3,
           "NumHeight": 2,
           "BackIsHidden": true,
@@ -1810,7 +1810,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Sniper Overwatch",
-          "Description": "[ADDF76]SPECTRE SQUAD[-]   /   Faction equipment   /   PDF p. 9\nOnce per TP / Overwatch shot",
+          "Description": "[FF793F]SPECTRE SQUAD[-]   /   Faction equipment   /   PDF p. 9",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_spectre_squad-tjajenyi2s-jtwwg4lnyv.pdf#page=9",
           "AltLookAngle": {
             "x": 0.0,
@@ -1841,8 +1841,8 @@
           "CardID": 444500,
           "CustomDeck": {
             "4445": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/Face-05.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/Back-05.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/PDF-Face-05.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/PDF-Back-05.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1866,7 +1866,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Tvid-Feed Triangulation",
-          "Description": "[ADDF76]SPECTRE SQUAD[-]   /   Faction equipment   /   PDF p. 9\nAlly or beacon / Deny obscuring",
+          "Description": "[FF793F]SPECTRE SQUAD[-]   /   Faction equipment   /   PDF p. 9",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_spectre_squad-tjajenyi2s-jtwwg4lnyv.pdf#page=9",
           "AltLookAngle": {
             "x": 0.0,
@@ -1897,8 +1897,8 @@
           "CardID": 444501,
           "CustomDeck": {
             "4445": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/Face-05.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/Back-05.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/PDF-Face-05.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/PDF-Back-05.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1922,7 +1922,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Starshell Flare",
-          "Description": "[ADDF76]SPECTRE SQUAD[-]   /   Faction equipment   /   PDF p. 9\nGambit / Free stun grenade",
+          "Description": "[FF793F]SPECTRE SQUAD[-]   /   Faction equipment   /   PDF p. 9",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_spectre_squad-tjajenyi2s-jtwwg4lnyv.pdf#page=9",
           "AltLookAngle": {
             "x": 0.0,
@@ -1953,8 +1953,8 @@
           "CardID": 444502,
           "CustomDeck": {
             "4445": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/Face-05.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/Back-05.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/PDF-Face-05.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/PDF-Back-05.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1978,7 +1978,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Advanced Camouflage",
-          "Description": "[ADDF76]SPECTRE SQUAD[-]   /   Faction equipment   /   PDF p. 9\nConcealed in cover / Hide from targeting",
+          "Description": "[FF793F]SPECTRE SQUAD[-]   /   Faction equipment   /   PDF p. 9",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_spectre_squad-tjajenyi2s-jtwwg4lnyv.pdf#page=9",
           "AltLookAngle": {
             "x": 0.0,
@@ -2009,8 +2009,8 @@
           "CardID": 444503,
           "CustomDeck": {
             "4445": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/Face-05.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/Back-05.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/PDF-Face-05.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Art/PDF-Back-05.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -2064,7 +2064,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Tokens/Art/advanced-camouflage.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Tokens/Art/pdf-advanced-camouflage.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -2099,9 +2099,9 @@
             "z": 0.0
           },
           "ColorDiffuse": {
-            "r": 1.0,
-            "g": 1.0,
-            "b": 1.0
+            "r": 0.255,
+            "g": 0.255,
+            "b": 0.255
           },
           "Tags": [],
           "LayoutGroupSortIndex": 0,
@@ -2119,7 +2119,7 @@
           "HideWhenFaceDown": false,
           "Hands": false,
           "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Tokens/Art/advanced-camouflage-2.png",
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Tokens/Art/pdf-advanced-camouflage.png",
             "ImageSecondaryURL": "",
             "ImageScalar": 1.0,
             "WidthScale": 0.0,
@@ -2176,7 +2176,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Tokens/Art/issue-mission.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Tokens/Art/pdf-issue-mission.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -2211,9 +2211,9 @@
             "z": 0.0
           },
           "ColorDiffuse": {
-            "r": 1.0,
-            "g": 1.0,
-            "b": 1.0
+            "r": 0.255,
+            "g": 0.255,
+            "b": 0.255
           },
           "Tags": [],
           "LayoutGroupSortIndex": 0,
@@ -2231,7 +2231,7 @@
           "HideWhenFaceDown": false,
           "Hands": false,
           "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Tokens/Art/issue-mission-2.png",
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Tokens/Art/pdf-issue-mission.png",
             "ImageSecondaryURL": "",
             "ImageScalar": 1.0,
             "WidthScale": 0.0,
@@ -2288,7 +2288,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Tokens/Art/fieldcraft-point.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Tokens/Art/pdf-fieldcraft-point.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -2343,7 +2343,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Tokens/Art/fieldcraft-point.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Tokens/Art/pdf-fieldcraft-point.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -2398,7 +2398,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Tokens/Art/fieldcraft-point.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Tokens/Art/pdf-fieldcraft-point.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -2453,7 +2453,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Tokens/Art/fieldcraft-point.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Tokens/Art/pdf-fieldcraft-point.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -2508,7 +2508,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Tokens/Art/fieldcraft-point.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Tokens/Art/pdf-fieldcraft-point.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -2563,7 +2563,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Tokens/Art/tvid-feed-triangulation.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Tokens/Art/pdf-tvid-feed-triangulation.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -2598,9 +2598,9 @@
             "z": 0.0
           },
           "ColorDiffuse": {
-            "r": 1.0,
-            "g": 1.0,
-            "b": 1.0
+            "r": 0.255,
+            "g": 0.255,
+            "b": 0.255
           },
           "Tags": [],
           "LayoutGroupSortIndex": 0,
@@ -2618,7 +2618,7 @@
           "HideWhenFaceDown": false,
           "Hands": false,
           "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Tokens/Art/tvid-feed-triangulation-2.png",
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Tokens/Art/pdf-tvid-feed-triangulation.png",
             "ImageSecondaryURL": "",
             "ImageScalar": 1.0,
             "WidthScale": 0.0,
@@ -2675,7 +2675,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Tokens/Art/medic.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Tokens/Art/pdf-medic.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -2710,9 +2710,9 @@
             "z": 0.0
           },
           "ColorDiffuse": {
-            "r": 1.0,
-            "g": 1.0,
-            "b": 1.0
+            "r": 0.255,
+            "g": 0.255,
+            "b": 0.255
           },
           "Tags": [],
           "LayoutGroupSortIndex": 0,
@@ -2730,7 +2730,7 @@
           "HideWhenFaceDown": false,
           "Hands": false,
           "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Tokens/Art/medic-2.png",
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Tokens/Art/pdf-medic.png",
             "ImageSecondaryURL": "",
             "ImageScalar": 1.0,
             "WidthScale": 0.0,
@@ -2787,7 +2787,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Tokens/Art/melta-mine-marker.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Tokens/Art/pdf-melta-mine-marker.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -2842,7 +2842,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Tokens/Art/patience.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Tokens/Art/pdf-patience.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -2877,9 +2877,9 @@
             "z": 0.0
           },
           "ColorDiffuse": {
-            "r": 1.0,
-            "g": 1.0,
-            "b": 1.0
+            "r": 0.255,
+            "g": 0.255,
+            "b": 0.255
           },
           "Tags": [],
           "LayoutGroupSortIndex": 0,
@@ -2897,7 +2897,7 @@
           "HideWhenFaceDown": false,
           "Hands": false,
           "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Tokens/Art/patience-2.png",
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Tokens/Art/pdf-patience.png",
             "ImageSecondaryURL": "",
             "ImageScalar": 1.0,
             "WidthScale": 0.0,
@@ -2954,7 +2954,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Tokens/Art/sniper-overwatch.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Tokens/Art/pdf-sniper-overwatch.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -2989,9 +2989,9 @@
             "z": 0.0
           },
           "ColorDiffuse": {
-            "r": 1.0,
-            "g": 1.0,
-            "b": 1.0
+            "r": 0.255,
+            "g": 0.255,
+            "b": 0.255
           },
           "Tags": [],
           "LayoutGroupSortIndex": 0,
@@ -3009,7 +3009,7 @@
           "HideWhenFaceDown": false,
           "Hands": false,
           "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Tokens/Art/sniper-overwatch-2.png",
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Tokens/Art/pdf-sniper-overwatch.png",
             "ImageSecondaryURL": "",
             "ImageScalar": 1.0,
             "WidthScale": 0.0,
@@ -3066,7 +3066,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Tokens/Art/cool-headed.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Tokens/Art/pdf-cool-headed.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -3101,9 +3101,9 @@
             "z": 0.0
           },
           "ColorDiffuse": {
-            "r": 1.0,
-            "g": 1.0,
-            "b": 1.0
+            "r": 0.255,
+            "g": 0.255,
+            "b": 0.255
           },
           "Tags": [],
           "LayoutGroupSortIndex": 0,
@@ -3121,7 +3121,7 @@
           "HideWhenFaceDown": false,
           "Hands": false,
           "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Tokens/Art/cool-headed-2.png",
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Tokens/Art/pdf-cool-headed.png",
             "ImageSecondaryURL": "",
             "ImageScalar": 1.0,
             "WidthScale": 0.0,
@@ -3178,7 +3178,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Tokens/Art/starshell-flare.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Tokens/Art/pdf-starshell-flare.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -3213,9 +3213,9 @@
             "z": 0.0
           },
           "ColorDiffuse": {
-            "r": 1.0,
-            "g": 1.0,
-            "b": 1.0
+            "r": 0.255,
+            "g": 0.255,
+            "b": 0.255
           },
           "Tags": [],
           "LayoutGroupSortIndex": 0,
@@ -3233,7 +3233,7 @@
           "HideWhenFaceDown": false,
           "Hands": false,
           "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Tokens/Art/starshell-flare-2.png",
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/spectre-squad/Tokens/Art/pdf-starshell-flare.png",
             "ImageSecondaryURL": "",
             "ImageScalar": 1.0,
             "WidthScale": 0.0,

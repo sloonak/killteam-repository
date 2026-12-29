@@ -31,7 +31,7 @@
         "scaleZ": 1.27
       },
       "Nickname": "Blooded - Operatives",
-      "Description": "[F29FBB]BLOODED[-]   /   13 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
+      "Description": "[FF793F]BLOODED[-]   /   13 cards   /   EN\nRight-click to search. Hold Alt to inspect. Press F to flip.",
       "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_blooded-gdy0cjfayg-voc72l44ot.pdf",
       "AltLookAngle": {
         "x": 0.0,
@@ -61,12 +61,12 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "4381": {
-          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/Face-01.jpg",
-          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/Back-01.jpg",
+          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/PDF-Face-01.jpg",
+          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/PDF-Back-01.jpg",
           "NumWidth": 3,
           "NumHeight": 5,
-          "BackIsHidden": true,
-          "UniqueBack": false,
+          "BackIsHidden": false,
+          "UniqueBack": true,
           "Type": 0
         }
       },
@@ -101,7 +101,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Traitor Chieftain",
-          "Description": "[F29FBB]BLOODED[-]   /   Operatives   /   PDF p. 1\nBlooded Icon · Lead With Strength",
+          "Description": "[FF793F]BLOODED[-]   /   Operatives   /   PDF p. 1\nF to flip   /   PDF p. 1",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_blooded-gdy0cjfayg-voc72l44ot.pdf#page=1",
           "AltLookAngle": {
             "x": 0.0,
@@ -132,12 +132,12 @@
           "CardID": 438100,
           "CustomDeck": {
             "4381": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/PDF-Back-01.jpg",
               "NumWidth": 3,
               "NumHeight": 5,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -157,7 +157,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Traitor Brimstone Grenadier",
-          "Description": "[F29FBB]BLOODED[-]   /   Operatives   /   PDF p. 1\nGrenadier · Explosive Demise",
+          "Description": "[FF793F]BLOODED[-]   /   Operatives   /   PDF p. 1",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_blooded-gdy0cjfayg-voc72l44ot.pdf#page=1",
           "AltLookAngle": {
             "x": 0.0,
@@ -188,12 +188,12 @@
           "CardID": 438101,
           "CustomDeck": {
             "4381": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/PDF-Back-01.jpg",
               "NumWidth": 3,
               "NumHeight": 5,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -213,7 +213,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Traitor Butcher",
-          "Description": "[F29FBB]BLOODED[-]   /   Operatives   /   PDF p. 1\nUnholy Sustenance · Blood Offering",
+          "Description": "[FF793F]BLOODED[-]   /   Operatives   /   PDF p. 1",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_blooded-gdy0cjfayg-voc72l44ot.pdf#page=1",
           "AltLookAngle": {
             "x": 0.0,
@@ -244,12 +244,12 @@
           "CardID": 438102,
           "CustomDeck": {
             "4381": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/PDF-Back-01.jpg",
               "NumWidth": 3,
               "NumHeight": 5,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -269,7 +269,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Traitor Corpseman",
-          "Description": "[F29FBB]BLOODED[-]   /   Operatives   /   PDF p. 2\nRegular Dosage · Rejuvenated · Enraged · Fortified · STIMMS · 1AP",
+          "Description": "[FF793F]BLOODED[-]   /   Operatives   /   PDF p. 2\nF to flip   /   PDF p. 2",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_blooded-gdy0cjfayg-voc72l44ot.pdf#page=2",
           "AltLookAngle": {
             "x": 0.0,
@@ -300,12 +300,12 @@
           "CardID": 438103,
           "CustomDeck": {
             "4381": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/PDF-Back-01.jpg",
               "NumWidth": 3,
               "NumHeight": 5,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -325,7 +325,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Traitor Commsman",
-          "Description": "[F29FBB]BLOODED[-]   /   Operatives   /   PDF p. 2\nSIGNAL · 1AP · SACRILEGIOUS ACTUATION · 1AP",
+          "Description": "[FF793F]BLOODED[-]   /   Operatives   /   PDF p. 2",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_blooded-gdy0cjfayg-voc72l44ot.pdf#page=2",
           "AltLookAngle": {
             "x": 0.0,
@@ -356,12 +356,12 @@
           "CardID": 438104,
           "CustomDeck": {
             "4381": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/PDF-Back-01.jpg",
               "NumWidth": 3,
               "NumHeight": 5,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -381,7 +381,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Traitor Enforcer",
-          "Description": "[F29FBB]BLOODED[-]   /   Operatives   /   PDF p. 2\nGruelling Disciplinarian · ENFORCE · 1AP",
+          "Description": "[FF793F]BLOODED[-]   /   Operatives   /   PDF p. 2",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_blooded-gdy0cjfayg-voc72l44ot.pdf#page=2",
           "AltLookAngle": {
             "x": 0.0,
@@ -412,12 +412,12 @@
           "CardID": 438105,
           "CustomDeck": {
             "4381": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/PDF-Back-01.jpg",
               "NumWidth": 3,
               "NumHeight": 5,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -437,7 +437,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Traitor Flenser",
-          "Description": "[F29FBB]BLOODED[-]   /   Operatives   /   PDF p. 3\nStalk · Wretched",
+          "Description": "[FF793F]BLOODED[-]   /   Operatives   /   PDF p. 3",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_blooded-gdy0cjfayg-voc72l44ot.pdf#page=3",
           "AltLookAngle": {
             "x": 0.0,
@@ -468,12 +468,12 @@
           "CardID": 438106,
           "CustomDeck": {
             "4381": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/PDF-Back-01.jpg",
               "NumWidth": 3,
               "NumHeight": 5,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -493,7 +493,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Traitor Gunner",
-          "Description": "[F29FBB]BLOODED[-]   /   Operatives   /   PDF p. 3",
+          "Description": "[FF793F]BLOODED[-]   /   Operatives   /   PDF p. 3",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_blooded-gdy0cjfayg-voc72l44ot.pdf#page=3",
           "AltLookAngle": {
             "x": 0.0,
@@ -524,12 +524,12 @@
           "CardID": 438107,
           "CustomDeck": {
             "4381": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/PDF-Back-01.jpg",
               "NumWidth": 3,
               "NumHeight": 5,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -549,7 +549,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Traitor Ogryn",
-          "Description": "[F29FBB]BLOODED[-]   /   Operatives   /   PDF p. 3\nAvalanche of Muscle · Brute · Chem-enhanced · Slow-witted",
+          "Description": "[FF793F]BLOODED[-]   /   Operatives   /   PDF p. 3",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_blooded-gdy0cjfayg-voc72l44ot.pdf#page=3",
           "AltLookAngle": {
             "x": 0.0,
@@ -580,12 +580,12 @@
           "CardID": 438108,
           "CustomDeck": {
             "4381": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/PDF-Back-01.jpg",
               "NumWidth": 3,
               "NumHeight": 5,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -605,7 +605,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Traitor Sharpshooter",
-          "Description": "[F29FBB]BLOODED[-]   /   Operatives   /   PDF p. 3\nCamo Cloak · Name Whispered In Blood",
+          "Description": "[FF793F]BLOODED[-]   /   Operatives   /   PDF p. 3",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_blooded-gdy0cjfayg-voc72l44ot.pdf#page=3",
           "AltLookAngle": {
             "x": 0.0,
@@ -636,12 +636,12 @@
           "CardID": 438109,
           "CustomDeck": {
             "4381": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/PDF-Back-01.jpg",
               "NumWidth": 3,
               "NumHeight": 5,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -661,7 +661,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Traitor Thug",
-          "Description": "[F29FBB]BLOODED[-]   /   Operatives   /   PDF p. 4\nTough",
+          "Description": "[FF793F]BLOODED[-]   /   Operatives   /   PDF p. 4",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_blooded-gdy0cjfayg-voc72l44ot.pdf#page=4",
           "AltLookAngle": {
             "x": 0.0,
@@ -692,12 +692,12 @@
           "CardID": 438110,
           "CustomDeck": {
             "4381": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/PDF-Back-01.jpg",
               "NumWidth": 3,
               "NumHeight": 5,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -717,7 +717,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Traitor Trench Sweeper",
-          "Description": "[F29FBB]BLOODED[-]   /   Operatives   /   PDF p. 4\nShield · Shielding",
+          "Description": "[FF793F]BLOODED[-]   /   Operatives   /   PDF p. 4",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_blooded-gdy0cjfayg-voc72l44ot.pdf#page=4",
           "AltLookAngle": {
             "x": 0.0,
@@ -748,12 +748,12 @@
           "CardID": 438111,
           "CustomDeck": {
             "4381": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/PDF-Back-01.jpg",
               "NumWidth": 3,
               "NumHeight": 5,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -773,7 +773,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Traitor Trooper",
-          "Description": "[F29FBB]BLOODED[-]   /   Operatives   /   PDF p. 4\nGroup Activation",
+          "Description": "[FF793F]BLOODED[-]   /   Operatives   /   PDF p. 4",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_blooded-gdy0cjfayg-voc72l44ot.pdf#page=4",
           "AltLookAngle": {
             "x": 0.0,
@@ -804,12 +804,12 @@
           "CardID": 438112,
           "CustomDeck": {
             "4381": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/PDF-Back-01.jpg",
               "NumWidth": 3,
               "NumHeight": 5,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -831,7 +831,7 @@
         "scaleZ": 1.27
       },
       "Nickname": "Blooded - Faction Rules",
-      "Description": "[60DFC8]BLOODED[-]   /   3 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
+      "Description": "[FF793F]BLOODED[-]   /   3 cards   /   EN\nRight-click to search. Hold Alt to inspect. Press F to flip.",
       "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_blooded-gdy0cjfayg-voc72l44ot.pdf",
       "AltLookAngle": {
         "x": 0.0,
@@ -861,12 +861,12 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "4382": {
-          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/Face-02.jpg",
-          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/Back-02.jpg",
+          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/PDF-Face-02.jpg",
+          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/PDF-Back-02.jpg",
           "NumWidth": 2,
           "NumHeight": 2,
-          "BackIsHidden": true,
-          "UniqueBack": false,
+          "BackIsHidden": false,
+          "UniqueBack": true,
           "Type": 0
         }
       },
@@ -890,8 +890,8 @@
             "scaleY": 1.0,
             "scaleZ": 1.27
           },
-          "Nickname": "Operative index",
-          "Description": "[60DFC8]BLOODED[-]   /   Faction rules   /   PDF p. 5\nINFILTRATION, SEEK & DESTROY",
+          "Nickname": "Blooded Kill Team",
+          "Description": "[FF793F]BLOODED[-]   /   Faction rules   /   PDF p. 5\nF to flip   /   PDF p. 5",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_blooded-gdy0cjfayg-voc72l44ot.pdf#page=5",
           "AltLookAngle": {
             "x": 0.0,
@@ -922,12 +922,12 @@
           "CardID": 438200,
           "CustomDeck": {
             "4382": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/Face-02.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/Back-02.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/PDF-Face-02.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/PDF-Back-02.jpg",
               "NumWidth": 2,
               "NumHeight": 2,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -947,7 +947,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Blooded",
-          "Description": "[60DFC8]BLOODED[-]   /   Faction rules   /   PDF p. 5\nReady step and kill triggers / Allocate Blooded",
+          "Description": "[FF793F]BLOODED[-]   /   Faction rules   /   PDF p. 5\nF to flip   /   PDF p. 5",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_blooded-gdy0cjfayg-voc72l44ot.pdf#page=5",
           "AltLookAngle": {
             "x": 0.0,
@@ -978,12 +978,12 @@
           "CardID": 438201,
           "CustomDeck": {
             "4382": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/Face-02.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/Back-02.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/PDF-Face-02.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/PDF-Back-02.jpg",
               "NumWidth": 2,
               "NumHeight": 2,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -1002,8 +1002,8 @@
             "scaleY": 1.0,
             "scaleZ": 1.27
           },
-          "Nickname": "Token guide",
-          "Description": "[60DFC8]BLOODED[-]   /   Faction rules   /   PDF p. 6\nNUMBER KEYS   /   SWITCH STATES",
+          "Nickname": "Marker/Token Guide",
+          "Description": "[FF793F]BLOODED[-]   /   Faction rules   /   PDF p. 6",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_blooded-gdy0cjfayg-voc72l44ot.pdf#page=6",
           "AltLookAngle": {
             "x": 0.0,
@@ -1034,12 +1034,12 @@
           "CardID": 438202,
           "CustomDeck": {
             "4382": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/Face-02.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/Back-02.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/PDF-Face-02.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/PDF-Back-02.jpg",
               "NumWidth": 2,
               "NumHeight": 2,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -1061,7 +1061,7 @@
         "scaleZ": 1.27
       },
       "Nickname": "Blooded - Strategy Ploys",
-      "Description": "[92CCEF]BLOODED[-]   /   4 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
+      "Description": "[FF793F]BLOODED[-]   /   4 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
       "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_blooded-gdy0cjfayg-voc72l44ot.pdf",
       "AltLookAngle": {
         "x": 0.0,
@@ -1091,8 +1091,8 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "4383": {
-          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/Face-03.jpg",
-          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/Back-03.jpg",
+          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/PDF-Face-03.jpg",
+          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/PDF-Back-03.jpg",
           "NumWidth": 3,
           "NumHeight": 2,
           "BackIsHidden": true,
@@ -1122,7 +1122,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Glory Kill",
-          "Description": "[92CCEF]BLOODED[-]   /   Strategy ploys   /   PDF p. 6\nChosen foe / Ceaseless or Relentless",
+          "Description": "[FF793F]BLOODED[-]   /   Strategy ploys   /   PDF p. 6",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_blooded-gdy0cjfayg-voc72l44ot.pdf#page=6",
           "AltLookAngle": {
             "x": 0.0,
@@ -1153,8 +1153,8 @@
           "CardID": 438300,
           "CustomDeck": {
             "4383": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/Face-03.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/Back-03.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/PDF-Face-03.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/PDF-Back-03.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1178,7 +1178,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Reckless Aspirant",
-          "Description": "[92CCEF]BLOODED[-]   /   Strategy ploys   /   PDF p. 6\nEnemy zone / Accurate 1 or Punishing",
+          "Description": "[FF793F]BLOODED[-]   /   Strategy ploys   /   PDF p. 6",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_blooded-gdy0cjfayg-voc72l44ot.pdf#page=6",
           "AltLookAngle": {
             "x": 0.0,
@@ -1209,8 +1209,8 @@
           "CardID": 438301,
           "CustomDeck": {
             "4383": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/Face-03.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/Back-03.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/PDF-Face-03.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/PDF-Back-03.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1234,7 +1234,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Malevolent Grit",
-          "Description": "[92CCEF]BLOODED[-]   /   Strategy ploys   /   PDF p. 6\nToken or enemy zone / Defence reroll",
+          "Description": "[FF793F]BLOODED[-]   /   Strategy ploys   /   PDF p. 6",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_blooded-gdy0cjfayg-voc72l44ot.pdf#page=6",
           "AltLookAngle": {
             "x": 0.0,
@@ -1265,8 +1265,8 @@
           "CardID": 438302,
           "CustomDeck": {
             "4383": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/Face-03.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/Back-03.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/PDF-Face-03.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/PDF-Back-03.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1290,7 +1290,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Bitter Demise",
-          "Description": "[92CCEF]BLOODED[-]   /   Strategy ploys   /   PDF p. 7\nDeath / D3 damage check, 3 or token 2+",
+          "Description": "[FF793F]BLOODED[-]   /   Strategy ploys   /   PDF p. 7",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_blooded-gdy0cjfayg-voc72l44ot.pdf#page=7",
           "AltLookAngle": {
             "x": 0.0,
@@ -1321,8 +1321,8 @@
           "CardID": 438303,
           "CustomDeck": {
             "4383": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/Face-03.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/Back-03.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/PDF-Face-03.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/PDF-Back-03.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1348,7 +1348,7 @@
         "scaleZ": 1.27
       },
       "Nickname": "Blooded - Firefight Ploys",
-      "Description": "[A1DF94]BLOODED[-]   /   4 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
+      "Description": "[FF793F]BLOODED[-]   /   4 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
       "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_blooded-gdy0cjfayg-voc72l44ot.pdf",
       "AltLookAngle": {
         "x": 0.0,
@@ -1378,8 +1378,8 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "4384": {
-          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/Face-04.jpg",
-          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/Back-04.jpg",
+          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/PDF-Face-04.jpg",
+          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/PDF-Back-04.jpg",
           "NumWidth": 3,
           "NumHeight": 2,
           "BackIsHidden": true,
@@ -1409,7 +1409,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Callous Disregard",
-          "Description": "[A1DF94]BLOODED[-]   /   Firefight ploys   /   PDF p. 7\nFire into contact / Risk friendly fire",
+          "Description": "[FF793F]BLOODED[-]   /   Firefight ploys   /   PDF p. 7",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_blooded-gdy0cjfayg-voc72l44ot.pdf#page=7",
           "AltLookAngle": {
             "x": 0.0,
@@ -1440,8 +1440,8 @@
           "CardID": 438400,
           "CustomDeck": {
             "4384": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/Face-04.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/Back-04.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/PDF-Face-04.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/PDF-Back-04.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1465,7 +1465,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Moment Of Repute",
-          "Description": "[A1DF94]BLOODED[-]   /   Firefight ploys   /   PDF p. 7\nGaze / +1 APL",
+          "Description": "[FF793F]BLOODED[-]   /   Firefight ploys   /   PDF p. 7",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_blooded-gdy0cjfayg-voc72l44ot.pdf#page=7",
           "AltLookAngle": {
             "x": 0.0,
@@ -1496,8 +1496,8 @@
           "CardID": 438401,
           "CustomDeck": {
             "4384": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/Face-04.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/Back-04.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/PDF-Face-04.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/PDF-Back-04.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1521,7 +1521,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Reward Earned",
-          "Description": "[A1DF94]BLOODED[-]   /   Firefight ploys   /   PDF p. 7\nClose kill with token / Gain token",
+          "Description": "[FF793F]BLOODED[-]   /   Firefight ploys   /   PDF p. 7",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_blooded-gdy0cjfayg-voc72l44ot.pdf#page=7",
           "AltLookAngle": {
             "x": 0.0,
@@ -1552,8 +1552,8 @@
           "CardID": 438402,
           "CustomDeck": {
             "4384": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/Face-04.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/Back-04.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/PDF-Face-04.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/PDF-Back-04.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1577,7 +1577,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Dark Favour",
-          "Description": "[A1DF94]BLOODED[-]   /   Firefight ploys   /   PDF p. 8\nToken holder / Intercept incoming shot",
+          "Description": "[FF793F]BLOODED[-]   /   Firefight ploys   /   PDF p. 8",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_blooded-gdy0cjfayg-voc72l44ot.pdf#page=8",
           "AltLookAngle": {
             "x": 0.0,
@@ -1608,8 +1608,8 @@
           "CardID": 438403,
           "CustomDeck": {
             "4384": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/Face-04.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/Back-04.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/PDF-Face-04.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/PDF-Back-04.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1635,7 +1635,7 @@
         "scaleZ": 1.27
       },
       "Nickname": "Blooded - Faction Equipment",
-      "Description": "[FB9569]BLOODED[-]   /   4 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
+      "Description": "[FF793F]BLOODED[-]   /   4 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
       "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_blooded-gdy0cjfayg-voc72l44ot.pdf",
       "AltLookAngle": {
         "x": 0.0,
@@ -1665,8 +1665,8 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "4385": {
-          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/Face-05.jpg",
-          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/Back-05.jpg",
+          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/PDF-Face-05.jpg",
+          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/PDF-Back-05.jpg",
           "NumWidth": 3,
           "NumHeight": 2,
           "BackIsHidden": true,
@@ -1696,7 +1696,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Chaos Sigil",
-          "Description": "[FB9569]BLOODED[-]   /   Faction equipment   /   PDF p. 8\nReward Earned / Waive CP cost",
+          "Description": "[FF793F]BLOODED[-]   /   Faction equipment   /   PDF p. 8",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_blooded-gdy0cjfayg-voc72l44ot.pdf#page=8",
           "AltLookAngle": {
             "x": 0.0,
@@ -1727,8 +1727,8 @@
           "CardID": 438500,
           "CustomDeck": {
             "4385": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/Face-05.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/Back-05.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/PDF-Face-05.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/PDF-Back-05.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1752,7 +1752,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Sinister Trophies",
-          "Description": "[FB9569]BLOODED[-]   /   Faction equipment   /   PDF p. 8\nToken holder / Deny rerolls of 1",
+          "Description": "[FF793F]BLOODED[-]   /   Faction equipment   /   PDF p. 8",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_blooded-gdy0cjfayg-voc72l44ot.pdf#page=8",
           "AltLookAngle": {
             "x": 0.0,
@@ -1783,8 +1783,8 @@
           "CardID": 438501,
           "CustomDeck": {
             "4385": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/Face-05.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/Back-05.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/PDF-Face-05.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/PDF-Back-05.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1808,7 +1808,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Symbols Of Bloody Worship",
-          "Description": "[FB9569]BLOODED[-]   /   Faction equipment   /   PDF p. 8\nAfter dealing damage / Heal 1",
+          "Description": "[FF793F]BLOODED[-]   /   Faction equipment   /   PDF p. 8",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_blooded-gdy0cjfayg-voc72l44ot.pdf#page=8",
           "AltLookAngle": {
             "x": 0.0,
@@ -1839,8 +1839,8 @@
           "CardID": 438502,
           "CustomDeck": {
             "4385": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/Face-05.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/Back-05.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/PDF-Face-05.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/PDF-Back-05.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1864,7 +1864,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Wicked Blades",
-          "Description": "[FB9569]BLOODED[-]   /   Faction equipment   /   PDF p. 9\nBayonets / +1 to both damage stats",
+          "Description": "[FF793F]BLOODED[-]   /   Faction equipment   /   PDF p. 9",
           "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_blooded-gdy0cjfayg-voc72l44ot.pdf#page=9",
           "AltLookAngle": {
             "x": 0.0,
@@ -1895,8 +1895,8 @@
           "CardID": 438503,
           "CustomDeck": {
             "4385": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/Face-05.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/Back-05.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/PDF-Face-05.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/blooded/Art/PDF-Back-05.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,

@@ -31,7 +31,7 @@
         "scaleZ": 1.27
       },
       "Nickname": "Wyrmblade - Operatives",
-      "Description": "[92CCEF]WYRMBLADE[-]   /   9 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
+      "Description": "[FF793F]WYRMBLADE[-]   /   9 cards   /   EN\nRight-click to search. Hold Alt to inspect. Press F to flip.",
       "GMNotes": "https://assets.warhammer-community.com/eng_17-12_killteam_wyrmblade_online_rules-nzx8yswdj0-9lcmzodiqo.pdf",
       "AltLookAngle": {
         "x": 0.0,
@@ -61,12 +61,12 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "4111": {
-          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/Face-01.jpg",
-          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/Back-01.jpg",
+          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/PDF-Face-01.jpg",
+          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/PDF-Back-01.jpg",
           "NumWidth": 2,
           "NumHeight": 5,
-          "BackIsHidden": true,
-          "UniqueBack": false,
+          "BackIsHidden": false,
+          "UniqueBack": true,
           "Type": 0
         }
       },
@@ -97,7 +97,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Neophyte Leader",
-          "Description": "[92CCEF]WYRMBLADE[-]   /   Operatives   /   PDF p. 1\nShadow Vector",
+          "Description": "[FF793F]WYRMBLADE[-]   /   Operatives   /   PDF p. 1\nF to flip   /   PDF p. 1",
           "GMNotes": "https://assets.warhammer-community.com/eng_17-12_killteam_wyrmblade_online_rules-nzx8yswdj0-9lcmzodiqo.pdf#page=1",
           "AltLookAngle": {
             "x": 0.0,
@@ -128,12 +128,12 @@
           "CardID": 411100,
           "CustomDeck": {
             "4111": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/PDF-Back-01.jpg",
               "NumWidth": 2,
               "NumHeight": 5,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -153,7 +153,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Kelermorph",
-          "Description": "[92CCEF]WYRMBLADE[-]   /   Operatives   /   PDF p. 1\nHypersense · Heroic Inspiration · Expert Gunslinger",
+          "Description": "[FF793F]WYRMBLADE[-]   /   Operatives   /   PDF p. 1",
           "GMNotes": "https://assets.warhammer-community.com/eng_17-12_killteam_wyrmblade_online_rules-nzx8yswdj0-9lcmzodiqo.pdf#page=1",
           "AltLookAngle": {
             "x": 0.0,
@@ -184,12 +184,12 @@
           "CardID": 411101,
           "CustomDeck": {
             "4111": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/PDF-Back-01.jpg",
               "NumWidth": 2,
               "NumHeight": 5,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -209,7 +209,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Locus",
-          "Description": "[92CCEF]WYRMBLADE[-]   /   Operatives   /   PDF p. 1\nExpert Swordsman · Quicksilver Strike · Bladed Stance",
+          "Description": "[FF793F]WYRMBLADE[-]   /   Operatives   /   PDF p. 1\nF to flip   /   PDF p. 2",
           "GMNotes": "https://assets.warhammer-community.com/eng_17-12_killteam_wyrmblade_online_rules-nzx8yswdj0-9lcmzodiqo.pdf#page=1",
           "AltLookAngle": {
             "x": 0.0,
@@ -240,12 +240,12 @@
           "CardID": 411102,
           "CustomDeck": {
             "4111": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/PDF-Back-01.jpg",
               "NumWidth": 2,
               "NumHeight": 5,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -265,7 +265,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Neophyte Gunner",
-          "Description": "[92CCEF]WYRMBLADE[-]   /   Operatives   /   PDF p. 2",
+          "Description": "[FF793F]WYRMBLADE[-]   /   Operatives   /   PDF p. 2",
           "GMNotes": "https://assets.warhammer-community.com/eng_17-12_killteam_wyrmblade_online_rules-nzx8yswdj0-9lcmzodiqo.pdf#page=2",
           "AltLookAngle": {
             "x": 0.0,
@@ -296,12 +296,12 @@
           "CardID": 411103,
           "CustomDeck": {
             "4111": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/PDF-Back-01.jpg",
               "NumWidth": 2,
               "NumHeight": 5,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -321,7 +321,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Neophyte Heavy Gunner",
-          "Description": "[92CCEF]WYRMBLADE[-]   /   Operatives   /   PDF p. 2\nHeavy Weapon Bipod",
+          "Description": "[FF793F]WYRMBLADE[-]   /   Operatives   /   PDF p. 2\nF to flip   /   PDF p. 2",
           "GMNotes": "https://assets.warhammer-community.com/eng_17-12_killteam_wyrmblade_online_rules-nzx8yswdj0-9lcmzodiqo.pdf#page=2",
           "AltLookAngle": {
             "x": 0.0,
@@ -352,12 +352,12 @@
           "CardID": 411104,
           "CustomDeck": {
             "4111": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/PDF-Back-01.jpg",
               "NumWidth": 2,
               "NumHeight": 5,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -377,7 +377,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Neophyte Icon Bearer",
-          "Description": "[92CCEF]WYRMBLADE[-]   /   Operatives   /   PDF p. 3\nIcon Bearer · Overthrow the Oppressors",
+          "Description": "[FF793F]WYRMBLADE[-]   /   Operatives   /   PDF p. 3",
           "GMNotes": "https://assets.warhammer-community.com/eng_17-12_killteam_wyrmblade_online_rules-nzx8yswdj0-9lcmzodiqo.pdf#page=3",
           "AltLookAngle": {
             "x": 0.0,
@@ -408,12 +408,12 @@
           "CardID": 411105,
           "CustomDeck": {
             "4111": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/PDF-Back-01.jpg",
               "NumWidth": 2,
               "NumHeight": 5,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -433,7 +433,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Sanctus Sniper",
-          "Description": "[92CCEF]WYRMBLADE[-]   /   Operatives   /   PDF p. 3\nTARGET VULNERABILITY · 1AP · FAMILIAR'S SOULSIGHT · 1AP",
+          "Description": "[FF793F]WYRMBLADE[-]   /   Operatives   /   PDF p. 3\nF to flip   /   PDF p. 3",
           "GMNotes": "https://assets.warhammer-community.com/eng_17-12_killteam_wyrmblade_online_rules-nzx8yswdj0-9lcmzodiqo.pdf#page=3",
           "AltLookAngle": {
             "x": 0.0,
@@ -464,12 +464,12 @@
           "CardID": 411106,
           "CustomDeck": {
             "4111": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/PDF-Back-01.jpg",
               "NumWidth": 2,
               "NumHeight": 5,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -489,7 +489,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Sanctus Talon",
-          "Description": "[92CCEF]WYRMBLADE[-]   /   Operatives   /   PDF p. 3\nCreeping Shadow · ASSASSINATE · 2AP · FAMILIAR'S SOULSIGHT · 1AP",
+          "Description": "[FF793F]WYRMBLADE[-]   /   Operatives   /   PDF p. 3\nF to flip   /   PDF p. 4",
           "GMNotes": "https://assets.warhammer-community.com/eng_17-12_killteam_wyrmblade_online_rules-nzx8yswdj0-9lcmzodiqo.pdf#page=3",
           "AltLookAngle": {
             "x": 0.0,
@@ -520,12 +520,12 @@
           "CardID": 411107,
           "CustomDeck": {
             "4111": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/PDF-Back-01.jpg",
               "NumWidth": 2,
               "NumHeight": 5,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -545,7 +545,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Neophyte Warrior",
-          "Description": "[92CCEF]WYRMBLADE[-]   /   Operatives   /   PDF p. 4\nGroup Activation",
+          "Description": "[FF793F]WYRMBLADE[-]   /   Operatives   /   PDF p. 4",
           "GMNotes": "https://assets.warhammer-community.com/eng_17-12_killteam_wyrmblade_online_rules-nzx8yswdj0-9lcmzodiqo.pdf#page=4",
           "AltLookAngle": {
             "x": 0.0,
@@ -576,12 +576,12 @@
           "CardID": 411108,
           "CustomDeck": {
             "4111": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/PDF-Back-01.jpg",
               "NumWidth": 2,
               "NumHeight": 5,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -603,7 +603,7 @@
         "scaleZ": 1.27
       },
       "Nickname": "Wyrmblade - Faction Rules",
-      "Description": "[ADDF76]WYRMBLADE[-]   /   5 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
+      "Description": "[FF793F]WYRMBLADE[-]   /   4 cards   /   EN\nRight-click to search. Hold Alt to inspect. Press F to flip.",
       "GMNotes": "https://assets.warhammer-community.com/eng_17-12_killteam_wyrmblade_online_rules-nzx8yswdj0-9lcmzodiqo.pdf",
       "AltLookAngle": {
         "x": 0.0,
@@ -633,12 +633,12 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "4112": {
-          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/Face-02.jpg",
-          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/Back-02.jpg",
+          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/PDF-Face-02.jpg",
+          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/PDF-Back-02.jpg",
           "NumWidth": 3,
           "NumHeight": 2,
-          "BackIsHidden": true,
-          "UniqueBack": false,
+          "BackIsHidden": false,
+          "UniqueBack": true,
           "Type": 0
         }
       },
@@ -646,8 +646,7 @@
         411200,
         411201,
         411202,
-        411203,
-        411204
+        411203
       ],
       "ContainedObjects": [
         {
@@ -664,8 +663,8 @@
             "scaleY": 1.0,
             "scaleZ": 1.27
           },
-          "Nickname": "Operative index",
-          "Description": "[ADDF76]WYRMBLADE[-]   /   Faction rules   /   PDF p. 5\nINFILTRATION, SEEK & DESTROY",
+          "Nickname": "Wyrmblade Kill Team",
+          "Description": "[FF793F]WYRMBLADE[-]   /   Faction rules   /   PDF p. 5\nF to flip   /   PDF p. 5",
           "GMNotes": "https://assets.warhammer-community.com/eng_17-12_killteam_wyrmblade_online_rules-nzx8yswdj0-9lcmzodiqo.pdf#page=5",
           "AltLookAngle": {
             "x": 0.0,
@@ -696,12 +695,12 @@
           "CardID": 411200,
           "CustomDeck": {
             "4112": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/Face-02.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/Back-02.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/PDF-Face-02.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/PDF-Back-02.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -721,7 +720,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Familiar Territory",
-          "Description": "[ADDF76]WYRMBLADE[-]   /   Faction rules   /   PDF p. 5\nDeployment / Hide up to one third of the team",
+          "Description": "[FF793F]WYRMBLADE[-]   /   Faction rules   /   PDF p. 5\nF to flip   /   PDF p. 5",
           "GMNotes": "https://assets.warhammer-community.com/eng_17-12_killteam_wyrmblade_online_rules-nzx8yswdj0-9lcmzodiqo.pdf#page=5",
           "AltLookAngle": {
             "x": 0.0,
@@ -752,12 +751,12 @@
           "CardID": 411201,
           "CustomDeck": {
             "4112": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/Face-02.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/Back-02.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/PDF-Face-02.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/PDF-Back-02.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -777,7 +776,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Cult Agent",
-          "Description": "[ADDF76]WYRMBLADE[-]   /   Faction rules   /   PDF p. 6\nShooting defence / Ignore Piercing and Saturate",
+          "Description": "[FF793F]WYRMBLADE[-]   /   Faction rules   /   PDF p. 6",
           "GMNotes": "https://assets.warhammer-community.com/eng_17-12_killteam_wyrmblade_online_rules-nzx8yswdj0-9lcmzodiqo.pdf#page=6",
           "AltLookAngle": {
             "x": 0.0,
@@ -808,12 +807,12 @@
           "CardID": 411202,
           "CustomDeck": {
             "4112": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/Face-02.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/Back-02.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/PDF-Face-02.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/PDF-Back-02.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -833,7 +832,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Cult Ambush",
-          "Description": "[ADDF76]WYRMBLADE[-]   /   Faction rules   /   PDF p. 6\nSwitch to Engage or start unseen / Ceaseless",
+          "Description": "[FF793F]WYRMBLADE[-]   /   Faction rules   /   PDF p. 6",
           "GMNotes": "https://assets.warhammer-community.com/eng_17-12_killteam_wyrmblade_online_rules-nzx8yswdj0-9lcmzodiqo.pdf#page=6",
           "AltLookAngle": {
             "x": 0.0,
@@ -864,68 +863,12 @@
           "CardID": 411203,
           "CustomDeck": {
             "4112": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/Face-02.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/Back-02.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/PDF-Face-02.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/PDF-Back-02.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
-              "BackIsHidden": true,
-              "UniqueBack": false,
-              "Type": 0
-            }
-          }
-        },
-        {
-          "GUID": "50b00f",
-          "Name": "Card",
-          "Transform": {
-            "posX": 0,
-            "posY": 1.5,
-            "posZ": 0,
-            "rotX": 0.0,
-            "rotY": 180.0,
-            "rotZ": 0.0,
-            "scaleX": 1.27,
-            "scaleY": 1.0,
-            "scaleZ": 1.27
-          },
-          "Nickname": "Play aids",
-          "Description": "[ADDF76]WYRMBLADE[-]   /   Faction rules   /   Play aid\nNUMBER KEYS   /   SWITCH STATES",
-          "GMNotes": "https://assets.warhammer-community.com/eng_17-12_killteam_wyrmblade_online_rules-nzx8yswdj0-9lcmzodiqo.pdf",
-          "AltLookAngle": {
-            "x": 0.0,
-            "y": 0.0,
-            "z": 0.0
-          },
-          "ColorDiffuse": {
-            "r": 0.713235259,
-            "g": 0.713235259,
-            "b": 0.713235259
-          },
-          "Tags": [],
-          "LayoutGroupSortIndex": 0,
-          "Value": 0,
-          "Locked": false,
-          "Grid": true,
-          "Snap": true,
-          "IgnoreFoW": false,
-          "MeasureMovement": false,
-          "DragSelectable": true,
-          "Autoraise": true,
-          "Sticky": true,
-          "Tooltip": true,
-          "GridProjection": false,
-          "HideWhenFaceDown": true,
-          "Hands": true,
-          "SidewaysCard": false,
-          "CardID": 411204,
-          "CustomDeck": {
-            "4112": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/Face-02.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/Back-02.jpg",
-              "NumWidth": 3,
-              "NumHeight": 2,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -933,7 +876,7 @@
       ]
     },
     {
-      "GUID": "50b010",
+      "GUID": "50b00f",
       "Name": "DeckCustom",
       "Transform": {
         "posX": 5.65,
@@ -947,7 +890,7 @@
         "scaleZ": 1.27
       },
       "Nickname": "Wyrmblade - Strategy Ploys",
-      "Description": "[F3C662]WYRMBLADE[-]   /   4 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
+      "Description": "[FF793F]WYRMBLADE[-]   /   4 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
       "GMNotes": "https://assets.warhammer-community.com/eng_17-12_killteam_wyrmblade_online_rules-nzx8yswdj0-9lcmzodiqo.pdf",
       "AltLookAngle": {
         "x": 0.0,
@@ -977,8 +920,8 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "4113": {
-          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/Face-03.jpg",
-          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/Back-03.jpg",
+          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/PDF-Face-03.jpg",
+          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/PDF-Back-03.jpg",
           "NumWidth": 3,
           "NumHeight": 2,
           "BackIsHidden": true,
@@ -994,7 +937,7 @@
       ],
       "ContainedObjects": [
         {
-          "GUID": "50b011",
+          "GUID": "50b010",
           "Name": "Card",
           "Transform": {
             "posX": 0,
@@ -1008,7 +951,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "The Day Is At Hand",
-          "Description": "[F3C662]WYRMBLADE[-]   /   Strategy ploys   /   PDF p. 6\nReveal / Rending and +1 melee attack",
+          "Description": "[FF793F]WYRMBLADE[-]   /   Strategy ploys   /   PDF p. 6",
           "GMNotes": "https://assets.warhammer-community.com/eng_17-12_killteam_wyrmblade_online_rules-nzx8yswdj0-9lcmzodiqo.pdf#page=6",
           "AltLookAngle": {
             "x": 0.0,
@@ -1039,8 +982,8 @@
           "CardID": 411300,
           "CustomDeck": {
             "4113": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/Face-03.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/Back-03.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/PDF-Face-03.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/PDF-Back-03.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1050,7 +993,7 @@
           }
         },
         {
-          "GUID": "50b012",
+          "GUID": "50b011",
           "Name": "Card",
           "Transform": {
             "posX": 0,
@@ -1064,7 +1007,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Crossfire",
-          "Description": "[F3C662]WYRMBLADE[-]   /   Strategy ploys   /   PDF p. 6\nRepeat target / Accurate 1",
+          "Description": "[FF793F]WYRMBLADE[-]   /   Strategy ploys   /   PDF p. 6",
           "GMNotes": "https://assets.warhammer-community.com/eng_17-12_killteam_wyrmblade_online_rules-nzx8yswdj0-9lcmzodiqo.pdf#page=6",
           "AltLookAngle": {
             "x": 0.0,
@@ -1095,8 +1038,8 @@
           "CardID": 411301,
           "CustomDeck": {
             "4113": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/Face-03.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/Back-03.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/PDF-Face-03.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/PDF-Back-03.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1106,7 +1049,7 @@
           }
         },
         {
-          "GUID": "50b013",
+          "GUID": "50b012",
           "Name": "Card",
           "Transform": {
             "posX": 0,
@@ -1120,7 +1063,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "One With The Shadows",
-          "Description": "[F3C662]WYRMBLADE[-]   /   Strategy ploys   /   PDF p. 7\nConceal and intervening Light / Obscured",
+          "Description": "[FF793F]WYRMBLADE[-]   /   Strategy ploys   /   PDF p. 7",
           "GMNotes": "https://assets.warhammer-community.com/eng_17-12_killteam_wyrmblade_online_rules-nzx8yswdj0-9lcmzodiqo.pdf#page=7",
           "AltLookAngle": {
             "x": 0.0,
@@ -1151,8 +1094,8 @@
           "CardID": 411302,
           "CustomDeck": {
             "4113": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/Face-03.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/Back-03.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/PDF-Face-03.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/PDF-Back-03.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1162,7 +1105,7 @@
           }
         },
         {
-          "GUID": "50b014",
+          "GUID": "50b013",
           "Name": "Card",
           "Transform": {
             "posX": 0,
@@ -1176,7 +1119,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Divert And Disappear",
-          "Description": "[F3C662]WYRMBLADE[-]   /   Strategy ploys   /   PDF p. 7\nMove up to three allies",
+          "Description": "[FF793F]WYRMBLADE[-]   /   Strategy ploys   /   PDF p. 7",
           "GMNotes": "https://assets.warhammer-community.com/eng_17-12_killteam_wyrmblade_online_rules-nzx8yswdj0-9lcmzodiqo.pdf#page=7",
           "AltLookAngle": {
             "x": 0.0,
@@ -1207,8 +1150,8 @@
           "CardID": 411303,
           "CustomDeck": {
             "4113": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/Face-03.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/Back-03.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/PDF-Face-03.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/PDF-Back-03.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1220,7 +1163,7 @@
       ]
     },
     {
-      "GUID": "50b015",
+      "GUID": "50b014",
       "Name": "DeckCustom",
       "Transform": {
         "posX": 0.1,
@@ -1234,7 +1177,7 @@
         "scaleZ": 1.27
       },
       "Nickname": "Wyrmblade - Firefight Ploys",
-      "Description": "[FB9569]WYRMBLADE[-]   /   4 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
+      "Description": "[FF793F]WYRMBLADE[-]   /   4 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
       "GMNotes": "https://assets.warhammer-community.com/eng_17-12_killteam_wyrmblade_online_rules-nzx8yswdj0-9lcmzodiqo.pdf",
       "AltLookAngle": {
         "x": 0.0,
@@ -1264,8 +1207,8 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "4114": {
-          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/Face-04.jpg",
-          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/Back-04.jpg",
+          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/PDF-Face-04.jpg",
+          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/PDF-Back-04.jpg",
           "NumWidth": 3,
           "NumHeight": 2,
           "BackIsHidden": true,
@@ -1281,7 +1224,7 @@
       ],
       "ContainedObjects": [
         {
-          "GUID": "50b016",
+          "GUID": "50b015",
           "Name": "Card",
           "Transform": {
             "posX": 0,
@@ -1295,7 +1238,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Slink Into Darkness",
-          "Description": "[FB9569]WYRMBLADE[-]   /   Firefight ploys   /   PDF p. 7\nEnd activation / Return to Conceal",
+          "Description": "[FF793F]WYRMBLADE[-]   /   Firefight ploys   /   PDF p. 7",
           "GMNotes": "https://assets.warhammer-community.com/eng_17-12_killteam_wyrmblade_online_rules-nzx8yswdj0-9lcmzodiqo.pdf#page=7",
           "AltLookAngle": {
             "x": 0.0,
@@ -1326,8 +1269,8 @@
           "CardID": 411400,
           "CustomDeck": {
             "4114": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/Face-04.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/Back-04.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/PDF-Face-04.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/PDF-Back-04.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1337,7 +1280,7 @@
           }
         },
         {
-          "GUID": "50b017",
+          "GUID": "50b016",
           "Name": "Card",
           "Transform": {
             "posX": 0,
@@ -1351,7 +1294,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Coiled Serpent",
-          "Description": "[FB9569]WYRMBLADE[-]   /   Firefight ploys   /   PDF p. 7\nReveal / Upgrade a hit on first attack",
+          "Description": "[FF793F]WYRMBLADE[-]   /   Firefight ploys   /   PDF p. 7",
           "GMNotes": "https://assets.warhammer-community.com/eng_17-12_killteam_wyrmblade_online_rules-nzx8yswdj0-9lcmzodiqo.pdf#page=7",
           "AltLookAngle": {
             "x": 0.0,
@@ -1382,8 +1325,8 @@
           "CardID": 411401,
           "CustomDeck": {
             "4114": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/Face-04.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/Back-04.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/PDF-Face-04.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/PDF-Back-04.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1393,7 +1336,7 @@
           }
         },
         {
-          "GUID": "50b018",
+          "GUID": "50b017",
           "Name": "Card",
           "Transform": {
             "posX": 0,
@@ -1407,7 +1350,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Unquestioning Loyalty",
-          "Description": "[FB9569]WYRMBLADE[-]   /   Firefight ploys   /   PDF p. 8\nNeophyte / Intercept a shot for a key ally",
+          "Description": "[FF793F]WYRMBLADE[-]   /   Firefight ploys   /   PDF p. 8",
           "GMNotes": "https://assets.warhammer-community.com/eng_17-12_killteam_wyrmblade_online_rules-nzx8yswdj0-9lcmzodiqo.pdf#page=8",
           "AltLookAngle": {
             "x": 0.0,
@@ -1438,8 +1381,8 @@
           "CardID": 411402,
           "CustomDeck": {
             "4114": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/Face-04.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/Back-04.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/PDF-Face-04.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/PDF-Back-04.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1449,7 +1392,7 @@
           }
         },
         {
-          "GUID": "50b019",
+          "GUID": "50b018",
           "Name": "Card",
           "Transform": {
             "posX": 0,
@@ -1463,7 +1406,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "A Plan Generations In The Making",
-          "Description": "[FB9569]WYRMBLADE[-]   /   Firefight ploys   /   PDF p. 8\nDying Neophyte / Free mission action",
+          "Description": "[FF793F]WYRMBLADE[-]   /   Firefight ploys   /   PDF p. 8",
           "GMNotes": "https://assets.warhammer-community.com/eng_17-12_killteam_wyrmblade_online_rules-nzx8yswdj0-9lcmzodiqo.pdf#page=8",
           "AltLookAngle": {
             "x": 0.0,
@@ -1494,8 +1437,8 @@
           "CardID": 411403,
           "CustomDeck": {
             "4114": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/Face-04.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/Back-04.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/PDF-Face-04.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/PDF-Back-04.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1507,7 +1450,7 @@
       ]
     },
     {
-      "GUID": "50b01a",
+      "GUID": "50b019",
       "Name": "DeckCustom",
       "Transform": {
         "posX": 5.65,
@@ -1521,7 +1464,7 @@
         "scaleZ": 1.27
       },
       "Nickname": "Wyrmblade - Faction Equipment",
-      "Description": "[60DFC8]WYRMBLADE[-]   /   4 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
+      "Description": "[FF793F]WYRMBLADE[-]   /   4 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
       "GMNotes": "https://assets.warhammer-community.com/eng_17-12_killteam_wyrmblade_online_rules-nzx8yswdj0-9lcmzodiqo.pdf",
       "AltLookAngle": {
         "x": 0.0,
@@ -1551,8 +1494,8 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "4115": {
-          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/Face-05.jpg",
-          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/Back-05.jpg",
+          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/PDF-Face-05.jpg",
+          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/PDF-Back-05.jpg",
           "NumWidth": 3,
           "NumHeight": 2,
           "BackIsHidden": true,
@@ -1568,7 +1511,7 @@
       ],
       "ContainedObjects": [
         {
-          "GUID": "50b01b",
+          "GUID": "50b01a",
           "Name": "Card",
           "Transform": {
             "posX": 0,
@@ -1582,7 +1525,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Blasting Charges",
-          "Description": "[60DFC8]WYRMBLADE[-]   /   Faction equipment   /   PDF p. 8\nNeophyte charge weapon / Once per TP",
+          "Description": "[FF793F]WYRMBLADE[-]   /   Faction equipment   /   PDF p. 8",
           "GMNotes": "https://assets.warhammer-community.com/eng_17-12_killteam_wyrmblade_online_rules-nzx8yswdj0-9lcmzodiqo.pdf#page=8",
           "AltLookAngle": {
             "x": 0.0,
@@ -1613,8 +1556,8 @@
           "CardID": 411500,
           "CustomDeck": {
             "4115": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/Face-05.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/Back-05.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/PDF-Face-05.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/PDF-Back-05.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1624,7 +1567,7 @@
           }
         },
         {
-          "GUID": "50b01c",
+          "GUID": "50b01b",
           "Name": "Card",
           "Transform": {
             "posX": 0,
@@ -1638,7 +1581,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Cult Knives",
-          "Description": "[60DFC8]WYRMBLADE[-]   /   Faction equipment   /   PDF p. 8\nNeophytes / Equip cult knives",
+          "Description": "[FF793F]WYRMBLADE[-]   /   Faction equipment   /   PDF p. 8",
           "GMNotes": "https://assets.warhammer-community.com/eng_17-12_killteam_wyrmblade_online_rules-nzx8yswdj0-9lcmzodiqo.pdf#page=8",
           "AltLookAngle": {
             "x": 0.0,
@@ -1669,8 +1612,8 @@
           "CardID": 411501,
           "CustomDeck": {
             "4115": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/Face-05.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/Back-05.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/PDF-Face-05.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/PDF-Back-05.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1680,7 +1623,7 @@
           }
         },
         {
-          "GUID": "50b01d",
+          "GUID": "50b01c",
           "Name": "Card",
           "Transform": {
             "posX": 0,
@@ -1694,7 +1637,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Explosive Traps",
-          "Description": "[60DFC8]WYRMBLADE[-]   /   Faction equipment   /   PDF p. 9\nTwo mines / Friendly immunity",
+          "Description": "[FF793F]WYRMBLADE[-]   /   Faction equipment   /   PDF p. 9",
           "GMNotes": "https://assets.warhammer-community.com/eng_17-12_killteam_wyrmblade_online_rules-nzx8yswdj0-9lcmzodiqo.pdf#page=9",
           "AltLookAngle": {
             "x": 0.0,
@@ -1725,8 +1668,8 @@
           "CardID": 411502,
           "CustomDeck": {
             "4115": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/Face-05.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/Back-05.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/PDF-Face-05.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/PDF-Back-05.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1736,7 +1679,7 @@
           }
         },
         {
-          "GUID": "50b01e",
+          "GUID": "50b01d",
           "Name": "Card",
           "Transform": {
             "posX": 0,
@@ -1750,7 +1693,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Spotlights",
-          "Description": "[60DFC8]WYRMBLADE[-]   /   Faction equipment   /   PDF p. 9\nNearby Neophyte / Deny obscuring",
+          "Description": "[FF793F]WYRMBLADE[-]   /   Faction equipment   /   PDF p. 9",
           "GMNotes": "https://assets.warhammer-community.com/eng_17-12_killteam_wyrmblade_online_rules-nzx8yswdj0-9lcmzodiqo.pdf#page=9",
           "AltLookAngle": {
             "x": 0.0,
@@ -1781,8 +1724,8 @@
           "CardID": 411503,
           "CustomDeck": {
             "4115": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/Face-05.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/Back-05.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/PDF-Face-05.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Art/PDF-Back-05.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1794,7 +1737,7 @@
       ]
     },
     {
-      "GUID": "50b01f",
+      "GUID": "50b01e",
       "Name": "Custom_Token",
       "Transform": {
         "posX": -3.55,
@@ -1808,8 +1751,8 @@
         "scaleZ": 0.206
       },
       "Nickname": "Cult Ambush",
-      "Description": "Wyrmblade\n[FFCF8C]1  Ready    2  Used[-]",
-      "GMNotes": "https://assets.warhammer-community.com/eng_17-12_killteam_wyrmblade_online_rules-nzx8yswdj0-9lcmzodiqo.pdf",
+      "Description": "Wyrmblade  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+      "GMNotes": "https://assets.warhammer-community.com/eng_17-12_killteam_wyrmblade_online_rules-nzx8yswdj0-9lcmzodiqo.pdf#page=1",
       "AltLookAngle": {
         "x": 0.0,
         "y": 0.0,
@@ -1836,7 +1779,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Tokens/Art/cult-ambush.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Tokens/Art/pdf-team-emblem.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -1849,7 +1792,7 @@
       },
       "States": {
         "2": {
-          "GUID": "50b020",
+          "GUID": "50b01f",
           "Name": "Custom_Token",
           "Transform": {
             "posX": -3.55,
@@ -1863,17 +1806,17 @@
             "scaleZ": 0.206
           },
           "Nickname": "Cult Ambush - Used",
-          "Description": "Wyrmblade\n[FFCF8C]1  Ready    2  Used[-]",
-          "GMNotes": "https://assets.warhammer-community.com/eng_17-12_killteam_wyrmblade_online_rules-nzx8yswdj0-9lcmzodiqo.pdf",
+          "Description": "Wyrmblade  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_17-12_killteam_wyrmblade_online_rules-nzx8yswdj0-9lcmzodiqo.pdf#page=1",
           "AltLookAngle": {
             "x": 0.0,
             "y": 0.0,
             "z": 0.0
           },
           "ColorDiffuse": {
-            "r": 1.0,
-            "g": 1.0,
-            "b": 1.0
+            "r": 0.255,
+            "g": 0.255,
+            "b": 0.255
           },
           "Tags": [],
           "LayoutGroupSortIndex": 0,
@@ -1891,7 +1834,7 @@
           "HideWhenFaceDown": false,
           "Hands": false,
           "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Tokens/Art/cult-ambush-2.png",
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Tokens/Art/pdf-team-emblem.png",
             "ImageSecondaryURL": "",
             "ImageScalar": 1.0,
             "WidthScale": 0.0,
@@ -1906,7 +1849,7 @@
       }
     },
     {
-      "GUID": "50b021",
+      "GUID": "50b020",
       "Name": "Custom_Token",
       "Transform": {
         "posX": -2.13,
@@ -1920,8 +1863,8 @@
         "scaleZ": 0.206
       },
       "Nickname": "Cult Ambush",
-      "Description": "Wyrmblade\n[FFCF8C]1  Ready    2  Used[-]",
-      "GMNotes": "https://assets.warhammer-community.com/eng_17-12_killteam_wyrmblade_online_rules-nzx8yswdj0-9lcmzodiqo.pdf",
+      "Description": "Wyrmblade  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+      "GMNotes": "https://assets.warhammer-community.com/eng_17-12_killteam_wyrmblade_online_rules-nzx8yswdj0-9lcmzodiqo.pdf#page=1",
       "AltLookAngle": {
         "x": 0.0,
         "y": 0.0,
@@ -1948,7 +1891,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Tokens/Art/cult-ambush.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Tokens/Art/pdf-team-emblem.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -1961,7 +1904,7 @@
       },
       "States": {
         "2": {
-          "GUID": "50b022",
+          "GUID": "50b021",
           "Name": "Custom_Token",
           "Transform": {
             "posX": -2.13,
@@ -1975,17 +1918,17 @@
             "scaleZ": 0.206
           },
           "Nickname": "Cult Ambush - Used",
-          "Description": "Wyrmblade\n[FFCF8C]1  Ready    2  Used[-]",
-          "GMNotes": "https://assets.warhammer-community.com/eng_17-12_killteam_wyrmblade_online_rules-nzx8yswdj0-9lcmzodiqo.pdf",
+          "Description": "Wyrmblade  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_17-12_killteam_wyrmblade_online_rules-nzx8yswdj0-9lcmzodiqo.pdf#page=1",
           "AltLookAngle": {
             "x": 0.0,
             "y": 0.0,
             "z": 0.0
           },
           "ColorDiffuse": {
-            "r": 1.0,
-            "g": 1.0,
-            "b": 1.0
+            "r": 0.255,
+            "g": 0.255,
+            "b": 0.255
           },
           "Tags": [],
           "LayoutGroupSortIndex": 0,
@@ -2003,7 +1946,7 @@
           "HideWhenFaceDown": false,
           "Hands": false,
           "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Tokens/Art/cult-ambush-2.png",
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Tokens/Art/pdf-team-emblem.png",
             "ImageSecondaryURL": "",
             "ImageScalar": 1.0,
             "WidthScale": 0.0,
@@ -2018,7 +1961,7 @@
       }
     },
     {
-      "GUID": "50b023",
+      "GUID": "50b022",
       "Name": "Custom_Token",
       "Transform": {
         "posX": -0.71,
@@ -2032,8 +1975,8 @@
         "scaleZ": 0.206
       },
       "Nickname": "Cult Ambush",
-      "Description": "Wyrmblade\n[FFCF8C]1  Ready    2  Used[-]",
-      "GMNotes": "https://assets.warhammer-community.com/eng_17-12_killteam_wyrmblade_online_rules-nzx8yswdj0-9lcmzodiqo.pdf",
+      "Description": "Wyrmblade  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+      "GMNotes": "https://assets.warhammer-community.com/eng_17-12_killteam_wyrmblade_online_rules-nzx8yswdj0-9lcmzodiqo.pdf#page=1",
       "AltLookAngle": {
         "x": 0.0,
         "y": 0.0,
@@ -2060,7 +2003,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Tokens/Art/cult-ambush.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Tokens/Art/pdf-team-emblem.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -2073,7 +2016,7 @@
       },
       "States": {
         "2": {
-          "GUID": "50b024",
+          "GUID": "50b023",
           "Name": "Custom_Token",
           "Transform": {
             "posX": -0.71,
@@ -2087,17 +2030,17 @@
             "scaleZ": 0.206
           },
           "Nickname": "Cult Ambush - Used",
-          "Description": "Wyrmblade\n[FFCF8C]1  Ready    2  Used[-]",
-          "GMNotes": "https://assets.warhammer-community.com/eng_17-12_killteam_wyrmblade_online_rules-nzx8yswdj0-9lcmzodiqo.pdf",
+          "Description": "Wyrmblade  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_17-12_killteam_wyrmblade_online_rules-nzx8yswdj0-9lcmzodiqo.pdf#page=1",
           "AltLookAngle": {
             "x": 0.0,
             "y": 0.0,
             "z": 0.0
           },
           "ColorDiffuse": {
-            "r": 1.0,
-            "g": 1.0,
-            "b": 1.0
+            "r": 0.255,
+            "g": 0.255,
+            "b": 0.255
           },
           "Tags": [],
           "LayoutGroupSortIndex": 0,
@@ -2115,7 +2058,7 @@
           "HideWhenFaceDown": false,
           "Hands": false,
           "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Tokens/Art/cult-ambush-2.png",
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Tokens/Art/pdf-team-emblem.png",
             "ImageSecondaryURL": "",
             "ImageScalar": 1.0,
             "WidthScale": 0.0,
@@ -2130,7 +2073,7 @@
       }
     },
     {
-      "GUID": "50b025",
+      "GUID": "50b024",
       "Name": "Custom_Token",
       "Transform": {
         "posX": 0.71,
@@ -2144,8 +2087,8 @@
         "scaleZ": 0.206
       },
       "Nickname": "Crossfire",
-      "Description": "Wyrmblade\n[FFCF8C]1  Ready    2  Used[-]",
-      "GMNotes": "https://assets.warhammer-community.com/eng_17-12_killteam_wyrmblade_online_rules-nzx8yswdj0-9lcmzodiqo.pdf",
+      "Description": "Wyrmblade  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+      "GMNotes": "https://assets.warhammer-community.com/eng_17-12_killteam_wyrmblade_online_rules-nzx8yswdj0-9lcmzodiqo.pdf#page=1",
       "AltLookAngle": {
         "x": 0.0,
         "y": 0.0,
@@ -2172,7 +2115,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Tokens/Art/crossfire.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Tokens/Art/pdf-team-emblem.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -2185,7 +2128,7 @@
       },
       "States": {
         "2": {
-          "GUID": "50b026",
+          "GUID": "50b025",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 0.71,
@@ -2199,17 +2142,17 @@
             "scaleZ": 0.206
           },
           "Nickname": "Crossfire - Used",
-          "Description": "Wyrmblade\n[FFCF8C]1  Ready    2  Used[-]",
-          "GMNotes": "https://assets.warhammer-community.com/eng_17-12_killteam_wyrmblade_online_rules-nzx8yswdj0-9lcmzodiqo.pdf",
+          "Description": "Wyrmblade  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_17-12_killteam_wyrmblade_online_rules-nzx8yswdj0-9lcmzodiqo.pdf#page=1",
           "AltLookAngle": {
             "x": 0.0,
             "y": 0.0,
             "z": 0.0
           },
           "ColorDiffuse": {
-            "r": 1.0,
-            "g": 1.0,
-            "b": 1.0
+            "r": 0.255,
+            "g": 0.255,
+            "b": 0.255
           },
           "Tags": [],
           "LayoutGroupSortIndex": 0,
@@ -2227,7 +2170,7 @@
           "HideWhenFaceDown": false,
           "Hands": false,
           "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Tokens/Art/crossfire-2.png",
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Tokens/Art/pdf-team-emblem.png",
             "ImageSecondaryURL": "",
             "ImageScalar": 1.0,
             "WidthScale": 0.0,
@@ -2242,7 +2185,7 @@
       }
     },
     {
-      "GUID": "50b027",
+      "GUID": "50b026",
       "Name": "Custom_Token",
       "Transform": {
         "posX": 2.13,
@@ -2256,8 +2199,8 @@
         "scaleZ": 0.206
       },
       "Nickname": "Crossfire",
-      "Description": "Wyrmblade\n[FFCF8C]1  Ready    2  Used[-]",
-      "GMNotes": "https://assets.warhammer-community.com/eng_17-12_killteam_wyrmblade_online_rules-nzx8yswdj0-9lcmzodiqo.pdf",
+      "Description": "Wyrmblade  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+      "GMNotes": "https://assets.warhammer-community.com/eng_17-12_killteam_wyrmblade_online_rules-nzx8yswdj0-9lcmzodiqo.pdf#page=1",
       "AltLookAngle": {
         "x": 0.0,
         "y": 0.0,
@@ -2284,7 +2227,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Tokens/Art/crossfire.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Tokens/Art/pdf-team-emblem.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -2297,7 +2240,7 @@
       },
       "States": {
         "2": {
-          "GUID": "50b028",
+          "GUID": "50b027",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 2.13,
@@ -2311,17 +2254,17 @@
             "scaleZ": 0.206
           },
           "Nickname": "Crossfire - Used",
-          "Description": "Wyrmblade\n[FFCF8C]1  Ready    2  Used[-]",
-          "GMNotes": "https://assets.warhammer-community.com/eng_17-12_killteam_wyrmblade_online_rules-nzx8yswdj0-9lcmzodiqo.pdf",
+          "Description": "Wyrmblade  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_17-12_killteam_wyrmblade_online_rules-nzx8yswdj0-9lcmzodiqo.pdf#page=1",
           "AltLookAngle": {
             "x": 0.0,
             "y": 0.0,
             "z": 0.0
           },
           "ColorDiffuse": {
-            "r": 1.0,
-            "g": 1.0,
-            "b": 1.0
+            "r": 0.255,
+            "g": 0.255,
+            "b": 0.255
           },
           "Tags": [],
           "LayoutGroupSortIndex": 0,
@@ -2339,7 +2282,7 @@
           "HideWhenFaceDown": false,
           "Hands": false,
           "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Tokens/Art/crossfire-2.png",
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Tokens/Art/pdf-team-emblem.png",
             "ImageSecondaryURL": "",
             "ImageScalar": 1.0,
             "WidthScale": 0.0,
@@ -2354,7 +2297,7 @@
       }
     },
     {
-      "GUID": "50b029",
+      "GUID": "50b028",
       "Name": "Custom_Token",
       "Transform": {
         "posX": 3.55,
@@ -2368,8 +2311,8 @@
         "scaleZ": 0.206
       },
       "Nickname": "Crossfire",
-      "Description": "Wyrmblade\n[FFCF8C]1  Ready    2  Used[-]",
-      "GMNotes": "https://assets.warhammer-community.com/eng_17-12_killteam_wyrmblade_online_rules-nzx8yswdj0-9lcmzodiqo.pdf",
+      "Description": "Wyrmblade  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+      "GMNotes": "https://assets.warhammer-community.com/eng_17-12_killteam_wyrmblade_online_rules-nzx8yswdj0-9lcmzodiqo.pdf#page=1",
       "AltLookAngle": {
         "x": 0.0,
         "y": 0.0,
@@ -2396,7 +2339,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Tokens/Art/crossfire.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Tokens/Art/pdf-team-emblem.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -2409,7 +2352,7 @@
       },
       "States": {
         "2": {
-          "GUID": "50b02a",
+          "GUID": "50b029",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 3.55,
@@ -2423,17 +2366,17 @@
             "scaleZ": 0.206
           },
           "Nickname": "Crossfire - Used",
-          "Description": "Wyrmblade\n[FFCF8C]1  Ready    2  Used[-]",
-          "GMNotes": "https://assets.warhammer-community.com/eng_17-12_killteam_wyrmblade_online_rules-nzx8yswdj0-9lcmzodiqo.pdf",
+          "Description": "Wyrmblade  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_17-12_killteam_wyrmblade_online_rules-nzx8yswdj0-9lcmzodiqo.pdf#page=1",
           "AltLookAngle": {
             "x": 0.0,
             "y": 0.0,
             "z": 0.0
           },
           "ColorDiffuse": {
-            "r": 1.0,
-            "g": 1.0,
-            "b": 1.0
+            "r": 0.255,
+            "g": 0.255,
+            "b": 0.255
           },
           "Tags": [],
           "LayoutGroupSortIndex": 0,
@@ -2451,7 +2394,7 @@
           "HideWhenFaceDown": false,
           "Hands": false,
           "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Tokens/Art/crossfire-2.png",
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Tokens/Art/pdf-team-emblem.png",
             "ImageSecondaryURL": "",
             "ImageScalar": 1.0,
             "WidthScale": 0.0,
@@ -2466,7 +2409,7 @@
       }
     },
     {
-      "GUID": "50b02b",
+      "GUID": "50b02a",
       "Name": "Custom_Token",
       "Transform": {
         "posX": -3.55,
@@ -2480,8 +2423,8 @@
         "scaleZ": 0.206
       },
       "Nickname": "Explosive Traps",
-      "Description": "Wyrmblade\n[FFCF8C]1  Ready    2  Used[-]",
-      "GMNotes": "https://assets.warhammer-community.com/eng_17-12_killteam_wyrmblade_online_rules-nzx8yswdj0-9lcmzodiqo.pdf",
+      "Description": "Wyrmblade  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+      "GMNotes": "https://assets.warhammer-community.com/eng_17-12_killteam_wyrmblade_online_rules-nzx8yswdj0-9lcmzodiqo.pdf#page=1",
       "AltLookAngle": {
         "x": 0.0,
         "y": 0.0,
@@ -2508,7 +2451,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Tokens/Art/explosive-traps.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Tokens/Art/pdf-team-emblem.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -2521,7 +2464,7 @@
       },
       "States": {
         "2": {
-          "GUID": "50b02c",
+          "GUID": "50b02b",
           "Name": "Custom_Token",
           "Transform": {
             "posX": -3.55,
@@ -2535,17 +2478,17 @@
             "scaleZ": 0.206
           },
           "Nickname": "Explosive Traps - Used",
-          "Description": "Wyrmblade\n[FFCF8C]1  Ready    2  Used[-]",
-          "GMNotes": "https://assets.warhammer-community.com/eng_17-12_killteam_wyrmblade_online_rules-nzx8yswdj0-9lcmzodiqo.pdf",
+          "Description": "Wyrmblade  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_17-12_killteam_wyrmblade_online_rules-nzx8yswdj0-9lcmzodiqo.pdf#page=1",
           "AltLookAngle": {
             "x": 0.0,
             "y": 0.0,
             "z": 0.0
           },
           "ColorDiffuse": {
-            "r": 1.0,
-            "g": 1.0,
-            "b": 1.0
+            "r": 0.255,
+            "g": 0.255,
+            "b": 0.255
           },
           "Tags": [],
           "LayoutGroupSortIndex": 0,
@@ -2563,7 +2506,7 @@
           "HideWhenFaceDown": false,
           "Hands": false,
           "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Tokens/Art/explosive-traps-2.png",
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Tokens/Art/pdf-team-emblem.png",
             "ImageSecondaryURL": "",
             "ImageScalar": 1.0,
             "WidthScale": 0.0,
@@ -2578,7 +2521,7 @@
       }
     },
     {
-      "GUID": "50b02d",
+      "GUID": "50b02c",
       "Name": "Custom_Token",
       "Transform": {
         "posX": -2.13,
@@ -2592,8 +2535,8 @@
         "scaleZ": 0.206
       },
       "Nickname": "Explosive Traps",
-      "Description": "Wyrmblade\n[FFCF8C]1  Ready    2  Used[-]",
-      "GMNotes": "https://assets.warhammer-community.com/eng_17-12_killteam_wyrmblade_online_rules-nzx8yswdj0-9lcmzodiqo.pdf",
+      "Description": "Wyrmblade  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+      "GMNotes": "https://assets.warhammer-community.com/eng_17-12_killteam_wyrmblade_online_rules-nzx8yswdj0-9lcmzodiqo.pdf#page=1",
       "AltLookAngle": {
         "x": 0.0,
         "y": 0.0,
@@ -2620,7 +2563,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Tokens/Art/explosive-traps.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Tokens/Art/pdf-team-emblem.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -2633,7 +2576,7 @@
       },
       "States": {
         "2": {
-          "GUID": "50b02e",
+          "GUID": "50b02d",
           "Name": "Custom_Token",
           "Transform": {
             "posX": -2.13,
@@ -2647,17 +2590,17 @@
             "scaleZ": 0.206
           },
           "Nickname": "Explosive Traps - Used",
-          "Description": "Wyrmblade\n[FFCF8C]1  Ready    2  Used[-]",
-          "GMNotes": "https://assets.warhammer-community.com/eng_17-12_killteam_wyrmblade_online_rules-nzx8yswdj0-9lcmzodiqo.pdf",
+          "Description": "Wyrmblade  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_17-12_killteam_wyrmblade_online_rules-nzx8yswdj0-9lcmzodiqo.pdf#page=1",
           "AltLookAngle": {
             "x": 0.0,
             "y": 0.0,
             "z": 0.0
           },
           "ColorDiffuse": {
-            "r": 1.0,
-            "g": 1.0,
-            "b": 1.0
+            "r": 0.255,
+            "g": 0.255,
+            "b": 0.255
           },
           "Tags": [],
           "LayoutGroupSortIndex": 0,
@@ -2675,7 +2618,7 @@
           "HideWhenFaceDown": false,
           "Hands": false,
           "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Tokens/Art/explosive-traps-2.png",
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Tokens/Art/pdf-team-emblem.png",
             "ImageSecondaryURL": "",
             "ImageScalar": 1.0,
             "WidthScale": 0.0,
@@ -2690,7 +2633,7 @@
       }
     },
     {
-      "GUID": "50b02f",
+      "GUID": "50b02e",
       "Name": "Custom_Token",
       "Transform": {
         "posX": -0.71,
@@ -2704,8 +2647,8 @@
         "scaleZ": 0.206
       },
       "Nickname": "Blasting Charges",
-      "Description": "Wyrmblade\n[FFCF8C]1  Ready    2  Used[-]",
-      "GMNotes": "https://assets.warhammer-community.com/eng_17-12_killteam_wyrmblade_online_rules-nzx8yswdj0-9lcmzodiqo.pdf",
+      "Description": "Wyrmblade  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+      "GMNotes": "https://assets.warhammer-community.com/eng_17-12_killteam_wyrmblade_online_rules-nzx8yswdj0-9lcmzodiqo.pdf#page=1",
       "AltLookAngle": {
         "x": 0.0,
         "y": 0.0,
@@ -2732,7 +2675,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Tokens/Art/blasting-charges.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Tokens/Art/pdf-team-emblem.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -2745,7 +2688,7 @@
       },
       "States": {
         "2": {
-          "GUID": "50b030",
+          "GUID": "50b02f",
           "Name": "Custom_Token",
           "Transform": {
             "posX": -0.71,
@@ -2759,17 +2702,17 @@
             "scaleZ": 0.206
           },
           "Nickname": "Blasting Charges - Used",
-          "Description": "Wyrmblade\n[FFCF8C]1  Ready    2  Used[-]",
-          "GMNotes": "https://assets.warhammer-community.com/eng_17-12_killteam_wyrmblade_online_rules-nzx8yswdj0-9lcmzodiqo.pdf",
+          "Description": "Wyrmblade  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_17-12_killteam_wyrmblade_online_rules-nzx8yswdj0-9lcmzodiqo.pdf#page=1",
           "AltLookAngle": {
             "x": 0.0,
             "y": 0.0,
             "z": 0.0
           },
           "ColorDiffuse": {
-            "r": 1.0,
-            "g": 1.0,
-            "b": 1.0
+            "r": 0.255,
+            "g": 0.255,
+            "b": 0.255
           },
           "Tags": [],
           "LayoutGroupSortIndex": 0,
@@ -2787,7 +2730,7 @@
           "HideWhenFaceDown": false,
           "Hands": false,
           "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Tokens/Art/blasting-charges-2.png",
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Tokens/Art/pdf-team-emblem.png",
             "ImageSecondaryURL": "",
             "ImageScalar": 1.0,
             "WidthScale": 0.0,
@@ -2802,7 +2745,7 @@
       }
     },
     {
-      "GUID": "50b031",
+      "GUID": "50b030",
       "Name": "Custom_Token",
       "Transform": {
         "posX": 0.71,
@@ -2816,8 +2759,8 @@
         "scaleZ": 0.206
       },
       "Nickname": "Spotlights",
-      "Description": "Wyrmblade\n[FFCF8C]1  Ready    2  Used[-]",
-      "GMNotes": "https://assets.warhammer-community.com/eng_17-12_killteam_wyrmblade_online_rules-nzx8yswdj0-9lcmzodiqo.pdf",
+      "Description": "Wyrmblade  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+      "GMNotes": "https://assets.warhammer-community.com/eng_17-12_killteam_wyrmblade_online_rules-nzx8yswdj0-9lcmzodiqo.pdf#page=1",
       "AltLookAngle": {
         "x": 0.0,
         "y": 0.0,
@@ -2844,7 +2787,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Tokens/Art/spotlights.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Tokens/Art/pdf-team-emblem.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -2857,7 +2800,7 @@
       },
       "States": {
         "2": {
-          "GUID": "50b032",
+          "GUID": "50b031",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 0.71,
@@ -2871,17 +2814,17 @@
             "scaleZ": 0.206
           },
           "Nickname": "Spotlights - Used",
-          "Description": "Wyrmblade\n[FFCF8C]1  Ready    2  Used[-]",
-          "GMNotes": "https://assets.warhammer-community.com/eng_17-12_killteam_wyrmblade_online_rules-nzx8yswdj0-9lcmzodiqo.pdf",
+          "Description": "Wyrmblade  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_17-12_killteam_wyrmblade_online_rules-nzx8yswdj0-9lcmzodiqo.pdf#page=1",
           "AltLookAngle": {
             "x": 0.0,
             "y": 0.0,
             "z": 0.0
           },
           "ColorDiffuse": {
-            "r": 1.0,
-            "g": 1.0,
-            "b": 1.0
+            "r": 0.255,
+            "g": 0.255,
+            "b": 0.255
           },
           "Tags": [],
           "LayoutGroupSortIndex": 0,
@@ -2899,7 +2842,7 @@
           "HideWhenFaceDown": false,
           "Hands": false,
           "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Tokens/Art/spotlights-2.png",
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Tokens/Art/pdf-team-emblem.png",
             "ImageSecondaryURL": "",
             "ImageScalar": 1.0,
             "WidthScale": 0.0,
@@ -2914,7 +2857,7 @@
       }
     },
     {
-      "GUID": "50b033",
+      "GUID": "50b032",
       "Name": "Custom_Token",
       "Transform": {
         "posX": 2.13,
@@ -2928,8 +2871,8 @@
         "scaleZ": 0.206
       },
       "Nickname": "Soulsight",
-      "Description": "Wyrmblade\n[FFCF8C]1  Ready    2  Used[-]",
-      "GMNotes": "https://assets.warhammer-community.com/eng_17-12_killteam_wyrmblade_online_rules-nzx8yswdj0-9lcmzodiqo.pdf",
+      "Description": "Wyrmblade  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+      "GMNotes": "https://assets.warhammer-community.com/eng_17-12_killteam_wyrmblade_online_rules-nzx8yswdj0-9lcmzodiqo.pdf#page=1",
       "AltLookAngle": {
         "x": 0.0,
         "y": 0.0,
@@ -2956,7 +2899,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Tokens/Art/soulsight.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Tokens/Art/pdf-team-emblem.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -2969,7 +2912,7 @@
       },
       "States": {
         "2": {
-          "GUID": "50b034",
+          "GUID": "50b033",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 2.13,
@@ -2983,17 +2926,17 @@
             "scaleZ": 0.206
           },
           "Nickname": "Soulsight - Used",
-          "Description": "Wyrmblade\n[FFCF8C]1  Ready    2  Used[-]",
-          "GMNotes": "https://assets.warhammer-community.com/eng_17-12_killteam_wyrmblade_online_rules-nzx8yswdj0-9lcmzodiqo.pdf",
+          "Description": "Wyrmblade  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_17-12_killteam_wyrmblade_online_rules-nzx8yswdj0-9lcmzodiqo.pdf#page=1",
           "AltLookAngle": {
             "x": 0.0,
             "y": 0.0,
             "z": 0.0
           },
           "ColorDiffuse": {
-            "r": 1.0,
-            "g": 1.0,
-            "b": 1.0
+            "r": 0.255,
+            "g": 0.255,
+            "b": 0.255
           },
           "Tags": [],
           "LayoutGroupSortIndex": 0,
@@ -3011,7 +2954,7 @@
           "HideWhenFaceDown": false,
           "Hands": false,
           "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Tokens/Art/soulsight-2.png",
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Tokens/Art/pdf-team-emblem.png",
             "ImageSecondaryURL": "",
             "ImageScalar": 1.0,
             "WidthScale": 0.0,
@@ -3026,7 +2969,7 @@
       }
     },
     {
-      "GUID": "50b035",
+      "GUID": "50b034",
       "Name": "Custom_Token",
       "Transform": {
         "posX": 3.55,
@@ -3040,8 +2983,8 @@
         "scaleZ": 0.206
       },
       "Nickname": "Soulsight",
-      "Description": "Wyrmblade\n[FFCF8C]1  Ready    2  Used[-]",
-      "GMNotes": "https://assets.warhammer-community.com/eng_17-12_killteam_wyrmblade_online_rules-nzx8yswdj0-9lcmzodiqo.pdf",
+      "Description": "Wyrmblade  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+      "GMNotes": "https://assets.warhammer-community.com/eng_17-12_killteam_wyrmblade_online_rules-nzx8yswdj0-9lcmzodiqo.pdf#page=1",
       "AltLookAngle": {
         "x": 0.0,
         "y": 0.0,
@@ -3068,7 +3011,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Tokens/Art/soulsight.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Tokens/Art/pdf-team-emblem.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -3081,7 +3024,7 @@
       },
       "States": {
         "2": {
-          "GUID": "50b036",
+          "GUID": "50b035",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 3.55,
@@ -3095,17 +3038,17 @@
             "scaleZ": 0.206
           },
           "Nickname": "Soulsight - Used",
-          "Description": "Wyrmblade\n[FFCF8C]1  Ready    2  Used[-]",
-          "GMNotes": "https://assets.warhammer-community.com/eng_17-12_killteam_wyrmblade_online_rules-nzx8yswdj0-9lcmzodiqo.pdf",
+          "Description": "Wyrmblade  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_17-12_killteam_wyrmblade_online_rules-nzx8yswdj0-9lcmzodiqo.pdf#page=1",
           "AltLookAngle": {
             "x": 0.0,
             "y": 0.0,
             "z": 0.0
           },
           "ColorDiffuse": {
-            "r": 1.0,
-            "g": 1.0,
-            "b": 1.0
+            "r": 0.255,
+            "g": 0.255,
+            "b": 0.255
           },
           "Tags": [],
           "LayoutGroupSortIndex": 0,
@@ -3123,7 +3066,7 @@
           "HideWhenFaceDown": false,
           "Hands": false,
           "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Tokens/Art/soulsight-2.png",
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/wyrmblade/Tokens/Art/pdf-team-emblem.png",
             "ImageSecondaryURL": "",
             "ImageScalar": 1.0,
             "WidthScale": 0.0,

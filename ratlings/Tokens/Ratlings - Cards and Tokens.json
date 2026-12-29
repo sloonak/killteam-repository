@@ -31,7 +31,7 @@
         "scaleZ": 1.27
       },
       "Nickname": "Ratlings - Operatives",
-      "Description": "[ADDF76]RATLINGS[-]   /   13 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
+      "Description": "[FF793F]RATLINGS[-]   /   13 cards   /   EN\nRight-click to search. Hold Alt to inspect. Press F to flip.",
       "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_ratlings-mcwb10vhdu-5taehpo65u.pdf",
       "AltLookAngle": {
         "x": 0.0,
@@ -61,12 +61,12 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "4361": {
-          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/Face-01.jpg",
-          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/Back-01.jpg",
+          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/PDF-Face-01.jpg",
+          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/PDF-Back-01.jpg",
           "NumWidth": 3,
           "NumHeight": 5,
-          "BackIsHidden": true,
-          "UniqueBack": false,
+          "BackIsHidden": false,
+          "UniqueBack": true,
           "Type": 0
         }
       },
@@ -101,7 +101,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Ratling Fixer",
-          "Description": "[ADDF76]RATLINGS[-]   /   Operatives   /   PDF p. 1\nMunitorum Contacts · Target Designation",
+          "Description": "[FF793F]RATLINGS[-]   /   Operatives   /   PDF p. 1",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_ratlings-mcwb10vhdu-5taehpo65u.pdf#page=1",
           "AltLookAngle": {
             "x": 0.0,
@@ -132,12 +132,12 @@
           "CardID": 436100,
           "CustomDeck": {
             "4361": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/PDF-Back-01.jpg",
               "NumWidth": 3,
               "NumHeight": 5,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -157,7 +157,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Ratling Battlemutt",
-          "Description": "[ADDF76]RATLINGS[-]   /   Operatives   /   PDF p. 1\nEarly Warning · Beast",
+          "Description": "[FF793F]RATLINGS[-]   /   Operatives   /   PDF p. 1",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_ratlings-mcwb10vhdu-5taehpo65u.pdf#page=1",
           "AltLookAngle": {
             "x": 0.0,
@@ -188,12 +188,12 @@
           "CardID": 436101,
           "CustomDeck": {
             "4361": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/PDF-Back-01.jpg",
               "NumWidth": 3,
               "NumHeight": 5,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -213,7 +213,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Bullgryn",
-          "Description": "[ADDF76]RATLINGS[-]   /   Operatives   /   PDF p. 1\nShield · Brute · Slow-witted",
+          "Description": "[FF793F]RATLINGS[-]   /   Operatives   /   PDF p. 1",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_ratlings-mcwb10vhdu-5taehpo65u.pdf#page=1",
           "AltLookAngle": {
             "x": 0.0,
@@ -244,12 +244,12 @@
           "CardID": 436102,
           "CustomDeck": {
             "4361": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/PDF-Back-01.jpg",
               "NumWidth": 3,
               "NumHeight": 5,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -269,7 +269,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Ogryn",
-          "Description": "[ADDF76]RATLINGS[-]   /   Operatives   /   PDF p. 1\nBayonet Charge · Slow-witted · Brute",
+          "Description": "[FF793F]RATLINGS[-]   /   Operatives   /   PDF p. 1",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_ratlings-mcwb10vhdu-5taehpo65u.pdf#page=1",
           "AltLookAngle": {
             "x": 0.0,
@@ -300,12 +300,12 @@
           "CardID": 436103,
           "CustomDeck": {
             "4361": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/PDF-Back-01.jpg",
               "NumWidth": 3,
               "NumHeight": 5,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -325,7 +325,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Ratling Big Shot",
-          "Description": "[ADDF76]RATLINGS[-]   /   Operatives   /   PDF p. 2",
+          "Description": "[FF793F]RATLINGS[-]   /   Operatives   /   PDF p. 2",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_ratlings-mcwb10vhdu-5taehpo65u.pdf#page=2",
           "AltLookAngle": {
             "x": 0.0,
@@ -356,12 +356,12 @@
           "CardID": 436104,
           "CustomDeck": {
             "4361": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/PDF-Back-01.jpg",
               "NumWidth": 3,
               "NumHeight": 5,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -381,7 +381,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Ratling Bomber",
-          "Description": "[ADDF76]RATLINGS[-]   /   Operatives   /   PDF p. 2\nTripwire · Mine",
+          "Description": "[FF793F]RATLINGS[-]   /   Operatives   /   PDF p. 2\nF to flip   /   PDF p. 2",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_ratlings-mcwb10vhdu-5taehpo65u.pdf#page=2",
           "AltLookAngle": {
             "x": 0.0,
@@ -412,12 +412,12 @@
           "CardID": 436105,
           "CustomDeck": {
             "4361": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/PDF-Back-01.jpg",
               "NumWidth": 3,
               "NumHeight": 5,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -437,7 +437,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Ratling Hardbit",
-          "Description": "[ADDF76]RATLINGS[-]   /   Operatives   /   PDF p. 2\nHunter · Lie in Wait",
+          "Description": "[FF793F]RATLINGS[-]   /   Operatives   /   PDF p. 2",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_ratlings-mcwb10vhdu-5taehpo65u.pdf#page=2",
           "AltLookAngle": {
             "x": 0.0,
@@ -468,12 +468,12 @@
           "CardID": 436106,
           "CustomDeck": {
             "4361": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/PDF-Back-01.jpg",
               "NumWidth": 3,
               "NumHeight": 5,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -493,7 +493,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Ratling Raider",
-          "Description": "[ADDF76]RATLINGS[-]   /   Operatives   /   PDF p. 3\nSLINGSHOT · 1AP · Grappling Hook",
+          "Description": "[FF793F]RATLINGS[-]   /   Operatives   /   PDF p. 3\nF to flip   /   PDF p. 3",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_ratlings-mcwb10vhdu-5taehpo65u.pdf#page=3",
           "AltLookAngle": {
             "x": 0.0,
@@ -524,12 +524,12 @@
           "CardID": 436107,
           "CustomDeck": {
             "4361": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/PDF-Back-01.jpg",
               "NumWidth": 3,
               "NumHeight": 5,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -549,7 +549,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Ratling Sneak",
-          "Description": "[ADDF76]RATLINGS[-]   /   Operatives   /   PDF p. 3\nEvade · OPTICS · 1AP",
+          "Description": "[FF793F]RATLINGS[-]   /   Operatives   /   PDF p. 3",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_ratlings-mcwb10vhdu-5taehpo65u.pdf#page=3",
           "AltLookAngle": {
             "x": 0.0,
@@ -580,12 +580,12 @@
           "CardID": 436108,
           "CustomDeck": {
             "4361": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/PDF-Back-01.jpg",
               "NumWidth": 3,
               "NumHeight": 5,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -605,7 +605,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Ratling Sniper",
-          "Description": "[ADDF76]RATLINGS[-]   /   Operatives   /   PDF p. 3",
+          "Description": "[FF793F]RATLINGS[-]   /   Operatives   /   PDF p. 3",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_ratlings-mcwb10vhdu-5taehpo65u.pdf#page=3",
           "AltLookAngle": {
             "x": 0.0,
@@ -636,12 +636,12 @@
           "CardID": 436109,
           "CustomDeck": {
             "4361": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/PDF-Back-01.jpg",
               "NumWidth": 3,
               "NumHeight": 5,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -661,7 +661,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Ratling Spotter",
-          "Description": "[ADDF76]RATLINGS[-]   /   Operatives   /   PDF p. 4\nSPOT · 1AP",
+          "Description": "[FF793F]RATLINGS[-]   /   Operatives   /   PDF p. 4",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_ratlings-mcwb10vhdu-5taehpo65u.pdf#page=4",
           "AltLookAngle": {
             "x": 0.0,
@@ -692,12 +692,12 @@
           "CardID": 436110,
           "CustomDeck": {
             "4361": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/PDF-Back-01.jpg",
               "NumWidth": 3,
               "NumHeight": 5,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -717,7 +717,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Ratling Stashmaster",
-          "Description": "[ADDF76]RATLINGS[-]   /   Operatives   /   PDF p. 4\nLight-fingered · Well Stocked",
+          "Description": "[FF793F]RATLINGS[-]   /   Operatives   /   PDF p. 4",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_ratlings-mcwb10vhdu-5taehpo65u.pdf#page=4",
           "AltLookAngle": {
             "x": 0.0,
@@ -748,12 +748,12 @@
           "CardID": 436111,
           "CustomDeck": {
             "4361": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/PDF-Back-01.jpg",
               "NumWidth": 3,
               "NumHeight": 5,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -773,7 +773,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Ratling Vox-Thief",
-          "Description": "[ADDF76]RATLINGS[-]   /   Operatives   /   PDF p. 4\nINTERCEPT COMMUNICATIONS · 1AP",
+          "Description": "[FF793F]RATLINGS[-]   /   Operatives   /   PDF p. 4",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_ratlings-mcwb10vhdu-5taehpo65u.pdf#page=4",
           "AltLookAngle": {
             "x": 0.0,
@@ -804,12 +804,12 @@
           "CardID": 436112,
           "CustomDeck": {
             "4361": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/PDF-Back-01.jpg",
               "NumWidth": 3,
               "NumHeight": 5,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -831,7 +831,7 @@
         "scaleZ": 1.27
       },
       "Nickname": "Ratlings - Faction Rules",
-      "Description": "[92CCEF]RATLINGS[-]   /   3 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
+      "Description": "[FF793F]RATLINGS[-]   /   3 cards   /   EN\nRight-click to search. Hold Alt to inspect. Press F to flip.",
       "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_ratlings-mcwb10vhdu-5taehpo65u.pdf",
       "AltLookAngle": {
         "x": 0.0,
@@ -861,12 +861,12 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "4362": {
-          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/Face-02.jpg",
-          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/Back-02.jpg",
+          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/PDF-Face-02.jpg",
+          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/PDF-Back-02.jpg",
           "NumWidth": 2,
           "NumHeight": 2,
-          "BackIsHidden": true,
-          "UniqueBack": false,
+          "BackIsHidden": false,
+          "UniqueBack": true,
           "Type": 0
         }
       },
@@ -890,8 +890,8 @@
             "scaleY": 1.0,
             "scaleZ": 1.27
           },
-          "Nickname": "Operative index",
-          "Description": "[92CCEF]RATLINGS[-]   /   Faction rules   /   PDF p. 5\nSECURITY, INFILTRATION",
+          "Nickname": "Ratlings Kill Team",
+          "Description": "[FF793F]RATLINGS[-]   /   Faction rules   /   PDF p. 5\nF to flip   /   PDF p. 5",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_ratlings-mcwb10vhdu-5taehpo65u.pdf#page=5",
           "AltLookAngle": {
             "x": 0.0,
@@ -922,12 +922,12 @@
           "CardID": 436200,
           "CustomDeck": {
             "4362": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/Face-02.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/Back-02.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/PDF-Face-02.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/PDF-Back-02.jpg",
               "NumWidth": 2,
               "NumHeight": 2,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -947,7 +947,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Scarper",
-          "Description": "[92CCEF]RATLINGS[-]   /   Faction rules   /   PDF p. 5\nAfter an enemy activation / Check Ratling movement",
+          "Description": "[FF793F]RATLINGS[-]   /   Faction rules   /   PDF p. 5",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_ratlings-mcwb10vhdu-5taehpo65u.pdf#page=5",
           "AltLookAngle": {
             "x": 0.0,
@@ -978,12 +978,12 @@
           "CardID": 436201,
           "CustomDeck": {
             "4362": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/Face-02.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/Back-02.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/PDF-Face-02.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/PDF-Back-02.jpg",
               "NumWidth": 2,
               "NumHeight": 2,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -1002,8 +1002,8 @@
             "scaleY": 1.0,
             "scaleZ": 1.27
           },
-          "Nickname": "Token guide",
-          "Description": "[92CCEF]RATLINGS[-]   /   Faction rules   /   PDF p. 5\nNUMBER KEYS   /   SWITCH STATES",
+          "Nickname": "Marker/Token Guide",
+          "Description": "[FF793F]RATLINGS[-]   /   Faction rules   /   PDF p. 5",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_ratlings-mcwb10vhdu-5taehpo65u.pdf#page=5",
           "AltLookAngle": {
             "x": 0.0,
@@ -1034,12 +1034,12 @@
           "CardID": 436202,
           "CustomDeck": {
             "4362": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/Face-02.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/Back-02.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/PDF-Face-02.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/PDF-Back-02.jpg",
               "NumWidth": 2,
               "NumHeight": 2,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -1061,7 +1061,7 @@
         "scaleZ": 1.27
       },
       "Nickname": "Ratlings - Strategy Ploys",
-      "Description": "[FFCC6E]RATLINGS[-]   /   4 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
+      "Description": "[FF793F]RATLINGS[-]   /   4 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
       "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_ratlings-mcwb10vhdu-5taehpo65u.pdf",
       "AltLookAngle": {
         "x": 0.0,
@@ -1091,8 +1091,8 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "4363": {
-          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/Face-03.jpg",
-          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/Back-03.jpg",
+          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/PDF-Face-03.jpg",
+          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/PDF-Back-03.jpg",
           "NumWidth": 3,
           "NumHeight": 2,
           "BackIsHidden": true,
@@ -1122,7 +1122,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Sniper Positions",
-          "Description": "[FFCC6E]RATLINGS[-]   /   Strategy ploys   /   PDF p. 6\nNear Heavy, foes past 6″ / Silent static rifle",
+          "Description": "[FF793F]RATLINGS[-]   /   Strategy ploys   /   PDF p. 6",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_ratlings-mcwb10vhdu-5taehpo65u.pdf#page=6",
           "AltLookAngle": {
             "x": 0.0,
@@ -1153,8 +1153,8 @@
           "CardID": 436300,
           "CustomDeck": {
             "4363": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/Face-03.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/Back-03.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/PDF-Face-03.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/PDF-Back-03.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1178,7 +1178,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Crack Shots",
-          "Description": "[FFCC6E]RATLINGS[-]   /   Strategy ploys   /   PDF p. 6\nPast 6″ before major moves or counter / Balanced",
+          "Description": "[FF793F]RATLINGS[-]   /   Strategy ploys   /   PDF p. 6",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_ratlings-mcwb10vhdu-5taehpo65u.pdf#page=6",
           "AltLookAngle": {
             "x": 0.0,
@@ -1209,8 +1209,8 @@
           "CardID": 436301,
           "CustomDeck": {
             "4363": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/Face-03.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/Back-03.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/PDF-Face-03.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/PDF-Back-03.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1234,7 +1234,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Shifty",
-          "Description": "[FFCC6E]RATLINGS[-]   /   Strategy ploys   /   PDF p. 6\nConcealed cover / Protected beyond 2″",
+          "Description": "[FF793F]RATLINGS[-]   /   Strategy ploys   /   PDF p. 6",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_ratlings-mcwb10vhdu-5taehpo65u.pdf#page=6",
           "AltLookAngle": {
             "x": 0.0,
@@ -1265,8 +1265,8 @@
           "CardID": 436302,
           "CustomDeck": {
             "4363": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/Face-03.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/Back-03.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/PDF-Face-03.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/PDF-Back-03.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1290,7 +1290,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Frontline Assault",
-          "Description": "[FFCC6E]RATLINGS[-]   /   Strategy ploys   /   PDF p. 6\nOgryn near objective or enemy zone / Balanced",
+          "Description": "[FF793F]RATLINGS[-]   /   Strategy ploys   /   PDF p. 6",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_ratlings-mcwb10vhdu-5taehpo65u.pdf#page=6",
           "AltLookAngle": {
             "x": 0.0,
@@ -1321,8 +1321,8 @@
           "CardID": 436303,
           "CustomDeck": {
             "4363": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/Face-03.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/Back-03.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/PDF-Face-03.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/PDF-Back-03.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1348,7 +1348,7 @@
         "scaleZ": 1.27
       },
       "Nickname": "Ratlings - Firefight Ploys",
-      "Description": "[73CAFA]RATLINGS[-]   /   4 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
+      "Description": "[FF793F]RATLINGS[-]   /   4 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
       "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_ratlings-mcwb10vhdu-5taehpo65u.pdf",
       "AltLookAngle": {
         "x": 0.0,
@@ -1378,8 +1378,8 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "4364": {
-          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/Face-04.jpg",
-          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/Back-04.jpg",
+          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/PDF-Face-04.jpg",
+          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/PDF-Back-04.jpg",
           "NumWidth": 3,
           "NumHeight": 2,
           "BackIsHidden": true,
@@ -1409,7 +1409,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Survival Instincts",
-          "Description": "[73CAFA]RATLINGS[-]   /   Firefight ploys   /   PDF p. 7\nDefence / Block a crit or two hits",
+          "Description": "[FF793F]RATLINGS[-]   /   Firefight ploys   /   PDF p. 7",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_ratlings-mcwb10vhdu-5taehpo65u.pdf#page=7",
           "AltLookAngle": {
             "x": 0.0,
@@ -1440,8 +1440,8 @@
           "CardID": 436400,
           "CustomDeck": {
             "4364": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/Face-04.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/Back-04.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/PDF-Face-04.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/PDF-Back-04.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1465,7 +1465,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Sharpshot",
-          "Description": "[73CAFA]RATLINGS[-]   /   Firefight ploys   /   PDF p. 7\nRifle / Fire into friendly contact",
+          "Description": "[FF793F]RATLINGS[-]   /   Firefight ploys   /   PDF p. 7",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_ratlings-mcwb10vhdu-5taehpo65u.pdf#page=7",
           "AltLookAngle": {
             "x": 0.0,
@@ -1496,8 +1496,8 @@
           "CardID": 436401,
           "CustomDeck": {
             "4364": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/Face-04.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/Back-04.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/PDF-Face-04.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/PDF-Back-04.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1521,7 +1521,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Larcenous",
-          "Description": "[73CAFA]RATLINGS[-]   /   Firefight ploys   /   PDF p. 7\nContest to take marker actions",
+          "Description": "[FF793F]RATLINGS[-]   /   Firefight ploys   /   PDF p. 7",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_ratlings-mcwb10vhdu-5taehpo65u.pdf#page=7",
           "AltLookAngle": {
             "x": 0.0,
@@ -1552,8 +1552,8 @@
           "CardID": 436402,
           "CustomDeck": {
             "4364": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/Face-04.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/Back-04.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/PDF-Face-04.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/PDF-Back-04.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1577,7 +1577,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Shoot And Hide",
-          "Description": "[73CAFA]RATLINGS[-]   /   Firefight ploys   /   PDF p. 7\nRifle / Hide or ignore low ramparts",
+          "Description": "[FF793F]RATLINGS[-]   /   Firefight ploys   /   PDF p. 7",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_ratlings-mcwb10vhdu-5taehpo65u.pdf#page=7",
           "AltLookAngle": {
             "x": 0.0,
@@ -1608,8 +1608,8 @@
           "CardID": 436403,
           "CustomDeck": {
             "4364": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/Face-04.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/Back-04.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/PDF-Face-04.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/PDF-Back-04.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1635,7 +1635,7 @@
         "scaleZ": 1.27
       },
       "Nickname": "Ratlings - Faction Equipment",
-      "Description": "[F29FBB]RATLINGS[-]   /   4 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
+      "Description": "[FF793F]RATLINGS[-]   /   4 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
       "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_ratlings-mcwb10vhdu-5taehpo65u.pdf",
       "AltLookAngle": {
         "x": 0.0,
@@ -1665,8 +1665,8 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "4365": {
-          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/Face-05.jpg",
-          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/Back-05.jpg",
+          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/PDF-Face-05.jpg",
+          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/PDF-Back-05.jpg",
           "NumWidth": 3,
           "NumHeight": 2,
           "BackIsHidden": true,
@@ -1696,7 +1696,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Purloined Rations",
-          "Description": "[F29FBB]RATLINGS[-]   /   Faction equipment   /   PDF p. 8\nOnce per TP / Better rifle Hit",
+          "Description": "[FF793F]RATLINGS[-]   /   Faction equipment   /   PDF p. 8",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_ratlings-mcwb10vhdu-5taehpo65u.pdf#page=8",
           "AltLookAngle": {
             "x": 0.0,
@@ -1727,8 +1727,8 @@
           "CardID": 436500,
           "CustomDeck": {
             "4365": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/Face-05.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/Back-05.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/PDF-Face-05.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/PDF-Back-05.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1752,7 +1752,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Lucky Round",
-          "Description": "[F29FBB]RATLINGS[-]   /   Faction equipment   /   PDF p. 8\nOnce per TP / Severe rifle",
+          "Description": "[FF793F]RATLINGS[-]   /   Faction equipment   /   PDF p. 8",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_ratlings-mcwb10vhdu-5taehpo65u.pdf#page=8",
           "AltLookAngle": {
             "x": 0.0,
@@ -1783,8 +1783,8 @@
           "CardID": 436501,
           "CustomDeck": {
             "4365": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/Face-05.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/Back-05.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/PDF-Face-05.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/PDF-Back-05.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1808,7 +1808,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Stolen Goods",
-          "Description": "[F29FBB]RATLINGS[-]   /   Faction equipment   /   PDF p. 8\nSelection / Roll D3 for CP swing",
+          "Description": "[FF793F]RATLINGS[-]   /   Faction equipment   /   PDF p. 8",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_ratlings-mcwb10vhdu-5taehpo65u.pdf#page=8",
           "AltLookAngle": {
             "x": 0.0,
@@ -1839,8 +1839,8 @@
           "CardID": 436502,
           "CustomDeck": {
             "4365": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/Face-05.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/Back-05.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/PDF-Face-05.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/PDF-Back-05.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1864,7 +1864,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Improvised Armour",
-          "Description": "[F29FBB]RATLINGS[-]   /   Faction equipment   /   PDF p. 8\nOgryn / Critical saves on 5+",
+          "Description": "[FF793F]RATLINGS[-]   /   Faction equipment   /   PDF p. 8",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_ratlings-mcwb10vhdu-5taehpo65u.pdf#page=8",
           "AltLookAngle": {
             "x": 0.0,
@@ -1895,8 +1895,8 @@
           "CardID": 436503,
           "CustomDeck": {
             "4365": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/Face-05.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/Back-05.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/PDF-Face-05.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Art/PDF-Back-05.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1950,7 +1950,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Tokens/Art/target-designation.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Tokens/Art/pdf-target-designation.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -1985,9 +1985,9 @@
             "z": 0.0
           },
           "ColorDiffuse": {
-            "r": 1.0,
-            "g": 1.0,
-            "b": 1.0
+            "r": 0.255,
+            "g": 0.255,
+            "b": 0.255
           },
           "Tags": [],
           "LayoutGroupSortIndex": 0,
@@ -2005,7 +2005,7 @@
           "HideWhenFaceDown": false,
           "Hands": false,
           "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Tokens/Art/target-designation-2.png",
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Tokens/Art/pdf-target-designation.png",
             "ImageSecondaryURL": "",
             "ImageScalar": 1.0,
             "WidthScale": 0.0,
@@ -2062,7 +2062,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Tokens/Art/spot.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Tokens/Art/pdf-spot.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -2097,9 +2097,9 @@
             "z": 0.0
           },
           "ColorDiffuse": {
-            "r": 1.0,
-            "g": 1.0,
-            "b": 1.0
+            "r": 0.255,
+            "g": 0.255,
+            "b": 0.255
           },
           "Tags": [],
           "LayoutGroupSortIndex": 0,
@@ -2117,7 +2117,7 @@
           "HideWhenFaceDown": false,
           "Hands": false,
           "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Tokens/Art/spot-2.png",
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Tokens/Art/pdf-spot.png",
             "ImageSecondaryURL": "",
             "ImageScalar": 1.0,
             "WidthScale": 0.0,
@@ -2174,7 +2174,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Tokens/Art/scarper.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Tokens/Art/pdf-scarper.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -2209,9 +2209,9 @@
             "z": 0.0
           },
           "ColorDiffuse": {
-            "r": 1.0,
-            "g": 1.0,
-            "b": 1.0
+            "r": 0.255,
+            "g": 0.255,
+            "b": 0.255
           },
           "Tags": [],
           "LayoutGroupSortIndex": 0,
@@ -2229,7 +2229,7 @@
           "HideWhenFaceDown": false,
           "Hands": false,
           "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Tokens/Art/scarper-2.png",
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Tokens/Art/pdf-scarper.png",
             "ImageSecondaryURL": "",
             "ImageScalar": 1.0,
             "WidthScale": 0.0,
@@ -2286,7 +2286,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Tokens/Art/scarper.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Tokens/Art/pdf-scarper.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -2321,9 +2321,9 @@
             "z": 0.0
           },
           "ColorDiffuse": {
-            "r": 1.0,
-            "g": 1.0,
-            "b": 1.0
+            "r": 0.255,
+            "g": 0.255,
+            "b": 0.255
           },
           "Tags": [],
           "LayoutGroupSortIndex": 0,
@@ -2341,7 +2341,7 @@
           "HideWhenFaceDown": false,
           "Hands": false,
           "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Tokens/Art/scarper-2.png",
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Tokens/Art/pdf-scarper.png",
             "ImageSecondaryURL": "",
             "ImageScalar": 1.0,
             "WidthScale": 0.0,
@@ -2398,7 +2398,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Tokens/Art/early-warning.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Tokens/Art/pdf-early-warning.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -2433,9 +2433,9 @@
             "z": 0.0
           },
           "ColorDiffuse": {
-            "r": 1.0,
-            "g": 1.0,
-            "b": 1.0
+            "r": 0.255,
+            "g": 0.255,
+            "b": 0.255
           },
           "Tags": [],
           "LayoutGroupSortIndex": 0,
@@ -2453,7 +2453,7 @@
           "HideWhenFaceDown": false,
           "Hands": false,
           "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Tokens/Art/early-warning-2.png",
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Tokens/Art/pdf-early-warning.png",
             "ImageSecondaryURL": "",
             "ImageScalar": 1.0,
             "WidthScale": 0.0,
@@ -2510,7 +2510,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Tokens/Art/explosive-arsenal.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Tokens/Art/pdf-explosive-arsenal.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -2545,9 +2545,9 @@
             "z": 0.0
           },
           "ColorDiffuse": {
-            "r": 1.0,
-            "g": 1.0,
-            "b": 1.0
+            "r": 0.255,
+            "g": 0.255,
+            "b": 0.255
           },
           "Tags": [],
           "LayoutGroupSortIndex": 0,
@@ -2565,7 +2565,7 @@
           "HideWhenFaceDown": false,
           "Hands": false,
           "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Tokens/Art/explosive-arsenal-2.png",
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Tokens/Art/pdf-explosive-arsenal.png",
             "ImageSecondaryURL": "",
             "ImageScalar": 1.0,
             "WidthScale": 0.0,
@@ -2622,7 +2622,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Tokens/Art/evade.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Tokens/Art/pdf-evade.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -2657,9 +2657,9 @@
             "z": 0.0
           },
           "ColorDiffuse": {
-            "r": 1.0,
-            "g": 1.0,
-            "b": 1.0
+            "r": 0.255,
+            "g": 0.255,
+            "b": 0.255
           },
           "Tags": [],
           "LayoutGroupSortIndex": 0,
@@ -2677,7 +2677,7 @@
           "HideWhenFaceDown": false,
           "Hands": false,
           "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Tokens/Art/evade-2.png",
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Tokens/Art/pdf-evade.png",
             "ImageSecondaryURL": "",
             "ImageScalar": 1.0,
             "WidthScale": 0.0,
@@ -2734,7 +2734,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Tokens/Art/purloined-rations.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Tokens/Art/pdf-purloined-rations.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -2769,9 +2769,9 @@
             "z": 0.0
           },
           "ColorDiffuse": {
-            "r": 1.0,
-            "g": 1.0,
-            "b": 1.0
+            "r": 0.255,
+            "g": 0.255,
+            "b": 0.255
           },
           "Tags": [],
           "LayoutGroupSortIndex": 0,
@@ -2789,7 +2789,7 @@
           "HideWhenFaceDown": false,
           "Hands": false,
           "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Tokens/Art/purloined-rations-2.png",
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Tokens/Art/pdf-purloined-rations.png",
             "ImageSecondaryURL": "",
             "ImageScalar": 1.0,
             "WidthScale": 0.0,
@@ -2846,7 +2846,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Tokens/Art/optics.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Tokens/Art/pdf-optics.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -2881,9 +2881,9 @@
             "z": 0.0
           },
           "ColorDiffuse": {
-            "r": 1.0,
-            "g": 1.0,
-            "b": 1.0
+            "r": 0.255,
+            "g": 0.255,
+            "b": 0.255
           },
           "Tags": [],
           "LayoutGroupSortIndex": 0,
@@ -2901,7 +2901,7 @@
           "HideWhenFaceDown": false,
           "Hands": false,
           "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Tokens/Art/optics-2.png",
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Tokens/Art/pdf-optics.png",
             "ImageSecondaryURL": "",
             "ImageScalar": 1.0,
             "WidthScale": 0.0,
@@ -2958,7 +2958,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Tokens/Art/tripwire-marker.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Tokens/Art/pdf-tripwire-marker.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -3013,7 +3013,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Tokens/Art/lucky-round.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Tokens/Art/pdf-lucky-round.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -3048,9 +3048,9 @@
             "z": 0.0
           },
           "ColorDiffuse": {
-            "r": 1.0,
-            "g": 1.0,
-            "b": 1.0
+            "r": 0.255,
+            "g": 0.255,
+            "b": 0.255
           },
           "Tags": [],
           "LayoutGroupSortIndex": 0,
@@ -3068,7 +3068,7 @@
           "HideWhenFaceDown": false,
           "Hands": false,
           "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Tokens/Art/lucky-round-2.png",
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/ratlings/Tokens/Art/pdf-lucky-round.png",
             "ImageSecondaryURL": "",
             "ImageScalar": 1.0,
             "WidthScale": 0.0,

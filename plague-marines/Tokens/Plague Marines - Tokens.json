@@ -17,7 +17,7 @@
   "XmlUI": "",
   "ObjectStates": [
     {
-      "GUID": "52d01d",
+      "GUID": "52d01c",
       "Name": "Custom_Token",
       "Transform": {
         "posX": -3.55,
@@ -31,8 +31,8 @@
         "scaleZ": 0.206
       },
       "Nickname": "Poison",
-      "Description": "Plague Marines\n[FFCF8C]1  Ready    2  Used[-]",
-      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_plague_marines-g24es2y2sf-w099ltpkoa.pdf",
+      "Description": "Plague Marines  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_plague_marines-g24es2y2sf-w099ltpkoa.pdf#page=1",
       "AltLookAngle": {
         "x": 0.0,
         "y": 0.0,
@@ -59,7 +59,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/plague-marines/Tokens/Art/poison.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/plague-marines/Tokens/Art/pdf-team-emblem.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -72,7 +72,7 @@
       },
       "States": {
         "2": {
-          "GUID": "52d01e",
+          "GUID": "52d01d",
           "Name": "Custom_Token",
           "Transform": {
             "posX": -3.55,
@@ -86,17 +86,17 @@
             "scaleZ": 0.206
           },
           "Nickname": "Poison - Used",
-          "Description": "Plague Marines\n[FFCF8C]1  Ready    2  Used[-]",
-          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_plague_marines-g24es2y2sf-w099ltpkoa.pdf",
+          "Description": "Plague Marines  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_plague_marines-g24es2y2sf-w099ltpkoa.pdf#page=1",
           "AltLookAngle": {
             "x": 0.0,
             "y": 0.0,
             "z": 0.0
           },
           "ColorDiffuse": {
-            "r": 1.0,
-            "g": 1.0,
-            "b": 1.0
+            "r": 0.255,
+            "g": 0.255,
+            "b": 0.255
           },
           "Tags": [],
           "LayoutGroupSortIndex": 0,
@@ -114,7 +114,7 @@
           "HideWhenFaceDown": false,
           "Hands": false,
           "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/plague-marines/Tokens/Art/poison-2.png",
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/plague-marines/Tokens/Art/pdf-team-emblem.png",
             "ImageSecondaryURL": "",
             "ImageScalar": 1.0,
             "WidthScale": 0.0,
@@ -129,7 +129,7 @@
       }
     },
     {
-      "GUID": "52d01f",
+      "GUID": "52d01e",
       "Name": "Custom_Token",
       "Transform": {
         "posX": -2.13,
@@ -143,8 +143,8 @@
         "scaleZ": 0.206
       },
       "Nickname": "Poison",
-      "Description": "Plague Marines\n[FFCF8C]1  Ready    2  Used[-]",
-      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_plague_marines-g24es2y2sf-w099ltpkoa.pdf",
+      "Description": "Plague Marines  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_plague_marines-g24es2y2sf-w099ltpkoa.pdf#page=1",
       "AltLookAngle": {
         "x": 0.0,
         "y": 0.0,
@@ -171,7 +171,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/plague-marines/Tokens/Art/poison.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/plague-marines/Tokens/Art/pdf-team-emblem.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -184,7 +184,7 @@
       },
       "States": {
         "2": {
-          "GUID": "52d020",
+          "GUID": "52d01f",
           "Name": "Custom_Token",
           "Transform": {
             "posX": -2.13,
@@ -198,17 +198,17 @@
             "scaleZ": 0.206
           },
           "Nickname": "Poison - Used",
-          "Description": "Plague Marines\n[FFCF8C]1  Ready    2  Used[-]",
-          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_plague_marines-g24es2y2sf-w099ltpkoa.pdf",
+          "Description": "Plague Marines  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_plague_marines-g24es2y2sf-w099ltpkoa.pdf#page=1",
           "AltLookAngle": {
             "x": 0.0,
             "y": 0.0,
             "z": 0.0
           },
           "ColorDiffuse": {
-            "r": 1.0,
-            "g": 1.0,
-            "b": 1.0
+            "r": 0.255,
+            "g": 0.255,
+            "b": 0.255
           },
           "Tags": [],
           "LayoutGroupSortIndex": 0,
@@ -226,7 +226,7 @@
           "HideWhenFaceDown": false,
           "Hands": false,
           "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/plague-marines/Tokens/Art/poison-2.png",
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/plague-marines/Tokens/Art/pdf-team-emblem.png",
             "ImageSecondaryURL": "",
             "ImageScalar": 1.0,
             "WidthScale": 0.0,
@@ -241,7 +241,7 @@
       }
     },
     {
-      "GUID": "52d021",
+      "GUID": "52d020",
       "Name": "Custom_Token",
       "Transform": {
         "posX": -0.71,
@@ -255,8 +255,8 @@
         "scaleZ": 0.206
       },
       "Nickname": "Poison",
-      "Description": "Plague Marines\n[FFCF8C]1  Ready    2  Used[-]",
-      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_plague_marines-g24es2y2sf-w099ltpkoa.pdf",
+      "Description": "Plague Marines  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_plague_marines-g24es2y2sf-w099ltpkoa.pdf#page=1",
       "AltLookAngle": {
         "x": 0.0,
         "y": 0.0,
@@ -283,7 +283,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/plague-marines/Tokens/Art/poison.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/plague-marines/Tokens/Art/pdf-team-emblem.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -296,7 +296,7 @@
       },
       "States": {
         "2": {
-          "GUID": "52d022",
+          "GUID": "52d021",
           "Name": "Custom_Token",
           "Transform": {
             "posX": -0.71,
@@ -310,17 +310,17 @@
             "scaleZ": 0.206
           },
           "Nickname": "Poison - Used",
-          "Description": "Plague Marines\n[FFCF8C]1  Ready    2  Used[-]",
-          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_plague_marines-g24es2y2sf-w099ltpkoa.pdf",
+          "Description": "Plague Marines  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_plague_marines-g24es2y2sf-w099ltpkoa.pdf#page=1",
           "AltLookAngle": {
             "x": 0.0,
             "y": 0.0,
             "z": 0.0
           },
           "ColorDiffuse": {
-            "r": 1.0,
-            "g": 1.0,
-            "b": 1.0
+            "r": 0.255,
+            "g": 0.255,
+            "b": 0.255
           },
           "Tags": [],
           "LayoutGroupSortIndex": 0,
@@ -338,7 +338,7 @@
           "HideWhenFaceDown": false,
           "Hands": false,
           "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/plague-marines/Tokens/Art/poison-2.png",
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/plague-marines/Tokens/Art/pdf-team-emblem.png",
             "ImageSecondaryURL": "",
             "ImageScalar": 1.0,
             "WidthScale": 0.0,
@@ -353,7 +353,7 @@
       }
     },
     {
-      "GUID": "52d023",
+      "GUID": "52d022",
       "Name": "Custom_Token",
       "Transform": {
         "posX": 0.71,
@@ -367,8 +367,8 @@
         "scaleZ": 0.206
       },
       "Nickname": "Poison",
-      "Description": "Plague Marines\n[FFCF8C]1  Ready    2  Used[-]",
-      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_plague_marines-g24es2y2sf-w099ltpkoa.pdf",
+      "Description": "Plague Marines  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_plague_marines-g24es2y2sf-w099ltpkoa.pdf#page=1",
       "AltLookAngle": {
         "x": 0.0,
         "y": 0.0,
@@ -395,7 +395,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/plague-marines/Tokens/Art/poison.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/plague-marines/Tokens/Art/pdf-team-emblem.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -408,7 +408,7 @@
       },
       "States": {
         "2": {
-          "GUID": "52d024",
+          "GUID": "52d023",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 0.71,
@@ -422,17 +422,17 @@
             "scaleZ": 0.206
           },
           "Nickname": "Poison - Used",
-          "Description": "Plague Marines\n[FFCF8C]1  Ready    2  Used[-]",
-          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_plague_marines-g24es2y2sf-w099ltpkoa.pdf",
+          "Description": "Plague Marines  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_plague_marines-g24es2y2sf-w099ltpkoa.pdf#page=1",
           "AltLookAngle": {
             "x": 0.0,
             "y": 0.0,
             "z": 0.0
           },
           "ColorDiffuse": {
-            "r": 1.0,
-            "g": 1.0,
-            "b": 1.0
+            "r": 0.255,
+            "g": 0.255,
+            "b": 0.255
           },
           "Tags": [],
           "LayoutGroupSortIndex": 0,
@@ -450,7 +450,7 @@
           "HideWhenFaceDown": false,
           "Hands": false,
           "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/plague-marines/Tokens/Art/poison-2.png",
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/plague-marines/Tokens/Art/pdf-team-emblem.png",
             "ImageSecondaryURL": "",
             "ImageScalar": 1.0,
             "WidthScale": 0.0,
@@ -465,7 +465,7 @@
       }
     },
     {
-      "GUID": "52d025",
+      "GUID": "52d024",
       "Name": "Custom_Token",
       "Transform": {
         "posX": 2.13,
@@ -479,8 +479,8 @@
         "scaleZ": 0.206
       },
       "Nickname": "Poison",
-      "Description": "Plague Marines\n[FFCF8C]1  Ready    2  Used[-]",
-      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_plague_marines-g24es2y2sf-w099ltpkoa.pdf",
+      "Description": "Plague Marines  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_plague_marines-g24es2y2sf-w099ltpkoa.pdf#page=1",
       "AltLookAngle": {
         "x": 0.0,
         "y": 0.0,
@@ -507,7 +507,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/plague-marines/Tokens/Art/poison.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/plague-marines/Tokens/Art/pdf-team-emblem.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -520,7 +520,7 @@
       },
       "States": {
         "2": {
-          "GUID": "52d026",
+          "GUID": "52d025",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 2.13,
@@ -534,17 +534,17 @@
             "scaleZ": 0.206
           },
           "Nickname": "Poison - Used",
-          "Description": "Plague Marines\n[FFCF8C]1  Ready    2  Used[-]",
-          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_plague_marines-g24es2y2sf-w099ltpkoa.pdf",
+          "Description": "Plague Marines  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_plague_marines-g24es2y2sf-w099ltpkoa.pdf#page=1",
           "AltLookAngle": {
             "x": 0.0,
             "y": 0.0,
             "z": 0.0
           },
           "ColorDiffuse": {
-            "r": 1.0,
-            "g": 1.0,
-            "b": 1.0
+            "r": 0.255,
+            "g": 0.255,
+            "b": 0.255
           },
           "Tags": [],
           "LayoutGroupSortIndex": 0,
@@ -562,7 +562,7 @@
           "HideWhenFaceDown": false,
           "Hands": false,
           "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/plague-marines/Tokens/Art/poison-2.png",
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/plague-marines/Tokens/Art/pdf-team-emblem.png",
             "ImageSecondaryURL": "",
             "ImageScalar": 1.0,
             "WidthScale": 0.0,
@@ -577,7 +577,7 @@
       }
     },
     {
-      "GUID": "52d027",
+      "GUID": "52d026",
       "Name": "Custom_Token",
       "Transform": {
         "posX": 3.55,
@@ -591,8 +591,8 @@
         "scaleZ": 0.206
       },
       "Nickname": "Poison",
-      "Description": "Plague Marines\n[FFCF8C]1  Ready    2  Used[-]",
-      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_plague_marines-g24es2y2sf-w099ltpkoa.pdf",
+      "Description": "Plague Marines  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_plague_marines-g24es2y2sf-w099ltpkoa.pdf#page=1",
       "AltLookAngle": {
         "x": 0.0,
         "y": 0.0,
@@ -619,7 +619,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/plague-marines/Tokens/Art/poison.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/plague-marines/Tokens/Art/pdf-team-emblem.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -632,7 +632,7 @@
       },
       "States": {
         "2": {
-          "GUID": "52d028",
+          "GUID": "52d027",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 3.55,
@@ -646,17 +646,17 @@
             "scaleZ": 0.206
           },
           "Nickname": "Poison - Used",
-          "Description": "Plague Marines\n[FFCF8C]1  Ready    2  Used[-]",
-          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_plague_marines-g24es2y2sf-w099ltpkoa.pdf",
+          "Description": "Plague Marines  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_plague_marines-g24es2y2sf-w099ltpkoa.pdf#page=1",
           "AltLookAngle": {
             "x": 0.0,
             "y": 0.0,
             "z": 0.0
           },
           "ColorDiffuse": {
-            "r": 1.0,
-            "g": 1.0,
-            "b": 1.0
+            "r": 0.255,
+            "g": 0.255,
+            "b": 0.255
           },
           "Tags": [],
           "LayoutGroupSortIndex": 0,
@@ -674,7 +674,7 @@
           "HideWhenFaceDown": false,
           "Hands": false,
           "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/plague-marines/Tokens/Art/poison-2.png",
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/plague-marines/Tokens/Art/pdf-team-emblem.png",
             "ImageSecondaryURL": "",
             "ImageScalar": 1.0,
             "WidthScale": 0.0,
@@ -689,7 +689,7 @@
       }
     },
     {
-      "GUID": "52d029",
+      "GUID": "52d028",
       "Name": "Custom_Token",
       "Transform": {
         "posX": -3.55,
@@ -703,8 +703,8 @@
         "scaleZ": 0.206
       },
       "Nickname": "Contagion",
-      "Description": "Plague Marines\n[FFCF8C]1  Ready    2  Used[-]",
-      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_plague_marines-g24es2y2sf-w099ltpkoa.pdf",
+      "Description": "Plague Marines  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_plague_marines-g24es2y2sf-w099ltpkoa.pdf#page=1",
       "AltLookAngle": {
         "x": 0.0,
         "y": 0.0,
@@ -731,7 +731,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/plague-marines/Tokens/Art/contagion.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/plague-marines/Tokens/Art/pdf-team-emblem.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -744,7 +744,7 @@
       },
       "States": {
         "2": {
-          "GUID": "52d02a",
+          "GUID": "52d029",
           "Name": "Custom_Token",
           "Transform": {
             "posX": -3.55,
@@ -758,17 +758,17 @@
             "scaleZ": 0.206
           },
           "Nickname": "Contagion - Used",
-          "Description": "Plague Marines\n[FFCF8C]1  Ready    2  Used[-]",
-          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_plague_marines-g24es2y2sf-w099ltpkoa.pdf",
+          "Description": "Plague Marines  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_plague_marines-g24es2y2sf-w099ltpkoa.pdf#page=1",
           "AltLookAngle": {
             "x": 0.0,
             "y": 0.0,
             "z": 0.0
           },
           "ColorDiffuse": {
-            "r": 1.0,
-            "g": 1.0,
-            "b": 1.0
+            "r": 0.255,
+            "g": 0.255,
+            "b": 0.255
           },
           "Tags": [],
           "LayoutGroupSortIndex": 0,
@@ -786,7 +786,7 @@
           "HideWhenFaceDown": false,
           "Hands": false,
           "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/plague-marines/Tokens/Art/contagion-2.png",
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/plague-marines/Tokens/Art/pdf-team-emblem.png",
             "ImageSecondaryURL": "",
             "ImageScalar": 1.0,
             "WidthScale": 0.0,
@@ -801,7 +801,7 @@
       }
     },
     {
-      "GUID": "52d02b",
+      "GUID": "52d02a",
       "Name": "Custom_Token",
       "Transform": {
         "posX": -2.13,
@@ -815,8 +815,8 @@
         "scaleZ": 0.206
       },
       "Nickname": "Cloud of Flies",
-      "Description": "Plague Marines\n[FFCF8C]1  Ready    2  Used[-]",
-      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_plague_marines-g24es2y2sf-w099ltpkoa.pdf",
+      "Description": "Plague Marines  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_plague_marines-g24es2y2sf-w099ltpkoa.pdf#page=1",
       "AltLookAngle": {
         "x": 0.0,
         "y": 0.0,
@@ -843,7 +843,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/plague-marines/Tokens/Art/cloud-of-flies.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/plague-marines/Tokens/Art/pdf-team-emblem.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -856,7 +856,7 @@
       },
       "States": {
         "2": {
-          "GUID": "52d02c",
+          "GUID": "52d02b",
           "Name": "Custom_Token",
           "Transform": {
             "posX": -2.13,
@@ -870,17 +870,17 @@
             "scaleZ": 0.206
           },
           "Nickname": "Cloud of Flies - Used",
-          "Description": "Plague Marines\n[FFCF8C]1  Ready    2  Used[-]",
-          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_plague_marines-g24es2y2sf-w099ltpkoa.pdf",
+          "Description": "Plague Marines  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_plague_marines-g24es2y2sf-w099ltpkoa.pdf#page=1",
           "AltLookAngle": {
             "x": 0.0,
             "y": 0.0,
             "z": 0.0
           },
           "ColorDiffuse": {
-            "r": 1.0,
-            "g": 1.0,
-            "b": 1.0
+            "r": 0.255,
+            "g": 0.255,
+            "b": 0.255
           },
           "Tags": [],
           "LayoutGroupSortIndex": 0,
@@ -898,7 +898,7 @@
           "HideWhenFaceDown": false,
           "Hands": false,
           "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/plague-marines/Tokens/Art/cloud-of-flies-2.png",
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/plague-marines/Tokens/Art/pdf-team-emblem.png",
             "ImageSecondaryURL": "",
             "ImageScalar": 1.0,
             "WidthScale": 0.0,
@@ -913,7 +913,7 @@
       }
     },
     {
-      "GUID": "52d02d",
+      "GUID": "52d02c",
       "Name": "Custom_Token",
       "Transform": {
         "posX": -0.71,
@@ -927,8 +927,8 @@
         "scaleZ": 0.206
       },
       "Nickname": "Plague Bells",
-      "Description": "Plague Marines\n[FFCF8C]1  Ready    2  Used[-]",
-      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_plague_marines-g24es2y2sf-w099ltpkoa.pdf",
+      "Description": "Plague Marines  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_plague_marines-g24es2y2sf-w099ltpkoa.pdf#page=1",
       "AltLookAngle": {
         "x": 0.0,
         "y": 0.0,
@@ -955,7 +955,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/plague-marines/Tokens/Art/plague-bells.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/plague-marines/Tokens/Art/pdf-team-emblem.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -968,7 +968,7 @@
       },
       "States": {
         "2": {
-          "GUID": "52d02e",
+          "GUID": "52d02d",
           "Name": "Custom_Token",
           "Transform": {
             "posX": -0.71,
@@ -982,17 +982,17 @@
             "scaleZ": 0.206
           },
           "Nickname": "Plague Bells - Used",
-          "Description": "Plague Marines\n[FFCF8C]1  Ready    2  Used[-]",
-          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_plague_marines-g24es2y2sf-w099ltpkoa.pdf",
+          "Description": "Plague Marines  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_plague_marines-g24es2y2sf-w099ltpkoa.pdf#page=1",
           "AltLookAngle": {
             "x": 0.0,
             "y": 0.0,
             "z": 0.0
           },
           "ColorDiffuse": {
-            "r": 1.0,
-            "g": 1.0,
-            "b": 1.0
+            "r": 0.255,
+            "g": 0.255,
+            "b": 0.255
           },
           "Tags": [],
           "LayoutGroupSortIndex": 0,
@@ -1010,7 +1010,7 @@
           "HideWhenFaceDown": false,
           "Hands": false,
           "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/plague-marines/Tokens/Art/plague-bells-2.png",
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/plague-marines/Tokens/Art/pdf-team-emblem.png",
             "ImageSecondaryURL": "",
             "ImageScalar": 1.0,
             "WidthScale": 0.0,
@@ -1025,7 +1025,7 @@
       }
     },
     {
-      "GUID": "52d02f",
+      "GUID": "52d02e",
       "Name": "Custom_Token",
       "Transform": {
         "posX": 0.71,
@@ -1039,8 +1039,8 @@
         "scaleZ": 0.206
       },
       "Nickname": "Blight Grenades",
-      "Description": "Plague Marines\n[FFCF8C]1  Ready    2  Used[-]",
-      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_plague_marines-g24es2y2sf-w099ltpkoa.pdf",
+      "Description": "Plague Marines  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_plague_marines-g24es2y2sf-w099ltpkoa.pdf#page=1",
       "AltLookAngle": {
         "x": 0.0,
         "y": 0.0,
@@ -1067,7 +1067,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/plague-marines/Tokens/Art/blight-grenades.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/plague-marines/Tokens/Art/pdf-team-emblem.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -1080,7 +1080,7 @@
       },
       "States": {
         "2": {
-          "GUID": "52d030",
+          "GUID": "52d02f",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 0.71,
@@ -1094,17 +1094,17 @@
             "scaleZ": 0.206
           },
           "Nickname": "Blight Grenades - Used",
-          "Description": "Plague Marines\n[FFCF8C]1  Ready    2  Used[-]",
-          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_plague_marines-g24es2y2sf-w099ltpkoa.pdf",
+          "Description": "Plague Marines  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_plague_marines-g24es2y2sf-w099ltpkoa.pdf#page=1",
           "AltLookAngle": {
             "x": 0.0,
             "y": 0.0,
             "z": 0.0
           },
           "ColorDiffuse": {
-            "r": 1.0,
-            "g": 1.0,
-            "b": 1.0
+            "r": 0.255,
+            "g": 0.255,
+            "b": 0.255
           },
           "Tags": [],
           "LayoutGroupSortIndex": 0,
@@ -1122,7 +1122,7 @@
           "HideWhenFaceDown": false,
           "Hands": false,
           "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/plague-marines/Tokens/Art/blight-grenades-2.png",
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/plague-marines/Tokens/Art/pdf-team-emblem.png",
             "ImageSecondaryURL": "",
             "ImageScalar": 1.0,
             "WidthScale": 0.0,
@@ -1137,7 +1137,7 @@
       }
     },
     {
-      "GUID": "52d031",
+      "GUID": "52d030",
       "Name": "Custom_Token",
       "Transform": {
         "posX": 2.13,
@@ -1151,8 +1151,8 @@
         "scaleZ": 0.206
       },
       "Nickname": "Plague Rounds",
-      "Description": "Plague Marines\n[FFCF8C]1  Ready    2  Used[-]",
-      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_plague_marines-g24es2y2sf-w099ltpkoa.pdf",
+      "Description": "Plague Marines  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_plague_marines-g24es2y2sf-w099ltpkoa.pdf#page=1",
       "AltLookAngle": {
         "x": 0.0,
         "y": 0.0,
@@ -1179,7 +1179,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/plague-marines/Tokens/Art/plague-rounds.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/plague-marines/Tokens/Art/pdf-team-emblem.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -1192,7 +1192,7 @@
       },
       "States": {
         "2": {
-          "GUID": "52d032",
+          "GUID": "52d031",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 2.13,
@@ -1206,17 +1206,17 @@
             "scaleZ": 0.206
           },
           "Nickname": "Plague Rounds - Used",
-          "Description": "Plague Marines\n[FFCF8C]1  Ready    2  Used[-]",
-          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_plague_marines-g24es2y2sf-w099ltpkoa.pdf",
+          "Description": "Plague Marines  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_plague_marines-g24es2y2sf-w099ltpkoa.pdf#page=1",
           "AltLookAngle": {
             "x": 0.0,
             "y": 0.0,
             "z": 0.0
           },
           "ColorDiffuse": {
-            "r": 1.0,
-            "g": 1.0,
-            "b": 1.0
+            "r": 0.255,
+            "g": 0.255,
+            "b": 0.255
           },
           "Tags": [],
           "LayoutGroupSortIndex": 0,
@@ -1234,7 +1234,7 @@
           "HideWhenFaceDown": false,
           "Hands": false,
           "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/plague-marines/Tokens/Art/plague-rounds-2.png",
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/plague-marines/Tokens/Art/pdf-team-emblem.png",
             "ImageSecondaryURL": "",
             "ImageScalar": 1.0,
             "WidthScale": 0.0,
@@ -1249,7 +1249,7 @@
       }
     },
     {
-      "GUID": "52d033",
+      "GUID": "52d032",
       "Name": "Custom_Token",
       "Transform": {
         "posX": 3.55,
@@ -1263,8 +1263,8 @@
         "scaleZ": 0.206
       },
       "Nickname": "Poison Vents",
-      "Description": "Plague Marines\n[FFCF8C]1  Ready    2  Used[-]",
-      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_plague_marines-g24es2y2sf-w099ltpkoa.pdf",
+      "Description": "Plague Marines  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_plague_marines-g24es2y2sf-w099ltpkoa.pdf#page=1",
       "AltLookAngle": {
         "x": 0.0,
         "y": 0.0,
@@ -1291,7 +1291,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/plague-marines/Tokens/Art/poison-vents.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/plague-marines/Tokens/Art/pdf-team-emblem.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -1304,7 +1304,7 @@
       },
       "States": {
         "2": {
-          "GUID": "52d034",
+          "GUID": "52d033",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 3.55,
@@ -1318,17 +1318,17 @@
             "scaleZ": 0.206
           },
           "Nickname": "Poison Vents - Used",
-          "Description": "Plague Marines\n[FFCF8C]1  Ready    2  Used[-]",
-          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_plague_marines-g24es2y2sf-w099ltpkoa.pdf",
+          "Description": "Plague Marines  /  Optional reminder using the PDF team emblem\n[FFCF8C]1  Ready    2  Used[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_plague_marines-g24es2y2sf-w099ltpkoa.pdf#page=1",
           "AltLookAngle": {
             "x": 0.0,
             "y": 0.0,
             "z": 0.0
           },
           "ColorDiffuse": {
-            "r": 1.0,
-            "g": 1.0,
-            "b": 1.0
+            "r": 0.255,
+            "g": 0.255,
+            "b": 0.255
           },
           "Tags": [],
           "LayoutGroupSortIndex": 0,
@@ -1346,7 +1346,7 @@
           "HideWhenFaceDown": false,
           "Hands": false,
           "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/plague-marines/Tokens/Art/poison-vents-2.png",
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/plague-marines/Tokens/Art/pdf-team-emblem.png",
             "ImageSecondaryURL": "",
             "ImageScalar": 1.0,
             "WidthScale": 0.0,

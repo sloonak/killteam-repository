@@ -31,7 +31,7 @@
         "scaleZ": 1.27
       },
       "Nickname": "Pathfinders - Operatives",
-      "Description": "[F29FBB]PATHFINDERS[-]   /   16 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
+      "Description": "[FF793F]PATHFINDERS[-]   /   16 cards   /   EN\nRight-click to search. Hold Alt to inspect. Press F to flip.",
       "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_pathfinders-ug3fvofagp-lttqfgjtmo.pdf",
       "AltLookAngle": {
         "x": 0.0,
@@ -61,12 +61,12 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "4081": {
-          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/Face-01.jpg",
-          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/Back-01.jpg",
+          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/PDF-Face-01.jpg",
+          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/PDF-Back-01.jpg",
           "NumWidth": 3,
           "NumHeight": 6,
-          "BackIsHidden": true,
-          "UniqueBack": false,
+          "BackIsHidden": false,
+          "UniqueBack": true,
           "Type": 0
         }
       },
@@ -104,7 +104,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Shas'Ui Pathfinder",
-          "Description": "[F29FBB]PATHFINDERS[-]   /   Operatives   /   PDF p. 1\nArt of War · MARKERLIGHT · 1AP · Mont'ka · Kauyon",
+          "Description": "[FF793F]PATHFINDERS[-]   /   Operatives   /   PDF p. 1",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_pathfinders-ug3fvofagp-lttqfgjtmo.pdf#page=1",
           "AltLookAngle": {
             "x": 0.0,
@@ -135,12 +135,12 @@
           "CardID": 408100,
           "CustomDeck": {
             "4081": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/PDF-Back-01.jpg",
               "NumWidth": 3,
               "NumHeight": 6,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -160,7 +160,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Assault Grenadier Pathfinder",
-          "Description": "[F29FBB]PATHFINDERS[-]   /   Operatives   /   PDF p. 1\nGrenadier Specialist · MARKERLIGHT · 1AP",
+          "Description": "[FF793F]PATHFINDERS[-]   /   Operatives   /   PDF p. 1",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_pathfinders-ug3fvofagp-lttqfgjtmo.pdf#page=1",
           "AltLookAngle": {
             "x": 0.0,
@@ -191,12 +191,12 @@
           "CardID": 408101,
           "CustomDeck": {
             "4081": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/PDF-Back-01.jpg",
               "NumWidth": 3,
               "NumHeight": 6,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -216,7 +216,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Blooded Pathfinder",
-          "Description": "[F29FBB]PATHFINDERS[-]   /   Operatives   /   PDF p. 1\nVeteran · MARKERLIGHT · 1AP",
+          "Description": "[FF793F]PATHFINDERS[-]   /   Operatives   /   PDF p. 1",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_pathfinders-ug3fvofagp-lttqfgjtmo.pdf#page=1",
           "AltLookAngle": {
             "x": 0.0,
@@ -247,12 +247,12 @@
           "CardID": 408102,
           "CustomDeck": {
             "4081": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/PDF-Back-01.jpg",
               "NumWidth": 3,
               "NumHeight": 6,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -272,7 +272,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Comms Specialist Pathfinder",
-          "Description": "[F29FBB]PATHFINDERS[-]   /   Operatives   /   PDF p. 1\nMARKERLIGHT · 1AP · SIGNAL · 1AP",
+          "Description": "[FF793F]PATHFINDERS[-]   /   Operatives   /   PDF p. 1",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_pathfinders-ug3fvofagp-lttqfgjtmo.pdf#page=1",
           "AltLookAngle": {
             "x": 0.0,
@@ -303,12 +303,12 @@
           "CardID": 408103,
           "CustomDeck": {
             "4081": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/PDF-Back-01.jpg",
               "NumWidth": 3,
               "NumHeight": 6,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -328,7 +328,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Drone Controller Pathfinder",
-          "Description": "[F29FBB]PATHFINDERS[-]   /   Operatives   /   PDF p. 2\nDrone Controller · MARKERLIGHT · 1AP · REMOTE PILOT · 1AP",
+          "Description": "[FF793F]PATHFINDERS[-]   /   Operatives   /   PDF p. 2\nF to flip   /   PDF p. 2",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_pathfinders-ug3fvofagp-lttqfgjtmo.pdf#page=2",
           "AltLookAngle": {
             "x": 0.0,
@@ -359,12 +359,12 @@
           "CardID": 408104,
           "CustomDeck": {
             "4081": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/PDF-Back-01.jpg",
               "NumWidth": 3,
               "NumHeight": 6,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -384,7 +384,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Marksman Pathfinder",
-          "Description": "[F29FBB]PATHFINDERS[-]   /   Operatives   /   PDF p. 2\nInertial Dampener",
+          "Description": "[FF793F]PATHFINDERS[-]   /   Operatives   /   PDF p. 2",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_pathfinders-ug3fvofagp-lttqfgjtmo.pdf#page=2",
           "AltLookAngle": {
             "x": 0.0,
@@ -415,12 +415,12 @@
           "CardID": 408105,
           "CustomDeck": {
             "4081": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/PDF-Back-01.jpg",
               "NumWidth": 3,
               "NumHeight": 6,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -440,7 +440,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Medical Technician Pathfinder",
-          "Description": "[F29FBB]PATHFINDERS[-]   /   Operatives   /   PDF p. 2\nMedic! · MARKERLIGHT · 1AP · MEDIKIT · 1AP",
+          "Description": "[FF793F]PATHFINDERS[-]   /   Operatives   /   PDF p. 2\nF to flip   /   PDF p. 3",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_pathfinders-ug3fvofagp-lttqfgjtmo.pdf#page=2",
           "AltLookAngle": {
             "x": 0.0,
@@ -471,12 +471,12 @@
           "CardID": 408106,
           "CustomDeck": {
             "4081": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/PDF-Back-01.jpg",
               "NumWidth": 3,
               "NumHeight": 6,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -496,7 +496,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Shas'La Pathfinder",
-          "Description": "[F29FBB]PATHFINDERS[-]   /   Operatives   /   PDF p. 3\nGroup Activation · Fearless on the Frontline · MARKERLIGHT · 1AP",
+          "Description": "[FF793F]PATHFINDERS[-]   /   Operatives   /   PDF p. 3",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_pathfinders-ug3fvofagp-lttqfgjtmo.pdf#page=3",
           "AltLookAngle": {
             "x": 0.0,
@@ -527,12 +527,12 @@
           "CardID": 408107,
           "CustomDeck": {
             "4081": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/PDF-Back-01.jpg",
               "NumWidth": 3,
               "NumHeight": 6,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -552,7 +552,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Transpectral Interference Pathfinder",
-          "Description": "[F29FBB]PATHFINDERS[-]   /   Operatives   /   PDF p. 3\nMulti-Dimensional Vision · MARKERLIGHT 1AP · SYSTEM JAM · 1AP",
+          "Description": "[FF793F]PATHFINDERS[-]   /   Operatives   /   PDF p. 3",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_pathfinders-ug3fvofagp-lttqfgjtmo.pdf#page=3",
           "AltLookAngle": {
             "x": 0.0,
@@ -583,12 +583,12 @@
           "CardID": 408108,
           "CustomDeck": {
             "4081": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/PDF-Back-01.jpg",
               "NumWidth": 3,
               "NumHeight": 6,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -608,7 +608,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Weapons Expert Pathfinder",
-          "Description": "[F29FBB]PATHFINDERS[-]   /   Operatives   /   PDF p. 3",
+          "Description": "[FF793F]PATHFINDERS[-]   /   Operatives   /   PDF p. 3",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_pathfinders-ug3fvofagp-lttqfgjtmo.pdf#page=3",
           "AltLookAngle": {
             "x": 0.0,
@@ -639,12 +639,12 @@
           "CardID": 408109,
           "CustomDeck": {
             "4081": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/PDF-Back-01.jpg",
               "NumWidth": 3,
               "NumHeight": 6,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -664,7 +664,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Mb3 Recon Drone",
-          "Description": "[F29FBB]PATHFINDERS[-]   /   Operatives   /   PDF p. 4\nAnalyse · Drone · MARKERLIGHT · 1AP",
+          "Description": "[FF793F]PATHFINDERS[-]   /   Operatives   /   PDF p. 4",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_pathfinders-ug3fvofagp-lttqfgjtmo.pdf#page=4",
           "AltLookAngle": {
             "x": 0.0,
@@ -695,12 +695,12 @@
           "CardID": 408110,
           "CustomDeck": {
             "4081": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/PDF-Back-01.jpg",
               "NumWidth": 3,
               "NumHeight": 6,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -720,7 +720,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Mv1 Gun Drone",
-          "Description": "[F29FBB]PATHFINDERS[-]   /   Operatives   /   PDF p. 4\nDrone",
+          "Description": "[FF793F]PATHFINDERS[-]   /   Operatives   /   PDF p. 4",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_pathfinders-ug3fvofagp-lttqfgjtmo.pdf#page=4",
           "AltLookAngle": {
             "x": 0.0,
@@ -751,12 +751,12 @@
           "CardID": 408111,
           "CustomDeck": {
             "4081": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/PDF-Back-01.jpg",
               "NumWidth": 3,
               "NumHeight": 6,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -776,7 +776,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Mv4 Shield Drone",
-          "Description": "[F29FBB]PATHFINDERS[-]   /   Operatives   /   PDF p. 4\nDrone · Shield Generator",
+          "Description": "[FF793F]PATHFINDERS[-]   /   Operatives   /   PDF p. 4",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_pathfinders-ug3fvofagp-lttqfgjtmo.pdf#page=4",
           "AltLookAngle": {
             "x": 0.0,
@@ -807,12 +807,12 @@
           "CardID": 408112,
           "CustomDeck": {
             "4081": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/PDF-Back-01.jpg",
               "NumWidth": 3,
               "NumHeight": 6,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -832,7 +832,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Mv7 Marker Drone",
-          "Description": "[F29FBB]PATHFINDERS[-]   /   Operatives   /   PDF p. 4\nHigh-intensity Markerlight · Drone · MARKERLIGHT · 1AP",
+          "Description": "[FF793F]PATHFINDERS[-]   /   Operatives   /   PDF p. 4",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_pathfinders-ug3fvofagp-lttqfgjtmo.pdf#page=4",
           "AltLookAngle": {
             "x": 0.0,
@@ -863,12 +863,12 @@
           "CardID": 408113,
           "CustomDeck": {
             "4081": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/PDF-Back-01.jpg",
               "NumWidth": 3,
               "NumHeight": 6,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -888,7 +888,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Mv31 Pulse Accelerator Drone",
-          "Description": "[F29FBB]PATHFINDERS[-]   /   Operatives   /   PDF p. 5\nDrone · PULSE ACCELERATOR · 1AP",
+          "Description": "[FF793F]PATHFINDERS[-]   /   Operatives   /   PDF p. 5",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_pathfinders-ug3fvofagp-lttqfgjtmo.pdf#page=5",
           "AltLookAngle": {
             "x": 0.0,
@@ -919,12 +919,12 @@
           "CardID": 408114,
           "CustomDeck": {
             "4081": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/PDF-Back-01.jpg",
               "NumWidth": 3,
               "NumHeight": 6,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -944,7 +944,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Mv33 Grav-Inhibitor Drone",
-          "Description": "[F29FBB]PATHFINDERS[-]   /   Operatives   /   PDF p. 5\nDrone · Grav-inhibitor",
+          "Description": "[FF793F]PATHFINDERS[-]   /   Operatives   /   PDF p. 5",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_pathfinders-ug3fvofagp-lttqfgjtmo.pdf#page=5",
           "AltLookAngle": {
             "x": 0.0,
@@ -975,12 +975,12 @@
           "CardID": 408115,
           "CustomDeck": {
             "4081": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/PDF-Back-01.jpg",
               "NumWidth": 3,
               "NumHeight": 6,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -1002,7 +1002,7 @@
         "scaleZ": 1.27
       },
       "Nickname": "Pathfinders - Faction Rules",
-      "Description": "[60DFC8]PATHFINDERS[-]   /   3 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
+      "Description": "[FF793F]PATHFINDERS[-]   /   4 cards   /   EN\nRight-click to search. Hold Alt to inspect. Press F to flip.",
       "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_pathfinders-ug3fvofagp-lttqfgjtmo.pdf",
       "AltLookAngle": {
         "x": 0.0,
@@ -1032,19 +1032,20 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "4082": {
-          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/Face-02.jpg",
-          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/Back-02.jpg",
-          "NumWidth": 2,
+          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/PDF-Face-02.jpg",
+          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/PDF-Back-02.jpg",
+          "NumWidth": 3,
           "NumHeight": 2,
-          "BackIsHidden": true,
-          "UniqueBack": false,
+          "BackIsHidden": false,
+          "UniqueBack": true,
           "Type": 0
         }
       },
       "DeckIDs": [
         408200,
         408201,
-        408202
+        408202,
+        408203
       ],
       "ContainedObjects": [
         {
@@ -1061,8 +1062,8 @@
             "scaleY": 1.0,
             "scaleZ": 1.27
           },
-          "Nickname": "Operative index",
-          "Description": "[60DFC8]PATHFINDERS[-]   /   Faction rules   /   PDF p. 6\nINFILTRATION, RECON",
+          "Nickname": "Pathfinders Kill Team",
+          "Description": "[FF793F]PATHFINDERS[-]   /   Faction rules   /   PDF p. 6\nF to flip   /   PDF p. 6",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_pathfinders-ug3fvofagp-lttqfgjtmo.pdf#page=6",
           "AltLookAngle": {
             "x": 0.0,
@@ -1093,12 +1094,12 @@
           "CardID": 408200,
           "CustomDeck": {
             "4082": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/Face-02.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/Back-02.jpg",
-              "NumWidth": 2,
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/PDF-Face-02.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/PDF-Back-02.jpg",
+              "NumWidth": 3,
               "NumHeight": 2,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -1118,7 +1119,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Markerlights",
-          "Description": "[60DFC8]PATHFINDERS[-]   /   Faction rules   /   PDF p. 6\n1 AP to mark a visible target / Count markers for bonuses",
+          "Description": "[FF793F]PATHFINDERS[-]   /   Faction rules   /   PDF p. 6\nF to flip   /   PDF p. 6\nContinues on the next card.",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_pathfinders-ug3fvofagp-lttqfgjtmo.pdf#page=6",
           "AltLookAngle": {
             "x": 0.0,
@@ -1149,12 +1150,12 @@
           "CardID": 408201,
           "CustomDeck": {
             "4082": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/Face-02.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/Back-02.jpg",
-              "NumWidth": 2,
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/PDF-Face-02.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/PDF-Back-02.jpg",
+              "NumWidth": 3,
               "NumHeight": 2,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -1173,8 +1174,8 @@
             "scaleY": 1.0,
             "scaleZ": 1.27
           },
-          "Nickname": "Token guide",
-          "Description": "[60DFC8]PATHFINDERS[-]   /   Faction rules   /   PDF p. 7\nNUMBER KEYS   /   SWITCH STATES",
+          "Nickname": "MARKERLIGHTS (cont.)",
+          "Description": "[FF793F]PATHFINDERS[-]   /   Faction rules   /   PDF p. 7",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_pathfinders-ug3fvofagp-lttqfgjtmo.pdf#page=7",
           "AltLookAngle": {
             "x": 0.0,
@@ -1205,12 +1206,68 @@
           "CardID": 408202,
           "CustomDeck": {
             "4082": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/Face-02.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/Back-02.jpg",
-              "NumWidth": 2,
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/PDF-Face-02.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/PDF-Back-02.jpg",
+              "NumWidth": 3,
               "NumHeight": 2,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
+              "Type": 0
+            }
+          }
+        },
+        {
+          "GUID": "508015",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0,
+            "posY": 1.5,
+            "posZ": 0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Marker/Token Guide",
+          "Description": "[FF793F]PATHFINDERS[-]   /   Faction rules   /   PDF p. 7",
+          "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_pathfinders-ug3fvofagp-lttqfgjtmo.pdf#page=7",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CardID": 408203,
+          "CustomDeck": {
+            "4082": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/PDF-Face-02.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/PDF-Back-02.jpg",
+              "NumWidth": 3,
+              "NumHeight": 2,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -1218,7 +1275,7 @@
       ]
     },
     {
-      "GUID": "508015",
+      "GUID": "508016",
       "Name": "DeckCustom",
       "Transform": {
         "posX": 5.65,
@@ -1232,7 +1289,7 @@
         "scaleZ": 1.27
       },
       "Nickname": "Pathfinders - Strategy Ploys",
-      "Description": "[92CCEF]PATHFINDERS[-]   /   4 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
+      "Description": "[FF793F]PATHFINDERS[-]   /   4 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
       "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_pathfinders-ug3fvofagp-lttqfgjtmo.pdf",
       "AltLookAngle": {
         "x": 0.0,
@@ -1262,8 +1319,8 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "4083": {
-          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/Face-03.jpg",
-          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/Back-03.jpg",
+          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/PDF-Face-03.jpg",
+          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/PDF-Back-03.jpg",
           "NumWidth": 3,
           "NumHeight": 2,
           "BackIsHidden": true,
@@ -1279,7 +1336,7 @@
       ],
       "ContainedObjects": [
         {
-          "GUID": "508016",
+          "GUID": "508017",
           "Name": "Card",
           "Transform": {
             "posX": 0,
@@ -1293,7 +1350,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Recon Sweep",
-          "Description": "[92CCEF]PATHFINDERS[-]   /   Strategy ploys   /   PDF p. 7\nAfter TP 1 / Dash along board edges",
+          "Description": "[FF793F]PATHFINDERS[-]   /   Strategy ploys   /   PDF p. 7",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_pathfinders-ug3fvofagp-lttqfgjtmo.pdf#page=7",
           "AltLookAngle": {
             "x": 0.0,
@@ -1324,8 +1381,8 @@
           "CardID": 408300,
           "CustomDeck": {
             "4083": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/Face-03.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/Back-03.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/PDF-Face-03.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/PDF-Back-03.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1335,7 +1392,7 @@
           }
         },
         {
-          "GUID": "508017",
+          "GUID": "508018",
           "Name": "Card",
           "Transform": {
             "posX": 0,
@@ -1349,7 +1406,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Suppressing Fire",
-          "Description": "[92CCEF]PATHFINDERS[-]   /   Strategy ploys   /   PDF p. 7\nTarget beyond closest / Deny attack rerolls",
+          "Description": "[FF793F]PATHFINDERS[-]   /   Strategy ploys   /   PDF p. 7",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_pathfinders-ug3fvofagp-lttqfgjtmo.pdf#page=7",
           "AltLookAngle": {
             "x": 0.0,
@@ -1380,8 +1437,8 @@
           "CardID": 408301,
           "CustomDeck": {
             "4083": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/Face-03.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/Back-03.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/PDF-Face-03.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/PDF-Back-03.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1391,7 +1448,7 @@
           }
         },
         {
-          "GUID": "508018",
+          "GUID": "508019",
           "Name": "Card",
           "Transform": {
             "posX": 0,
@@ -1405,7 +1462,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Bonded",
-          "Description": "[92CCEF]PATHFINDERS[-]   /   Strategy ploys   /   PDF p. 8\nNearby ally / Accurate 1 at range",
+          "Description": "[FF793F]PATHFINDERS[-]   /   Strategy ploys   /   PDF p. 8",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_pathfinders-ug3fvofagp-lttqfgjtmo.pdf#page=8",
           "AltLookAngle": {
             "x": 0.0,
@@ -1436,8 +1493,8 @@
           "CardID": 408302,
           "CustomDeck": {
             "4083": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/Face-03.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/Back-03.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/PDF-Face-03.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/PDF-Back-03.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1447,7 +1504,7 @@
           }
         },
         {
-          "GUID": "508019",
+          "GUID": "50801a",
           "Name": "Card",
           "Transform": {
             "posX": 0,
@@ -1461,7 +1518,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Take Cover",
-          "Description": "[92CCEF]PATHFINDERS[-]   /   Strategy ploys   /   PDF p. 8\nKeep cover / Improve Save by 1",
+          "Description": "[FF793F]PATHFINDERS[-]   /   Strategy ploys   /   PDF p. 8",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_pathfinders-ug3fvofagp-lttqfgjtmo.pdf#page=8",
           "AltLookAngle": {
             "x": 0.0,
@@ -1492,8 +1549,8 @@
           "CardID": 408303,
           "CustomDeck": {
             "4083": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/Face-03.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/Back-03.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/PDF-Face-03.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/PDF-Back-03.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1505,7 +1562,7 @@
       ]
     },
     {
-      "GUID": "50801a",
+      "GUID": "50801b",
       "Name": "DeckCustom",
       "Transform": {
         "posX": 0.1,
@@ -1519,7 +1576,7 @@
         "scaleZ": 1.27
       },
       "Nickname": "Pathfinders - Firefight Ploys",
-      "Description": "[A1DF94]PATHFINDERS[-]   /   4 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
+      "Description": "[FF793F]PATHFINDERS[-]   /   4 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
       "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_pathfinders-ug3fvofagp-lttqfgjtmo.pdf",
       "AltLookAngle": {
         "x": 0.0,
@@ -1549,8 +1606,8 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "4084": {
-          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/Face-04.jpg",
-          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/Back-04.jpg",
+          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/PDF-Face-04.jpg",
+          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/PDF-Back-04.jpg",
           "NumWidth": 3,
           "NumHeight": 2,
           "BackIsHidden": true,
@@ -1566,7 +1623,7 @@
       ],
       "ContainedObjects": [
         {
-          "GUID": "50801b",
+          "GUID": "50801c",
           "Name": "Card",
           "Transform": {
             "posX": 0,
@@ -1580,7 +1637,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "A Worthy Cause",
-          "Description": "[A1DF94]PATHFINDERS[-]   /   Firefight ploys   /   PDF p. 8\nFirefight opens / Free mission action",
+          "Description": "[FF793F]PATHFINDERS[-]   /   Firefight ploys   /   PDF p. 8",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_pathfinders-ug3fvofagp-lttqfgjtmo.pdf#page=8",
           "AltLookAngle": {
             "x": 0.0,
@@ -1611,8 +1668,8 @@
           "CardID": 408400,
           "CustomDeck": {
             "4084": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/Face-04.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/Back-04.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/PDF-Face-04.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/PDF-Back-04.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1622,7 +1679,7 @@
           }
         },
         {
-          "GUID": "50801c",
+          "GUID": "50801d",
           "Name": "Card",
           "Transform": {
             "posX": 0,
@@ -1636,7 +1693,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Supporting Fire",
-          "Description": "[A1DF94]PATHFINDERS[-]   /   Firefight ploys   /   PDF p. 8\nShoot into friendly contact",
+          "Description": "[FF793F]PATHFINDERS[-]   /   Firefight ploys   /   PDF p. 8",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_pathfinders-ug3fvofagp-lttqfgjtmo.pdf#page=8",
           "AltLookAngle": {
             "x": 0.0,
@@ -1667,8 +1724,8 @@
           "CardID": 408401,
           "CustomDeck": {
             "4084": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/Face-04.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/Back-04.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/PDF-Face-04.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/PDF-Back-04.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1678,7 +1735,7 @@
           }
         },
         {
-          "GUID": "50801d",
+          "GUID": "50801e",
           "Name": "Card",
           "Transform": {
             "posX": 0,
@@ -1692,7 +1749,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Saviour Protocols",
-          "Description": "[A1DF94]PATHFINDERS[-]   /   Firefight ploys   /   PDF p. 9\nNearby Drone / Intercept a shot",
+          "Description": "[FF793F]PATHFINDERS[-]   /   Firefight ploys   /   PDF p. 9",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_pathfinders-ug3fvofagp-lttqfgjtmo.pdf#page=9",
           "AltLookAngle": {
             "x": 0.0,
@@ -1723,8 +1780,8 @@
           "CardID": 408402,
           "CustomDeck": {
             "4084": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/Face-04.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/Back-04.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/PDF-Face-04.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/PDF-Back-04.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1734,7 +1791,7 @@
           }
         },
         {
-          "GUID": "50801e",
+          "GUID": "50801f",
           "Name": "Card",
           "Transform": {
             "posX": 0,
@@ -1748,7 +1805,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Point-Blank Fusillade",
-          "Description": "[A1DF94]PATHFINDERS[-]   /   Firefight ploys   /   PDF p. 9\nRetaliate / Use a ranged weapon in melee",
+          "Description": "[FF793F]PATHFINDERS[-]   /   Firefight ploys   /   PDF p. 9",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_pathfinders-ug3fvofagp-lttqfgjtmo.pdf#page=9",
           "AltLookAngle": {
             "x": 0.0,
@@ -1779,8 +1836,8 @@
           "CardID": 408403,
           "CustomDeck": {
             "4084": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/Face-04.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/Back-04.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/PDF-Face-04.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/PDF-Back-04.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1792,7 +1849,7 @@
       ]
     },
     {
-      "GUID": "50801f",
+      "GUID": "508020",
       "Name": "DeckCustom",
       "Transform": {
         "posX": 5.65,
@@ -1806,7 +1863,7 @@
         "scaleZ": 1.27
       },
       "Nickname": "Pathfinders - Faction Equipment",
-      "Description": "[FB9569]PATHFINDERS[-]   /   4 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
+      "Description": "[FF793F]PATHFINDERS[-]   /   4 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
       "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_pathfinders-ug3fvofagp-lttqfgjtmo.pdf",
       "AltLookAngle": {
         "x": 0.0,
@@ -1836,8 +1893,8 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "4085": {
-          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/Face-05.jpg",
-          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/Back-05.jpg",
+          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/PDF-Face-05.jpg",
+          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/PDF-Back-05.jpg",
           "NumWidth": 3,
           "NumHeight": 2,
           "BackIsHidden": true,
@@ -1853,7 +1910,7 @@
       ],
       "ContainedObjects": [
         {
-          "GUID": "508020",
+          "GUID": "508021",
           "Name": "Card",
           "Transform": {
             "posX": 0,
@@ -1867,7 +1924,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Target Analysis Optic",
-          "Description": "[FB9569]PATHFINDERS[-]   /   Faction equipment   /   PDF p. 9\nMarked foe / Count an extra token",
+          "Description": "[FF793F]PATHFINDERS[-]   /   Faction equipment   /   PDF p. 9",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_pathfinders-ug3fvofagp-lttqfgjtmo.pdf#page=9",
           "AltLookAngle": {
             "x": 0.0,
@@ -1898,8 +1955,8 @@
           "CardID": 408500,
           "CustomDeck": {
             "4085": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/Face-05.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/Back-05.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/PDF-Face-05.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/PDF-Back-05.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1909,7 +1966,7 @@
           }
         },
         {
-          "GUID": "508021",
+          "GUID": "508022",
           "Name": "Card",
           "Transform": {
             "posX": 0,
@@ -1923,7 +1980,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "High-Intensity Markerlight",
-          "Description": "[FB9569]PATHFINDERS[-]   /   Faction equipment   /   PDF p. 9\nMarkerlight action / Place two tokens",
+          "Description": "[FF793F]PATHFINDERS[-]   /   Faction equipment   /   PDF p. 9",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_pathfinders-ug3fvofagp-lttqfgjtmo.pdf#page=9",
           "AltLookAngle": {
             "x": 0.0,
@@ -1954,8 +2011,8 @@
           "CardID": 408501,
           "CustomDeck": {
             "4085": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/Face-05.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/Back-05.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/PDF-Face-05.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/PDF-Back-05.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1965,7 +2022,7 @@
           }
         },
         {
-          "GUID": "508022",
+          "GUID": "508023",
           "Name": "Card",
           "Transform": {
             "posX": 0,
@@ -1979,7 +2036,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Photon Grenade",
-          "Description": "[FB9569]PATHFINDERS[-]   /   Faction equipment   /   PDF p. 10\nGrenade / 3+ to cut Move by 2″",
+          "Description": "[FF793F]PATHFINDERS[-]   /   Faction equipment   /   PDF p. 10",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_pathfinders-ug3fvofagp-lttqfgjtmo.pdf#page=10",
           "AltLookAngle": {
             "x": 0.0,
@@ -2010,8 +2067,8 @@
           "CardID": 408502,
           "CustomDeck": {
             "4085": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/Face-05.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/Back-05.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/PDF-Face-05.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/PDF-Back-05.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -2021,7 +2078,7 @@
           }
         },
         {
-          "GUID": "508023",
+          "GUID": "508024",
           "Name": "Card",
           "Transform": {
             "posX": 0,
@@ -2035,7 +2092,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Orbital Survey Uplink",
-          "Description": "[FB9569]PATHFINDERS[-]   /   Faction equipment   /   PDF p. 10\nMarkerlight / Reach any enemy",
+          "Description": "[FF793F]PATHFINDERS[-]   /   Faction equipment   /   PDF p. 10",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_pathfinders-ug3fvofagp-lttqfgjtmo.pdf#page=10",
           "AltLookAngle": {
             "x": 0.0,
@@ -2066,8 +2123,8 @@
           "CardID": 408503,
           "CustomDeck": {
             "4085": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/Face-05.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/Back-05.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/PDF-Face-05.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Art/PDF-Back-05.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -2079,7 +2136,7 @@
       ]
     },
     {
-      "GUID": "508024",
+      "GUID": "508025",
       "Name": "Custom_Token",
       "Transform": {
         "posX": -5.68,
@@ -2121,7 +2178,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Tokens/Art/markerlight.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Tokens/Art/pdf-markerlight.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -2134,7 +2191,7 @@
       },
       "States": {
         "2": {
-          "GUID": "508025",
+          "GUID": "508026",
           "Name": "Custom_Token",
           "Transform": {
             "posX": -5.68,
@@ -2176,7 +2233,7 @@
           "HideWhenFaceDown": false,
           "Hands": false,
           "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Tokens/Art/markerlight-2.png",
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Tokens/Art/pdf-markerlight-2.png",
             "ImageSecondaryURL": "",
             "ImageScalar": 1.0,
             "WidthScale": 0.0,
@@ -2191,7 +2248,7 @@
       }
     },
     {
-      "GUID": "508026",
+      "GUID": "508027",
       "Name": "Custom_Token",
       "Transform": {
         "posX": -4.26,
@@ -2233,7 +2290,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Tokens/Art/markerlight.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Tokens/Art/pdf-markerlight.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -2246,7 +2303,7 @@
       },
       "States": {
         "2": {
-          "GUID": "508027",
+          "GUID": "508028",
           "Name": "Custom_Token",
           "Transform": {
             "posX": -4.26,
@@ -2288,7 +2345,7 @@
           "HideWhenFaceDown": false,
           "Hands": false,
           "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Tokens/Art/markerlight-2.png",
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Tokens/Art/pdf-markerlight-2.png",
             "ImageSecondaryURL": "",
             "ImageScalar": 1.0,
             "WidthScale": 0.0,
@@ -2303,7 +2360,7 @@
       }
     },
     {
-      "GUID": "508028",
+      "GUID": "508029",
       "Name": "Custom_Token",
       "Transform": {
         "posX": -2.84,
@@ -2345,7 +2402,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Tokens/Art/markerlight.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Tokens/Art/pdf-markerlight.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -2358,7 +2415,7 @@
       },
       "States": {
         "2": {
-          "GUID": "508029",
+          "GUID": "50802a",
           "Name": "Custom_Token",
           "Transform": {
             "posX": -2.84,
@@ -2400,7 +2457,7 @@
           "HideWhenFaceDown": false,
           "Hands": false,
           "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Tokens/Art/markerlight-2.png",
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Tokens/Art/pdf-markerlight-2.png",
             "ImageSecondaryURL": "",
             "ImageScalar": 1.0,
             "WidthScale": 0.0,
@@ -2415,7 +2472,7 @@
       }
     },
     {
-      "GUID": "50802a",
+      "GUID": "50802b",
       "Name": "Custom_Token",
       "Transform": {
         "posX": -1.42,
@@ -2457,7 +2514,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Tokens/Art/markerlight.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Tokens/Art/pdf-markerlight.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -2470,7 +2527,7 @@
       },
       "States": {
         "2": {
-          "GUID": "50802b",
+          "GUID": "50802c",
           "Name": "Custom_Token",
           "Transform": {
             "posX": -1.42,
@@ -2512,7 +2569,7 @@
           "HideWhenFaceDown": false,
           "Hands": false,
           "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Tokens/Art/markerlight-2.png",
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Tokens/Art/pdf-markerlight-2.png",
             "ImageSecondaryURL": "",
             "ImageScalar": 1.0,
             "WidthScale": 0.0,
@@ -2527,7 +2584,7 @@
       }
     },
     {
-      "GUID": "50802c",
+      "GUID": "50802d",
       "Name": "Custom_Token",
       "Transform": {
         "posX": 0.0,
@@ -2569,7 +2626,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Tokens/Art/markerlight.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Tokens/Art/pdf-markerlight.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -2582,7 +2639,7 @@
       },
       "States": {
         "2": {
-          "GUID": "50802d",
+          "GUID": "50802e",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 0.0,
@@ -2624,7 +2681,7 @@
           "HideWhenFaceDown": false,
           "Hands": false,
           "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Tokens/Art/markerlight-2.png",
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Tokens/Art/pdf-markerlight-2.png",
             "ImageSecondaryURL": "",
             "ImageScalar": 1.0,
             "WidthScale": 0.0,
@@ -2639,7 +2696,7 @@
       }
     },
     {
-      "GUID": "50802e",
+      "GUID": "50802f",
       "Name": "Custom_Token",
       "Transform": {
         "posX": 1.42,
@@ -2681,7 +2738,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Tokens/Art/saviour-protocols.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Tokens/Art/pdf-saviour-protocols.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -2694,7 +2751,7 @@
       },
       "States": {
         "2": {
-          "GUID": "50802f",
+          "GUID": "508030",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 1.42,
@@ -2716,9 +2773,9 @@
             "z": 0.0
           },
           "ColorDiffuse": {
-            "r": 1.0,
-            "g": 1.0,
-            "b": 1.0
+            "r": 0.255,
+            "g": 0.255,
+            "b": 0.255
           },
           "Tags": [],
           "LayoutGroupSortIndex": 0,
@@ -2736,7 +2793,7 @@
           "HideWhenFaceDown": false,
           "Hands": false,
           "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Tokens/Art/saviour-protocols-2.png",
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Tokens/Art/pdf-saviour-protocols.png",
             "ImageSecondaryURL": "",
             "ImageScalar": 1.0,
             "WidthScale": 0.0,
@@ -2751,7 +2808,7 @@
       }
     },
     {
-      "GUID": "508030",
+      "GUID": "508031",
       "Name": "Custom_Token",
       "Transform": {
         "posX": 2.84,
@@ -2764,7 +2821,7 @@
         "scaleY": 1.0,
         "scaleZ": 0.206
       },
-      "Nickname": "Saviour Protocols",
+      "Nickname": "Saviour Protocols II",
       "Description": "Pathfinders\n[FFCF8C]1  Ready    2  Used[-]",
       "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_pathfinders-ug3fvofagp-lttqfgjtmo.pdf#page=7",
       "AltLookAngle": {
@@ -2793,7 +2850,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Tokens/Art/saviour-protocols.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Tokens/Art/pdf-saviour-protocols-ii.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -2806,7 +2863,7 @@
       },
       "States": {
         "2": {
-          "GUID": "508031",
+          "GUID": "508032",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 2.84,
@@ -2819,7 +2876,7 @@
             "scaleY": 1.0,
             "scaleZ": 0.206
           },
-          "Nickname": "Saviour Protocols - Used",
+          "Nickname": "Saviour Protocols II - Used",
           "Description": "Pathfinders\n[FFCF8C]1  Ready    2  Used[-]",
           "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_pathfinders-ug3fvofagp-lttqfgjtmo.pdf#page=7",
           "AltLookAngle": {
@@ -2828,9 +2885,9 @@
             "z": 0.0
           },
           "ColorDiffuse": {
-            "r": 1.0,
-            "g": 1.0,
-            "b": 1.0
+            "r": 0.255,
+            "g": 0.255,
+            "b": 0.255
           },
           "Tags": [],
           "LayoutGroupSortIndex": 0,
@@ -2848,7 +2905,7 @@
           "HideWhenFaceDown": false,
           "Hands": false,
           "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Tokens/Art/saviour-protocols-2.png",
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Tokens/Art/pdf-saviour-protocols-ii.png",
             "ImageSecondaryURL": "",
             "ImageScalar": 1.0,
             "WidthScale": 0.0,
@@ -2863,7 +2920,7 @@
       }
     },
     {
-      "GUID": "508032",
+      "GUID": "508033",
       "Name": "Custom_Token",
       "Transform": {
         "posX": 4.26,
@@ -2905,7 +2962,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Tokens/Art/fusion-grenade.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Tokens/Art/pdf-fusion-grenade.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -2918,7 +2975,7 @@
       },
       "States": {
         "2": {
-          "GUID": "508033",
+          "GUID": "508034",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 4.26,
@@ -2940,9 +2997,9 @@
             "z": 0.0
           },
           "ColorDiffuse": {
-            "r": 1.0,
-            "g": 1.0,
-            "b": 1.0
+            "r": 0.255,
+            "g": 0.255,
+            "b": 0.255
           },
           "Tags": [],
           "LayoutGroupSortIndex": 0,
@@ -2960,7 +3017,7 @@
           "HideWhenFaceDown": false,
           "Hands": false,
           "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Tokens/Art/fusion-grenade-2.png",
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Tokens/Art/pdf-fusion-grenade.png",
             "ImageSecondaryURL": "",
             "ImageScalar": 1.0,
             "WidthScale": 0.0,
@@ -2975,7 +3032,7 @@
       }
     },
     {
-      "GUID": "508034",
+      "GUID": "508035",
       "Name": "Custom_Token",
       "Transform": {
         "posX": 5.68,
@@ -3017,7 +3074,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Tokens/Art/medic.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Tokens/Art/pdf-medic.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -3030,7 +3087,7 @@
       },
       "States": {
         "2": {
-          "GUID": "508035",
+          "GUID": "508036",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 5.68,
@@ -3052,9 +3109,9 @@
             "z": 0.0
           },
           "ColorDiffuse": {
-            "r": 1.0,
-            "g": 1.0,
-            "b": 1.0
+            "r": 0.255,
+            "g": 0.255,
+            "b": 0.255
           },
           "Tags": [],
           "LayoutGroupSortIndex": 0,
@@ -3072,7 +3129,7 @@
           "HideWhenFaceDown": false,
           "Hands": false,
           "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Tokens/Art/medic-2.png",
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Tokens/Art/pdf-medic.png",
             "ImageSecondaryURL": "",
             "ImageScalar": 1.0,
             "WidthScale": 0.0,
@@ -3087,7 +3144,7 @@
       }
     },
     {
-      "GUID": "508036",
+      "GUID": "508037",
       "Name": "Custom_Token",
       "Transform": {
         "posX": -4.97,
@@ -3129,7 +3186,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Tokens/Art/multi-dimensional.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Tokens/Art/pdf-multi-dimensional.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -3142,7 +3199,7 @@
       },
       "States": {
         "2": {
-          "GUID": "508037",
+          "GUID": "508038",
           "Name": "Custom_Token",
           "Transform": {
             "posX": -4.97,
@@ -3164,9 +3221,9 @@
             "z": 0.0
           },
           "ColorDiffuse": {
-            "r": 1.0,
-            "g": 1.0,
-            "b": 1.0
+            "r": 0.255,
+            "g": 0.255,
+            "b": 0.255
           },
           "Tags": [],
           "LayoutGroupSortIndex": 0,
@@ -3184,7 +3241,7 @@
           "HideWhenFaceDown": false,
           "Hands": false,
           "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Tokens/Art/multi-dimensional-2.png",
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Tokens/Art/pdf-multi-dimensional.png",
             "ImageSecondaryURL": "",
             "ImageScalar": 1.0,
             "WidthScale": 0.0,
@@ -3199,7 +3256,7 @@
       }
     },
     {
-      "GUID": "508038",
+      "GUID": "508039",
       "Name": "Custom_Token",
       "Transform": {
         "posX": -3.55,
@@ -3241,7 +3298,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Tokens/Art/pulse-accelerator.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Tokens/Art/pdf-pulse-accelerator.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -3254,7 +3311,7 @@
       },
       "States": {
         "2": {
-          "GUID": "508039",
+          "GUID": "50803a",
           "Name": "Custom_Token",
           "Transform": {
             "posX": -3.55,
@@ -3276,9 +3333,9 @@
             "z": 0.0
           },
           "ColorDiffuse": {
-            "r": 1.0,
-            "g": 1.0,
-            "b": 1.0
+            "r": 0.255,
+            "g": 0.255,
+            "b": 0.255
           },
           "Tags": [],
           "LayoutGroupSortIndex": 0,
@@ -3296,7 +3353,7 @@
           "HideWhenFaceDown": false,
           "Hands": false,
           "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Tokens/Art/pulse-accelerator-2.png",
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Tokens/Art/pdf-pulse-accelerator.png",
             "ImageSecondaryURL": "",
             "ImageScalar": 1.0,
             "WidthScale": 0.0,
@@ -3311,7 +3368,7 @@
       }
     },
     {
-      "GUID": "50803a",
+      "GUID": "50803b",
       "Name": "Custom_Token",
       "Transform": {
         "posX": -2.13,
@@ -3353,7 +3410,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Tokens/Art/mont-ka.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Tokens/Art/pdf-mont-ka.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -3366,7 +3423,7 @@
       },
       "States": {
         "2": {
-          "GUID": "50803b",
+          "GUID": "50803c",
           "Name": "Custom_Token",
           "Transform": {
             "posX": -2.13,
@@ -3388,9 +3445,9 @@
             "z": 0.0
           },
           "ColorDiffuse": {
-            "r": 1.0,
-            "g": 1.0,
-            "b": 1.0
+            "r": 0.255,
+            "g": 0.255,
+            "b": 0.255
           },
           "Tags": [],
           "LayoutGroupSortIndex": 0,
@@ -3408,7 +3465,7 @@
           "HideWhenFaceDown": false,
           "Hands": false,
           "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Tokens/Art/mont-ka-2.png",
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Tokens/Art/pdf-mont-ka.png",
             "ImageSecondaryURL": "",
             "ImageScalar": 1.0,
             "WidthScale": 0.0,
@@ -3423,7 +3480,7 @@
       }
     },
     {
-      "GUID": "50803c",
+      "GUID": "50803d",
       "Name": "Custom_Token",
       "Transform": {
         "posX": -0.71,
@@ -3465,7 +3522,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Tokens/Art/kauyon.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Tokens/Art/pdf-kauyon.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -3478,7 +3535,7 @@
       },
       "States": {
         "2": {
-          "GUID": "50803d",
+          "GUID": "50803e",
           "Name": "Custom_Token",
           "Transform": {
             "posX": -0.71,
@@ -3500,9 +3557,9 @@
             "z": 0.0
           },
           "ColorDiffuse": {
-            "r": 1.0,
-            "g": 1.0,
-            "b": 1.0
+            "r": 0.255,
+            "g": 0.255,
+            "b": 0.255
           },
           "Tags": [],
           "LayoutGroupSortIndex": 0,
@@ -3520,7 +3577,7 @@
           "HideWhenFaceDown": false,
           "Hands": false,
           "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Tokens/Art/kauyon-2.png",
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Tokens/Art/pdf-kauyon.png",
             "ImageSecondaryURL": "",
             "ImageScalar": 1.0,
             "WidthScale": 0.0,
@@ -3535,7 +3592,7 @@
       }
     },
     {
-      "GUID": "50803e",
+      "GUID": "50803f",
       "Name": "Custom_Token",
       "Transform": {
         "posX": 0.71,
@@ -3577,7 +3634,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Tokens/Art/target-analysis-optic.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Tokens/Art/pdf-target-analysis-optic.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -3590,7 +3647,7 @@
       },
       "States": {
         "2": {
-          "GUID": "50803f",
+          "GUID": "508040",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 0.71,
@@ -3612,9 +3669,9 @@
             "z": 0.0
           },
           "ColorDiffuse": {
-            "r": 1.0,
-            "g": 1.0,
-            "b": 1.0
+            "r": 0.255,
+            "g": 0.255,
+            "b": 0.255
           },
           "Tags": [],
           "LayoutGroupSortIndex": 0,
@@ -3632,7 +3689,7 @@
           "HideWhenFaceDown": false,
           "Hands": false,
           "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Tokens/Art/target-analysis-optic-2.png",
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Tokens/Art/pdf-target-analysis-optic.png",
             "ImageSecondaryURL": "",
             "ImageScalar": 1.0,
             "WidthScale": 0.0,
@@ -3647,7 +3704,7 @@
       }
     },
     {
-      "GUID": "508040",
+      "GUID": "508041",
       "Name": "Custom_Token",
       "Transform": {
         "posX": 2.13,
@@ -3689,7 +3746,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Tokens/Art/high-intensity-markerlight.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Tokens/Art/pdf-high-intensity-markerlight.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -3702,7 +3759,7 @@
       },
       "States": {
         "2": {
-          "GUID": "508041",
+          "GUID": "508042",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 2.13,
@@ -3724,9 +3781,9 @@
             "z": 0.0
           },
           "ColorDiffuse": {
-            "r": 1.0,
-            "g": 1.0,
-            "b": 1.0
+            "r": 0.255,
+            "g": 0.255,
+            "b": 0.255
           },
           "Tags": [],
           "LayoutGroupSortIndex": 0,
@@ -3744,7 +3801,7 @@
           "HideWhenFaceDown": false,
           "Hands": false,
           "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Tokens/Art/high-intensity-markerlight-2.png",
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Tokens/Art/pdf-high-intensity-markerlight.png",
             "ImageSecondaryURL": "",
             "ImageScalar": 1.0,
             "WidthScale": 0.0,
@@ -3759,7 +3816,7 @@
       }
     },
     {
-      "GUID": "508042",
+      "GUID": "508043",
       "Name": "Custom_Token",
       "Transform": {
         "posX": 3.55,
@@ -3801,7 +3858,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Tokens/Art/photon-grenade.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Tokens/Art/pdf-photon-grenade.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -3814,7 +3871,7 @@
       },
       "States": {
         "2": {
-          "GUID": "508043",
+          "GUID": "508044",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 3.55,
@@ -3836,9 +3893,9 @@
             "z": 0.0
           },
           "ColorDiffuse": {
-            "r": 1.0,
-            "g": 1.0,
-            "b": 1.0
+            "r": 0.255,
+            "g": 0.255,
+            "b": 0.255
           },
           "Tags": [],
           "LayoutGroupSortIndex": 0,
@@ -3856,7 +3913,7 @@
           "HideWhenFaceDown": false,
           "Hands": false,
           "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Tokens/Art/photon-grenade-2.png",
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Tokens/Art/pdf-photon-grenade.png",
             "ImageSecondaryURL": "",
             "ImageScalar": 1.0,
             "WidthScale": 0.0,
@@ -3871,7 +3928,7 @@
       }
     },
     {
-      "GUID": "508044",
+      "GUID": "508045",
       "Name": "Custom_Token",
       "Transform": {
         "posX": 4.97,
@@ -3913,7 +3970,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Tokens/Art/orbital-survey-uplink.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Tokens/Art/pdf-orbital-survey-uplink.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -3926,7 +3983,7 @@
       },
       "States": {
         "2": {
-          "GUID": "508045",
+          "GUID": "508046",
           "Name": "Custom_Token",
           "Transform": {
             "posX": 4.97,
@@ -3948,9 +4005,9 @@
             "z": 0.0
           },
           "ColorDiffuse": {
-            "r": 1.0,
-            "g": 1.0,
-            "b": 1.0
+            "r": 0.255,
+            "g": 0.255,
+            "b": 0.255
           },
           "Tags": [],
           "LayoutGroupSortIndex": 0,
@@ -3968,7 +4025,7 @@
           "HideWhenFaceDown": false,
           "Hands": false,
           "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Tokens/Art/orbital-survey-uplink-2.png",
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/pathfinders/Tokens/Art/pdf-orbital-survey-uplink.png",
             "ImageSecondaryURL": "",
             "ImageScalar": 1.0,
             "WidthScale": 0.0,

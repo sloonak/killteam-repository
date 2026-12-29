@@ -31,7 +31,7 @@
         "scaleZ": 1.27
       },
       "Nickname": "Kommandos - Operatives",
-      "Description": "[FB9569]KOMMANDOS[-]   /   11 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
+      "Description": "[FF793F]KOMMANDOS[-]   /   11 cards   /   EN\nRight-click to search. Hold Alt to inspect. Press F to flip.",
       "GMNotes": "https://assets.warhammer-community.com/eng_17-06_kill_team_team_rules_kommandos_online_rules-ova8v1kjds-ds3ouz4k04.pdf",
       "AltLookAngle": {
         "x": 0.0,
@@ -61,12 +61,12 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "4401": {
-          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/Face-01.jpg",
-          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/Back-01.jpg",
+          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/PDF-Face-01.jpg",
+          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/PDF-Back-01.jpg",
           "NumWidth": 3,
           "NumHeight": 4,
-          "BackIsHidden": true,
-          "UniqueBack": false,
+          "BackIsHidden": false,
+          "UniqueBack": true,
           "Type": 0
         }
       },
@@ -99,7 +99,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Kommando Boss Nob",
-          "Description": "[FB9569]KOMMANDOS[-]   /   Operatives   /   PDF p. 1\nKrumpin' Time · GET IT DUN! · 1AP",
+          "Description": "[FF793F]KOMMANDOS[-]   /   Operatives   /   PDF p. 1",
           "GMNotes": "https://assets.warhammer-community.com/eng_17-06_kill_team_team_rules_kommandos_online_rules-ova8v1kjds-ds3ouz4k04.pdf#page=1",
           "AltLookAngle": {
             "x": 0.0,
@@ -130,12 +130,12 @@
           "CardID": 440100,
           "CustomDeck": {
             "4401": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/PDF-Back-01.jpg",
               "NumWidth": 3,
               "NumHeight": 4,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -155,7 +155,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Kommando Bomb Squig",
-          "Description": "[FB9569]KOMMANDOS[-]   /   Operatives   /   PDF p. 1\nExplosive · Boom! · Stoopid · Expendable",
+          "Description": "[FF793F]KOMMANDOS[-]   /   Operatives   /   PDF p. 1\nF to flip   /   PDF p. 1",
           "GMNotes": "https://assets.warhammer-community.com/eng_17-06_kill_team_team_rules_kommandos_online_rules-ova8v1kjds-ds3ouz4k04.pdf#page=1",
           "AltLookAngle": {
             "x": 0.0,
@@ -186,12 +186,12 @@
           "CardID": 440101,
           "CustomDeck": {
             "4401": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/PDF-Back-01.jpg",
               "NumWidth": 3,
               "NumHeight": 4,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -211,7 +211,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Kommando Boy",
-          "Description": "[FB9569]KOMMANDOS[-]   /   Operatives   /   PDF p. 1\nTaktical Wot-notz",
+          "Description": "[FF793F]KOMMANDOS[-]   /   Operatives   /   PDF p. 1",
           "GMNotes": "https://assets.warhammer-community.com/eng_17-06_kill_team_team_rules_kommandos_online_rules-ova8v1kjds-ds3ouz4k04.pdf#page=1",
           "AltLookAngle": {
             "x": 0.0,
@@ -242,12 +242,12 @@
           "CardID": 440102,
           "CustomDeck": {
             "4401": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/PDF-Back-01.jpg",
               "NumWidth": 3,
               "NumHeight": 4,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -267,7 +267,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Kommando Breacha Boy",
-          "Description": "[FB9569]KOMMANDOS[-]   /   Operatives   /   PDF p. 2\nBREACH · 1AP",
+          "Description": "[FF793F]KOMMANDOS[-]   /   Operatives   /   PDF p. 2",
           "GMNotes": "https://assets.warhammer-community.com/eng_17-06_kill_team_team_rules_kommandos_online_rules-ova8v1kjds-ds3ouz4k04.pdf#page=2",
           "AltLookAngle": {
             "x": 0.0,
@@ -298,12 +298,12 @@
           "CardID": 440103,
           "CustomDeck": {
             "4401": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/PDF-Back-01.jpg",
               "NumWidth": 3,
               "NumHeight": 4,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -323,7 +323,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Kommando Burna Boy",
-          "Description": "[FB9569]KOMMANDOS[-]   /   Operatives   /   PDF p. 2",
+          "Description": "[FF793F]KOMMANDOS[-]   /   Operatives   /   PDF p. 2",
           "GMNotes": "https://assets.warhammer-community.com/eng_17-06_kill_team_team_rules_kommandos_online_rules-ova8v1kjds-ds3ouz4k04.pdf#page=2",
           "AltLookAngle": {
             "x": 0.0,
@@ -354,12 +354,12 @@
           "CardID": 440104,
           "CustomDeck": {
             "4401": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/PDF-Back-01.jpg",
               "NumWidth": 3,
               "NumHeight": 4,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -379,7 +379,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Kommando Comms Boy",
-          "Description": "[FB9569]KOMMANDOS[-]   /   Operatives   /   PDF p. 2\nGot a Plan, Ladz · LISTEN IN · 1AP",
+          "Description": "[FF793F]KOMMANDOS[-]   /   Operatives   /   PDF p. 2",
           "GMNotes": "https://assets.warhammer-community.com/eng_17-06_kill_team_team_rules_kommandos_online_rules-ova8v1kjds-ds3ouz4k04.pdf#page=2",
           "AltLookAngle": {
             "x": 0.0,
@@ -410,12 +410,12 @@
           "CardID": 440105,
           "CustomDeck": {
             "4401": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/PDF-Back-01.jpg",
               "NumWidth": 3,
               "NumHeight": 4,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -435,7 +435,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Kommando Dakka Boy",
-          "Description": "[FB9569]KOMMANDOS[-]   /   Operatives   /   PDF p. 2\nDAKKA DASH · 1AP",
+          "Description": "[FF793F]KOMMANDOS[-]   /   Operatives   /   PDF p. 2",
           "GMNotes": "https://assets.warhammer-community.com/eng_17-06_kill_team_team_rules_kommandos_online_rules-ova8v1kjds-ds3ouz4k04.pdf#page=2",
           "AltLookAngle": {
             "x": 0.0,
@@ -466,12 +466,12 @@
           "CardID": 440106,
           "CustomDeck": {
             "4401": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/PDF-Back-01.jpg",
               "NumWidth": 3,
               "NumHeight": 4,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -491,7 +491,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Kommando Grot",
-          "Description": "[FB9569]KOMMANDOS[-]   /   Operatives   /   PDF p. 3\nSneaky Zogger · GRAPPLING HOOK · 1AP",
+          "Description": "[FF793F]KOMMANDOS[-]   /   Operatives   /   PDF p. 3",
           "GMNotes": "https://assets.warhammer-community.com/eng_17-06_kill_team_team_rules_kommandos_online_rules-ova8v1kjds-ds3ouz4k04.pdf#page=3",
           "AltLookAngle": {
             "x": 0.0,
@@ -522,12 +522,12 @@
           "CardID": 440107,
           "CustomDeck": {
             "4401": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/PDF-Back-01.jpg",
               "NumWidth": 3,
               "NumHeight": 4,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -547,7 +547,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Kommando Rokkit Boy",
-          "Description": "[FB9569]KOMMANDOS[-]   /   Operatives   /   PDF p. 3",
+          "Description": "[FF793F]KOMMANDOS[-]   /   Operatives   /   PDF p. 3",
           "GMNotes": "https://assets.warhammer-community.com/eng_17-06_kill_team_team_rules_kommandos_online_rules-ova8v1kjds-ds3ouz4k04.pdf#page=3",
           "AltLookAngle": {
             "x": 0.0,
@@ -578,12 +578,12 @@
           "CardID": 440108,
           "CustomDeck": {
             "4401": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/PDF-Back-01.jpg",
               "NumWidth": 3,
               "NumHeight": 4,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -603,7 +603,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Kommando Slasha Boy",
-          "Description": "[FB9569]KOMMANDOS[-]   /   Operatives   /   PDF p. 3\nDat All You Got?",
+          "Description": "[FF793F]KOMMANDOS[-]   /   Operatives   /   PDF p. 3",
           "GMNotes": "https://assets.warhammer-community.com/eng_17-06_kill_team_team_rules_kommandos_online_rules-ova8v1kjds-ds3ouz4k04.pdf#page=3",
           "AltLookAngle": {
             "x": 0.0,
@@ -634,12 +634,12 @@
           "CardID": 440109,
           "CustomDeck": {
             "4401": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/PDF-Back-01.jpg",
               "NumWidth": 3,
               "NumHeight": 4,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -659,7 +659,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Kommando Snipa Boy",
-          "Description": "[FB9569]KOMMANDOS[-]   /   Operatives   /   PDF p. 3\nConcealed Position",
+          "Description": "[FF793F]KOMMANDOS[-]   /   Operatives   /   PDF p. 3",
           "GMNotes": "https://assets.warhammer-community.com/eng_17-06_kill_team_team_rules_kommandos_online_rules-ova8v1kjds-ds3ouz4k04.pdf#page=3",
           "AltLookAngle": {
             "x": 0.0,
@@ -690,12 +690,12 @@
           "CardID": 440110,
           "CustomDeck": {
             "4401": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/Face-01.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/Back-01.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/PDF-Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/PDF-Back-01.jpg",
               "NumWidth": 3,
               "NumHeight": 4,
-              "BackIsHidden": true,
-              "UniqueBack": false,
+              "BackIsHidden": false,
+              "UniqueBack": true,
               "Type": 0
             }
           }
@@ -717,7 +717,7 @@
         "scaleZ": 1.27
       },
       "Nickname": "Kommandos - Faction Rules",
-      "Description": "[73CAFA]KOMMANDOS[-]   /   3 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
+      "Description": "[FF793F]KOMMANDOS[-]   /   3 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
       "GMNotes": "https://assets.warhammer-community.com/eng_17-06_kill_team_team_rules_kommandos_online_rules-ova8v1kjds-ds3ouz4k04.pdf",
       "AltLookAngle": {
         "x": 0.0,
@@ -747,8 +747,8 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "4402": {
-          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/Face-02.jpg",
-          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/Back-02.jpg",
+          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/PDF-Face-02.jpg",
+          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/PDF-Back-02.jpg",
           "NumWidth": 2,
           "NumHeight": 2,
           "BackIsHidden": true,
@@ -776,8 +776,8 @@
             "scaleY": 1.0,
             "scaleZ": 1.27
           },
-          "Nickname": "Operative index",
-          "Description": "[73CAFA]KOMMANDOS[-]   /   Faction rules   /   PDF p. 4\nINFILTRATION, SEEK & DESTROY",
+          "Nickname": "Kommandos Kill Team",
+          "Description": "[FF793F]KOMMANDOS[-]   /   Faction rules   /   PDF p. 4",
           "GMNotes": "https://assets.warhammer-community.com/eng_17-06_kill_team_team_rules_kommandos_online_rules-ova8v1kjds-ds3ouz4k04.pdf#page=4",
           "AltLookAngle": {
             "x": 0.0,
@@ -808,8 +808,8 @@
           "CardID": 440200,
           "CustomDeck": {
             "4402": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/Face-02.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/Back-02.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/PDF-Face-02.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/PDF-Back-02.jpg",
               "NumWidth": 2,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -833,7 +833,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Throat Slittas",
-          "Description": "[73CAFA]KOMMANDOS[-]   /   Faction rules   /   PDF p. 4\nCharge from Conceal / Except Bomb Squig",
+          "Description": "[FF793F]KOMMANDOS[-]   /   Faction rules   /   PDF p. 4",
           "GMNotes": "https://assets.warhammer-community.com/eng_17-06_kill_team_team_rules_kommandos_online_rules-ova8v1kjds-ds3ouz4k04.pdf#page=4",
           "AltLookAngle": {
             "x": 0.0,
@@ -864,8 +864,8 @@
           "CardID": 440201,
           "CustomDeck": {
             "4402": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/Face-02.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/Back-02.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/PDF-Face-02.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/PDF-Back-02.jpg",
               "NumWidth": 2,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -888,8 +888,8 @@
             "scaleY": 1.0,
             "scaleZ": 1.27
           },
-          "Nickname": "Token guide",
-          "Description": "[73CAFA]KOMMANDOS[-]   /   Faction rules   /   PDF p. 4\nNUMBER KEYS   /   SWITCH STATES",
+          "Nickname": "Marker/Token Guide",
+          "Description": "[FF793F]KOMMANDOS[-]   /   Faction rules   /   PDF p. 4",
           "GMNotes": "https://assets.warhammer-community.com/eng_17-06_kill_team_team_rules_kommandos_online_rules-ova8v1kjds-ds3ouz4k04.pdf#page=4",
           "AltLookAngle": {
             "x": 0.0,
@@ -920,8 +920,8 @@
           "CardID": 440202,
           "CustomDeck": {
             "4402": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/Face-02.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/Back-02.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/PDF-Face-02.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/PDF-Back-02.jpg",
               "NumWidth": 2,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -947,7 +947,7 @@
         "scaleZ": 1.27
       },
       "Nickname": "Kommandos - Strategy Ploys",
-      "Description": "[60DFC8]KOMMANDOS[-]   /   4 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
+      "Description": "[FF793F]KOMMANDOS[-]   /   4 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
       "GMNotes": "https://assets.warhammer-community.com/eng_17-06_kill_team_team_rules_kommandos_online_rules-ova8v1kjds-ds3ouz4k04.pdf",
       "AltLookAngle": {
         "x": 0.0,
@@ -977,8 +977,8 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "4403": {
-          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/Face-03.jpg",
-          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/Back-03.jpg",
+          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/PDF-Face-03.jpg",
+          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/PDF-Back-03.jpg",
           "NumWidth": 3,
           "NumHeight": 2,
           "BackIsHidden": true,
@@ -1008,7 +1008,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Dakka! Dakka! Dakka!",
-          "Description": "[60DFC8]KOMMANDOS[-]   /   Strategy ploys   /   PDF p. 4\nShooting / Punishing",
+          "Description": "[FF793F]KOMMANDOS[-]   /   Strategy ploys   /   PDF p. 4",
           "GMNotes": "https://assets.warhammer-community.com/eng_17-06_kill_team_team_rules_kommandos_online_rules-ova8v1kjds-ds3ouz4k04.pdf#page=4",
           "AltLookAngle": {
             "x": 0.0,
@@ -1039,8 +1039,8 @@
           "CardID": 440300,
           "CustomDeck": {
             "4403": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/Face-03.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/Back-03.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/PDF-Face-03.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/PDF-Back-03.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1064,7 +1064,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Waaagh!",
-          "Description": "[60DFC8]KOMMANDOS[-]   /   Strategy ploys   /   PDF p. 5\nMelee / Balanced",
+          "Description": "[FF793F]KOMMANDOS[-]   /   Strategy ploys   /   PDF p. 5",
           "GMNotes": "https://assets.warhammer-community.com/eng_17-06_kill_team_team_rules_kommandos_online_rules-ova8v1kjds-ds3ouz4k04.pdf#page=5",
           "AltLookAngle": {
             "x": 0.0,
@@ -1095,8 +1095,8 @@
           "CardID": 440301,
           "CustomDeck": {
             "4403": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/Face-03.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/Back-03.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/PDF-Face-03.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/PDF-Back-03.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1120,7 +1120,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Skulk About",
-          "Description": "[60DFC8]KOMMANDOS[-]   /   Strategy ploys   /   PDF p. 5\nConceal / Keep a save",
+          "Description": "[FF793F]KOMMANDOS[-]   /   Strategy ploys   /   PDF p. 5",
           "GMNotes": "https://assets.warhammer-community.com/eng_17-06_kill_team_team_rules_kommandos_online_rules-ova8v1kjds-ds3ouz4k04.pdf#page=5",
           "AltLookAngle": {
             "x": 0.0,
@@ -1151,8 +1151,8 @@
           "CardID": 440302,
           "CustomDeck": {
             "4403": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/Face-03.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/Back-03.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/PDF-Face-03.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/PDF-Back-03.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1176,7 +1176,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Sssshhhh!",
-          "Description": "[60DFC8]KOMMANDOS[-]   /   Strategy ploys   /   PDF p. 5\nAfter TP 1 / Dash if untargetable or hidden past 6″",
+          "Description": "[FF793F]KOMMANDOS[-]   /   Strategy ploys   /   PDF p. 5",
           "GMNotes": "https://assets.warhammer-community.com/eng_17-06_kill_team_team_rules_kommandos_online_rules-ova8v1kjds-ds3ouz4k04.pdf#page=5",
           "AltLookAngle": {
             "x": 0.0,
@@ -1207,8 +1207,8 @@
           "CardID": 440303,
           "CustomDeck": {
             "4403": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/Face-03.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/Back-03.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/PDF-Face-03.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/PDF-Back-03.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1234,7 +1234,7 @@
         "scaleZ": 1.27
       },
       "Nickname": "Kommandos - Firefight Ploys",
-      "Description": "[FFCC6E]KOMMANDOS[-]   /   4 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
+      "Description": "[FF793F]KOMMANDOS[-]   /   4 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
       "GMNotes": "https://assets.warhammer-community.com/eng_17-06_kill_team_team_rules_kommandos_online_rules-ova8v1kjds-ds3ouz4k04.pdf",
       "AltLookAngle": {
         "x": 0.0,
@@ -1264,8 +1264,8 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "4404": {
-          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/Face-04.jpg",
-          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/Back-04.jpg",
+          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/PDF-Face-04.jpg",
+          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/PDF-Back-04.jpg",
           "NumWidth": 3,
           "NumHeight": 2,
           "BackIsHidden": true,
@@ -1295,7 +1295,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Just A Scratch",
-          "Description": "[FFCC6E]KOMMANDOS[-]   /   Firefight ploys   /   PDF p. 5\nCancel normal damage",
+          "Description": "[FF793F]KOMMANDOS[-]   /   Firefight ploys   /   PDF p. 5",
           "GMNotes": "https://assets.warhammer-community.com/eng_17-06_kill_team_team_rules_kommandos_online_rules-ova8v1kjds-ds3ouz4k04.pdf#page=5",
           "AltLookAngle": {
             "x": 0.0,
@@ -1326,8 +1326,8 @@
           "CardID": 440400,
           "CustomDeck": {
             "4404": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/Face-04.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/Back-04.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/PDF-Face-04.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/PDF-Back-04.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1351,7 +1351,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Krump 'Em!",
-          "Description": "[FFCC6E]KOMMANDOS[-]   /   Firefight ploys   /   PDF p. 6\nEnd of Firefight / Free Fight",
+          "Description": "[FF793F]KOMMANDOS[-]   /   Firefight ploys   /   PDF p. 6",
           "GMNotes": "https://assets.warhammer-community.com/eng_17-06_kill_team_team_rules_kommandos_online_rules-ova8v1kjds-ds3ouz4k04.pdf#page=6",
           "AltLookAngle": {
             "x": 0.0,
@@ -1382,8 +1382,8 @@
           "CardID": 440401,
           "CustomDeck": {
             "4404": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/Face-04.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/Back-04.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/PDF-Face-04.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/PDF-Back-04.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1407,7 +1407,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Kunnin' But Brutal",
-          "Description": "[FFCC6E]KOMMANDOS[-]   /   Firefight ploys   /   PDF p. 6\nConcealed Charge / Upgrade first strike",
+          "Description": "[FF793F]KOMMANDOS[-]   /   Firefight ploys   /   PDF p. 6",
           "GMNotes": "https://assets.warhammer-community.com/eng_17-06_kill_team_team_rules_kommandos_online_rules-ova8v1kjds-ds3ouz4k04.pdf#page=6",
           "AltLookAngle": {
             "x": 0.0,
@@ -1438,8 +1438,8 @@
           "CardID": 440402,
           "CustomDeck": {
             "4404": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/Face-04.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/Back-04.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/PDF-Face-04.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/PDF-Back-04.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1463,7 +1463,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Shake It Off",
-          "Description": "[FFCC6E]KOMMANDOS[-]   /   Firefight ploys   /   PDF p. 6\nIgnore APL changes",
+          "Description": "[FF793F]KOMMANDOS[-]   /   Firefight ploys   /   PDF p. 6",
           "GMNotes": "https://assets.warhammer-community.com/eng_17-06_kill_team_team_rules_kommandos_online_rules-ova8v1kjds-ds3ouz4k04.pdf#page=6",
           "AltLookAngle": {
             "x": 0.0,
@@ -1494,8 +1494,8 @@
           "CardID": 440403,
           "CustomDeck": {
             "4404": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/Face-04.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/Back-04.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/PDF-Face-04.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/PDF-Back-04.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1521,7 +1521,7 @@
         "scaleZ": 1.27
       },
       "Nickname": "Kommandos - Faction Equipment",
-      "Description": "[B1A9FF]KOMMANDOS[-]   /   4 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
+      "Description": "[FF793F]KOMMANDOS[-]   /   4 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
       "GMNotes": "https://assets.warhammer-community.com/eng_17-06_kill_team_team_rules_kommandos_online_rules-ova8v1kjds-ds3ouz4k04.pdf",
       "AltLookAngle": {
         "x": 0.0,
@@ -1551,8 +1551,8 @@
       "SidewaysCard": false,
       "CustomDeck": {
         "4405": {
-          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/Face-05.jpg",
-          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/Back-05.jpg",
+          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/PDF-Face-05.jpg",
+          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/PDF-Back-05.jpg",
           "NumWidth": 3,
           "NumHeight": 2,
           "BackIsHidden": true,
@@ -1582,7 +1582,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Choppas",
-          "Description": "[B1A9FF]KOMMANDOS[-]   /   Faction equipment   /   PDF p. 6\nChoppa / 3 dice, 3+, 4/5",
+          "Description": "[FF793F]KOMMANDOS[-]   /   Faction equipment   /   PDF p. 6",
           "GMNotes": "https://assets.warhammer-community.com/eng_17-06_kill_team_team_rules_kommandos_online_rules-ova8v1kjds-ds3ouz4k04.pdf#page=6",
           "AltLookAngle": {
             "x": 0.0,
@@ -1613,8 +1613,8 @@
           "CardID": 440500,
           "CustomDeck": {
             "4405": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/Face-05.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/Back-05.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/PDF-Face-05.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/PDF-Back-05.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1638,7 +1638,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Dynamite",
-          "Description": "[B1A9FF]KOMMANDOS[-]   /   Faction equipment   /   PDF p. 7\nOnce per battle / Explosive attack",
+          "Description": "[FF793F]KOMMANDOS[-]   /   Faction equipment   /   PDF p. 7",
           "GMNotes": "https://assets.warhammer-community.com/eng_17-06_kill_team_team_rules_kommandos_online_rules-ova8v1kjds-ds3ouz4k04.pdf#page=7",
           "AltLookAngle": {
             "x": 0.0,
@@ -1669,8 +1669,8 @@
           "CardID": 440501,
           "CustomDeck": {
             "4405": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/Face-05.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/Back-05.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/PDF-Face-05.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/PDF-Back-05.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1694,7 +1694,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Harpoon",
-          "Description": "[B1A9FF]KOMMANDOS[-]   /   Faction equipment   /   PDF p. 7\nHarpoon / Lethal 5+ and Stun",
+          "Description": "[FF793F]KOMMANDOS[-]   /   Faction equipment   /   PDF p. 7",
           "GMNotes": "https://assets.warhammer-community.com/eng_17-06_kill_team_team_rules_kommandos_online_rules-ova8v1kjds-ds3ouz4k04.pdf#page=7",
           "AltLookAngle": {
             "x": 0.0,
@@ -1725,8 +1725,8 @@
           "CardID": 440502,
           "CustomDeck": {
             "4405": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/Face-05.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/Back-05.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/PDF-Face-05.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/PDF-Back-05.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1750,7 +1750,7 @@
             "scaleZ": 1.27
           },
           "Nickname": "Collapsible Stocks",
-          "Description": "[B1A9FF]KOMMANDOS[-]   /   Faction equipment   /   PDF p. 7\nShokka pistol or slugga / Drop Range",
+          "Description": "[FF793F]KOMMANDOS[-]   /   Faction equipment   /   PDF p. 7",
           "GMNotes": "https://assets.warhammer-community.com/eng_17-06_kill_team_team_rules_kommandos_online_rules-ova8v1kjds-ds3ouz4k04.pdf#page=7",
           "AltLookAngle": {
             "x": 0.0,
@@ -1781,8 +1781,8 @@
           "CardID": 440503,
           "CustomDeck": {
             "4405": {
-              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/Face-05.jpg",
-              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/Back-05.jpg",
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/PDF-Face-05.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Art/PDF-Back-05.jpg",
               "NumWidth": 3,
               "NumHeight": 2,
               "BackIsHidden": true,
@@ -1836,7 +1836,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Tokens/Art/explosives.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Tokens/Art/pdf-explosives.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -1871,9 +1871,9 @@
             "z": 0.0
           },
           "ColorDiffuse": {
-            "r": 1.0,
-            "g": 1.0,
-            "b": 1.0
+            "r": 0.255,
+            "g": 0.255,
+            "b": 0.255
           },
           "Tags": [],
           "LayoutGroupSortIndex": 0,
@@ -1891,7 +1891,7 @@
           "HideWhenFaceDown": false,
           "Hands": false,
           "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Tokens/Art/explosives-2.png",
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Tokens/Art/pdf-explosives.png",
             "ImageSecondaryURL": "",
             "ImageScalar": 1.0,
             "WidthScale": 0.0,
@@ -1948,7 +1948,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Tokens/Art/dynamite.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Tokens/Art/pdf-dynamite.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -1983,9 +1983,9 @@
             "z": 0.0
           },
           "ColorDiffuse": {
-            "r": 1.0,
-            "g": 1.0,
-            "b": 1.0
+            "r": 0.255,
+            "g": 0.255,
+            "b": 0.255
           },
           "Tags": [],
           "LayoutGroupSortIndex": 0,
@@ -2003,7 +2003,7 @@
           "HideWhenFaceDown": false,
           "Hands": false,
           "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Tokens/Art/dynamite-2.png",
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Tokens/Art/pdf-dynamite.png",
             "ImageSecondaryURL": "",
             "ImageScalar": 1.0,
             "WidthScale": 0.0,
@@ -2060,7 +2060,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Tokens/Art/stun-grenade.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Tokens/Art/pdf-stun-grenade.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -2095,9 +2095,9 @@
             "z": 0.0
           },
           "ColorDiffuse": {
-            "r": 1.0,
-            "g": 1.0,
-            "b": 1.0
+            "r": 0.255,
+            "g": 0.255,
+            "b": 0.255
           },
           "Tags": [],
           "LayoutGroupSortIndex": 0,
@@ -2115,7 +2115,7 @@
           "HideWhenFaceDown": false,
           "Hands": false,
           "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Tokens/Art/stun-grenade-2.png",
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Tokens/Art/pdf-stun-grenade.png",
             "ImageSecondaryURL": "",
             "ImageScalar": 1.0,
             "WidthScale": 0.0,
@@ -2172,7 +2172,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Tokens/Art/breach-marker.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Tokens/Art/pdf-breach-marker.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -2227,7 +2227,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Tokens/Art/harpoon.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Tokens/Art/pdf-harpoon.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -2262,9 +2262,9 @@
             "z": 0.0
           },
           "ColorDiffuse": {
-            "r": 1.0,
-            "g": 1.0,
-            "b": 1.0
+            "r": 0.255,
+            "g": 0.255,
+            "b": 0.255
           },
           "Tags": [],
           "LayoutGroupSortIndex": 0,
@@ -2282,7 +2282,7 @@
           "HideWhenFaceDown": false,
           "Hands": false,
           "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Tokens/Art/harpoon-2.png",
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Tokens/Art/pdf-harpoon.png",
             "ImageSecondaryURL": "",
             "ImageScalar": 1.0,
             "WidthScale": 0.0,
@@ -2339,7 +2339,7 @@
       "HideWhenFaceDown": false,
       "Hands": false,
       "CustomImage": {
-        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Tokens/Art/smoke-grenade.png",
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Tokens/Art/pdf-smoke-grenade.png",
         "ImageSecondaryURL": "",
         "ImageScalar": 1.0,
         "WidthScale": 0.0,
@@ -2374,9 +2374,9 @@
             "z": 0.0
           },
           "ColorDiffuse": {
-            "r": 1.0,
-            "g": 1.0,
-            "b": 1.0
+            "r": 0.255,
+            "g": 0.255,
+            "b": 0.255
           },
           "Tags": [],
           "LayoutGroupSortIndex": 0,
@@ -2394,7 +2394,7 @@
           "HideWhenFaceDown": false,
           "Hands": false,
           "CustomImage": {
-            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Tokens/Art/smoke-grenade-2.png",
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/kommandos/Tokens/Art/pdf-smoke-grenade.png",
             "ImageSecondaryURL": "",
             "ImageScalar": 1.0,
             "WidthScale": 0.0,
