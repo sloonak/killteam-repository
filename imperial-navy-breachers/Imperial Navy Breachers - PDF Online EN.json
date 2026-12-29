@@ -1,0 +1,1854 @@
+{
+  "SaveName": "",
+  "Date": "",
+  "VersionNumber": "",
+  "GameMode": "",
+  "GameType": "",
+  "GameComplexity": "",
+  "Tags": [],
+  "Gravity": 0.5,
+  "PlayArea": 0.5,
+  "Table": "",
+  "Sky": "",
+  "Note": "",
+  "TabStates": {},
+  "LuaScript": "",
+  "LuaScriptState": "",
+  "XmlUI": "",
+  "ObjectStates": [
+    {
+      "GUID": "50d000",
+      "Name": "DeckCustom",
+      "Transform": {
+        "posX": -6.3,
+        "posY": 1.5,
+        "posZ": 1.35,
+        "rotX": 0.0,
+        "rotY": 180.0,
+        "rotZ": 0.0,
+        "scaleX": 1.27,
+        "scaleY": 1.0,
+        "scaleZ": 1.27
+      },
+      "Nickname": "Imperial Navy Breachers - Operatives",
+      "Description": "[60DFC8]IMPERIAL NAVY BREACHERS[-]   /   11 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
+      "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_imperial_navy_breachers-e8pz95sg80-n949wv0uht.pdf",
+      "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "ColorDiffuse": {
+        "r": 0.713235259,
+        "g": 0.713235259,
+        "b": 0.713235259
+      },
+      "Tags": [],
+      "LayoutGroupSortIndex": 0,
+      "Value": 0,
+      "Locked": false,
+      "Grid": true,
+      "Snap": true,
+      "IgnoreFoW": false,
+      "MeasureMovement": false,
+      "DragSelectable": true,
+      "Autoraise": true,
+      "Sticky": true,
+      "Tooltip": true,
+      "GridProjection": false,
+      "HideWhenFaceDown": true,
+      "Hands": false,
+      "SidewaysCard": false,
+      "CustomDeck": {
+        "4131": {
+          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/imperial-navy-breachers/Art/Face-01.jpg",
+          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/imperial-navy-breachers/Art/Back-01.jpg",
+          "NumWidth": 3,
+          "NumHeight": 4,
+          "BackIsHidden": true,
+          "UniqueBack": false,
+          "Type": 0
+        }
+      },
+      "DeckIDs": [
+        413100,
+        413101,
+        413102,
+        413103,
+        413104,
+        413105,
+        413106,
+        413107,
+        413108,
+        413109,
+        413110
+      ],
+      "ContainedObjects": [
+        {
+          "GUID": "50d001",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0,
+            "posY": 1.5,
+            "posZ": 0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Navis Sergeant-At-Arms",
+          "Description": "[60DFC8]IMPERIAL NAVY BREACHERS[-]   /   Operatives   /   PDF p. 1\nCommand Breach",
+          "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_imperial_navy_breachers-e8pz95sg80-n949wv0uht.pdf#page=1",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CardID": 413100,
+          "CustomDeck": {
+            "4131": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/imperial-navy-breachers/Art/Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/imperial-navy-breachers/Art/Back-01.jpg",
+              "NumWidth": 3,
+              "NumHeight": 4,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          }
+        },
+        {
+          "GUID": "50d002",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0,
+            "posY": 1.5,
+            "posZ": 0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Navis Armsman",
+          "Description": "[60DFC8]IMPERIAL NAVY BREACHERS[-]   /   Operatives   /   PDF p. 1\nGroup Activation",
+          "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_imperial_navy_breachers-e8pz95sg80-n949wv0uht.pdf#page=1",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CardID": 413101,
+          "CustomDeck": {
+            "4131": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/imperial-navy-breachers/Art/Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/imperial-navy-breachers/Art/Back-01.jpg",
+              "NumWidth": 3,
+              "NumHeight": 4,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          }
+        },
+        {
+          "GUID": "50d003",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0,
+            "posY": 1.5,
+            "posZ": 0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Navis Axejack",
+          "Description": "[60DFC8]IMPERIAL NAVY BREACHERS[-]   /   Operatives   /   PDF p. 1\nEmboldened",
+          "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_imperial_navy_breachers-e8pz95sg80-n949wv0uht.pdf#page=1",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CardID": 413102,
+          "CustomDeck": {
+            "4131": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/imperial-navy-breachers/Art/Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/imperial-navy-breachers/Art/Back-01.jpg",
+              "NumWidth": 3,
+              "NumHeight": 4,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          }
+        },
+        {
+          "GUID": "50d004",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0,
+            "posY": 1.5,
+            "posZ": 0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Navis C.A.T. Unit",
+          "Description": "[60DFC8]IMPERIAL NAVY BREACHERS[-]   /   Operatives   /   PDF p. 2\nMachine · Expendable · SPOT · 1AP",
+          "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_imperial_navy_breachers-e8pz95sg80-n949wv0uht.pdf#page=2",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CardID": 413103,
+          "CustomDeck": {
+            "4131": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/imperial-navy-breachers/Art/Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/imperial-navy-breachers/Art/Back-01.jpg",
+              "NumWidth": 3,
+              "NumHeight": 4,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          }
+        },
+        {
+          "GUID": "50d005",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0,
+            "posY": 1.5,
+            "posZ": 0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Navis Endurant",
+          "Description": "[60DFC8]IMPERIAL NAVY BREACHERS[-]   /   Operatives   /   PDF p. 2\nBreachwall · Shield · Disengage",
+          "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_imperial_navy_breachers-e8pz95sg80-n949wv0uht.pdf#page=2",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CardID": 413104,
+          "CustomDeck": {
+            "4131": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/imperial-navy-breachers/Art/Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/imperial-navy-breachers/Art/Back-01.jpg",
+              "NumWidth": 3,
+              "NumHeight": 4,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          }
+        },
+        {
+          "GUID": "50d006",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0,
+            "posY": 1.5,
+            "posZ": 0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Navis Gheistskull",
+          "Description": "[60DFC8]IMPERIAL NAVY BREACHERS[-]   /   Operatives   /   PDF p. 2\nMachine · Expendable · BOOST · 1AP",
+          "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_imperial_navy_breachers-e8pz95sg80-n949wv0uht.pdf#page=2",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CardID": 413105,
+          "CustomDeck": {
+            "4131": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/imperial-navy-breachers/Art/Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/imperial-navy-breachers/Art/Back-01.jpg",
+              "NumWidth": 3,
+              "NumHeight": 4,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          }
+        },
+        {
+          "GUID": "50d007",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0,
+            "posY": 1.5,
+            "posZ": 0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Navis Grenadier",
+          "Description": "[60DFC8]IMPERIAL NAVY BREACHERS[-]   /   Operatives   /   PDF p. 3\nGrenadier",
+          "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_imperial_navy_breachers-e8pz95sg80-n949wv0uht.pdf#page=3",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CardID": 413106,
+          "CustomDeck": {
+            "4131": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/imperial-navy-breachers/Art/Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/imperial-navy-breachers/Art/Back-01.jpg",
+              "NumWidth": 3,
+              "NumHeight": 4,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          }
+        },
+        {
+          "GUID": "50d008",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0,
+            "posY": 1.5,
+            "posZ": 0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Navis Gunner",
+          "Description": "[60DFC8]IMPERIAL NAVY BREACHERS[-]   /   Operatives   /   PDF p. 3",
+          "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_imperial_navy_breachers-e8pz95sg80-n949wv0uht.pdf#page=3",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CardID": 413107,
+          "CustomDeck": {
+            "4131": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/imperial-navy-breachers/Art/Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/imperial-navy-breachers/Art/Back-01.jpg",
+              "NumWidth": 3,
+              "NumHeight": 4,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          }
+        },
+        {
+          "GUID": "50d009",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0,
+            "posY": 1.5,
+            "posZ": 0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Navis Hatchcutter",
+          "Description": "[60DFC8]IMPERIAL NAVY BREACHERS[-]   /   Operatives   /   PDF p. 3\nWELD SHUT · 1AP · BREACH POINT · 1AP",
+          "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_imperial_navy_breachers-e8pz95sg80-n949wv0uht.pdf#page=3",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CardID": 413108,
+          "CustomDeck": {
+            "4131": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/imperial-navy-breachers/Art/Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/imperial-navy-breachers/Art/Back-01.jpg",
+              "NumWidth": 3,
+              "NumHeight": 4,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          }
+        },
+        {
+          "GUID": "50d00a",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0,
+            "posY": 1.5,
+            "posZ": 0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Navis Surveyor",
+          "Description": "[60DFC8]IMPERIAL NAVY BREACHERS[-]   /   Operatives   /   PDF p. 4\nWAYFIND · 1AP · REMOTE CONTROL · 1AP",
+          "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_imperial_navy_breachers-e8pz95sg80-n949wv0uht.pdf#page=4",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CardID": 413109,
+          "CustomDeck": {
+            "4131": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/imperial-navy-breachers/Art/Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/imperial-navy-breachers/Art/Back-01.jpg",
+              "NumWidth": 3,
+              "NumHeight": 4,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          }
+        },
+        {
+          "GUID": "50d00b",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0,
+            "posY": 1.5,
+            "posZ": 0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Navis Void-Jammer",
+          "Description": "[60DFC8]IMPERIAL NAVY BREACHERS[-]   /   Operatives   /   PDF p. 4\nDetonate · INTERFERENCE PULSE · 1AP",
+          "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_imperial_navy_breachers-e8pz95sg80-n949wv0uht.pdf#page=4",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CardID": 413110,
+          "CustomDeck": {
+            "4131": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/imperial-navy-breachers/Art/Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/imperial-navy-breachers/Art/Back-01.jpg",
+              "NumWidth": 3,
+              "NumHeight": 4,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "GUID": "50d00c",
+      "Name": "DeckCustom",
+      "Transform": {
+        "posX": 0.1,
+        "posY": 1.5,
+        "posZ": 4.35,
+        "rotX": 0.0,
+        "rotY": 180.0,
+        "rotZ": 0.0,
+        "scaleX": 1.27,
+        "scaleY": 1.0,
+        "scaleZ": 1.27
+      },
+      "Nickname": "Imperial Navy Breachers - Faction Rules",
+      "Description": "[F29FBB]IMPERIAL NAVY BREACHERS[-]   /   4 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
+      "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_imperial_navy_breachers-e8pz95sg80-n949wv0uht.pdf",
+      "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "ColorDiffuse": {
+        "r": 0.713235259,
+        "g": 0.713235259,
+        "b": 0.713235259
+      },
+      "Tags": [],
+      "LayoutGroupSortIndex": 0,
+      "Value": 0,
+      "Locked": false,
+      "Grid": true,
+      "Snap": true,
+      "IgnoreFoW": false,
+      "MeasureMovement": false,
+      "DragSelectable": true,
+      "Autoraise": true,
+      "Sticky": true,
+      "Tooltip": true,
+      "GridProjection": false,
+      "HideWhenFaceDown": true,
+      "Hands": false,
+      "SidewaysCard": false,
+      "CustomDeck": {
+        "4132": {
+          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/imperial-navy-breachers/Art/Face-02.jpg",
+          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/imperial-navy-breachers/Art/Back-02.jpg",
+          "NumWidth": 3,
+          "NumHeight": 2,
+          "BackIsHidden": true,
+          "UniqueBack": false,
+          "Type": 0
+        }
+      },
+      "DeckIDs": [
+        413200,
+        413201,
+        413202,
+        413203
+      ],
+      "ContainedObjects": [
+        {
+          "GUID": "50d00d",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0,
+            "posY": 1.5,
+            "posZ": 0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Operative index",
+          "Description": "[F29FBB]IMPERIAL NAVY BREACHERS[-]   /   Faction rules   /   PDF p. 5\nSECURITY, SEEK & DESTROY",
+          "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_imperial_navy_breachers-e8pz95sg80-n949wv0uht.pdf#page=5",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CardID": 413200,
+          "CustomDeck": {
+            "4132": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/imperial-navy-breachers/Art/Face-02.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/imperial-navy-breachers/Art/Back-02.jpg",
+              "NumWidth": 3,
+              "NumHeight": 2,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          }
+        },
+        {
+          "GUID": "50d00e",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0,
+            "posY": 1.5,
+            "posZ": 0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Void Armour",
+          "Description": "[F29FBB]IMPERIAL NAVY BREACHERS[-]   /   Faction rules   /   PDF p. 5\nBlast or Torrent / Check defence bonus",
+          "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_imperial_navy_breachers-e8pz95sg80-n949wv0uht.pdf#page=5",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CardID": 413201,
+          "CustomDeck": {
+            "4132": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/imperial-navy-breachers/Art/Face-02.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/imperial-navy-breachers/Art/Back-02.jpg",
+              "NumWidth": 3,
+              "NumHeight": 2,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          }
+        },
+        {
+          "GUID": "50d00f",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0,
+            "posY": 1.5,
+            "posZ": 0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Breach And Clear",
+          "Description": "[F29FBB]IMPERIAL NAVY BREACHERS[-]   /   Faction rules   /   PDF p. 5\nOnce per turning point / Pair ready allies",
+          "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_imperial_navy_breachers-e8pz95sg80-n949wv0uht.pdf#page=5",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CardID": 413202,
+          "CustomDeck": {
+            "4132": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/imperial-navy-breachers/Art/Face-02.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/imperial-navy-breachers/Art/Back-02.jpg",
+              "NumWidth": 3,
+              "NumHeight": 2,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          }
+        },
+        {
+          "GUID": "50d010",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0,
+            "posY": 1.5,
+            "posZ": 0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Token guide",
+          "Description": "[F29FBB]IMPERIAL NAVY BREACHERS[-]   /   Faction rules   /   PDF p. 6\nNUMBER KEYS   /   SWITCH STATES",
+          "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_imperial_navy_breachers-e8pz95sg80-n949wv0uht.pdf#page=6",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CardID": 413203,
+          "CustomDeck": {
+            "4132": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/imperial-navy-breachers/Art/Face-02.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/imperial-navy-breachers/Art/Back-02.jpg",
+              "NumWidth": 3,
+              "NumHeight": 2,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "GUID": "50d011",
+      "Name": "DeckCustom",
+      "Transform": {
+        "posX": 5.65,
+        "posY": 1.5,
+        "posZ": 4.35,
+        "rotX": 0.0,
+        "rotY": 180.0,
+        "rotZ": 0.0,
+        "scaleX": 1.27,
+        "scaleY": 1.0,
+        "scaleZ": 1.27
+      },
+      "Nickname": "Imperial Navy Breachers - Strategy Ploys",
+      "Description": "[ADDF76]IMPERIAL NAVY BREACHERS[-]   /   4 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
+      "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_imperial_navy_breachers-e8pz95sg80-n949wv0uht.pdf",
+      "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "ColorDiffuse": {
+        "r": 0.713235259,
+        "g": 0.713235259,
+        "b": 0.713235259
+      },
+      "Tags": [],
+      "LayoutGroupSortIndex": 0,
+      "Value": 0,
+      "Locked": false,
+      "Grid": true,
+      "Snap": true,
+      "IgnoreFoW": false,
+      "MeasureMovement": false,
+      "DragSelectable": true,
+      "Autoraise": true,
+      "Sticky": true,
+      "Tooltip": true,
+      "GridProjection": false,
+      "HideWhenFaceDown": true,
+      "Hands": false,
+      "SidewaysCard": false,
+      "CustomDeck": {
+        "4133": {
+          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/imperial-navy-breachers/Art/Face-03.jpg",
+          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/imperial-navy-breachers/Art/Back-03.jpg",
+          "NumWidth": 3,
+          "NumHeight": 2,
+          "BackIsHidden": true,
+          "UniqueBack": false,
+          "Type": 0
+        }
+      },
+      "DeckIDs": [
+        413300,
+        413301,
+        413302,
+        413303
+      ],
+      "ContainedObjects": [
+        {
+          "GUID": "50d012",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0,
+            "posY": 1.5,
+            "posZ": 0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Attack Order",
+          "Description": "[ADDF76]IMPERIAL NAVY BREACHERS[-]   /   Strategy ploys   /   PDF p. 6\nWithin 3″ of Attack / Ceaseless",
+          "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_imperial_navy_breachers-e8pz95sg80-n949wv0uht.pdf#page=6",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CardID": 413300,
+          "CustomDeck": {
+            "4133": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/imperial-navy-breachers/Art/Face-03.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/imperial-navy-breachers/Art/Back-03.jpg",
+              "NumWidth": 3,
+              "NumHeight": 2,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          }
+        },
+        {
+          "GUID": "50d013",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0,
+            "posY": 1.5,
+            "posZ": 0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Defence Order",
+          "Description": "[ADDF76]IMPERIAL NAVY BREACHERS[-]   /   Strategy ploys   /   PDF p. 6\nDefence marker 3″ / Reroll one result type",
+          "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_imperial_navy_breachers-e8pz95sg80-n949wv0uht.pdf#page=6",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CardID": 413301,
+          "CustomDeck": {
+            "4133": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/imperial-navy-breachers/Art/Face-03.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/imperial-navy-breachers/Art/Back-03.jpg",
+              "NumWidth": 3,
+              "NumHeight": 2,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          }
+        },
+        {
+          "GUID": "50d014",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0,
+            "posY": 1.5,
+            "posZ": 0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Close Assault",
+          "Description": "[ADDF76]IMPERIAL NAVY BREACHERS[-]   /   Strategy ploys   /   PDF p. 6\nClose assault / Shotgun damage and hit bonus",
+          "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_imperial_navy_breachers-e8pz95sg80-n949wv0uht.pdf#page=6",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CardID": 413302,
+          "CustomDeck": {
+            "4133": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/imperial-navy-breachers/Art/Face-03.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/imperial-navy-breachers/Art/Back-03.jpg",
+              "NumWidth": 3,
+              "NumHeight": 2,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          }
+        },
+        {
+          "GUID": "50d015",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0,
+            "posY": 1.5,
+            "posZ": 0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Brace For Counterattack",
+          "Description": "[ADDF76]IMPERIAL NAVY BREACHERS[-]   /   Strategy ploys   /   PDF p. 7\nHome territory or static / Reduce damage",
+          "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_imperial_navy_breachers-e8pz95sg80-n949wv0uht.pdf#page=7",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CardID": 413303,
+          "CustomDeck": {
+            "4133": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/imperial-navy-breachers/Art/Face-03.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/imperial-navy-breachers/Art/Back-03.jpg",
+              "NumWidth": 3,
+              "NumHeight": 2,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "GUID": "50d016",
+      "Name": "DeckCustom",
+      "Transform": {
+        "posX": 0.1,
+        "posY": 1.5,
+        "posZ": -1.65,
+        "rotX": 0.0,
+        "rotY": 180.0,
+        "rotZ": 0.0,
+        "scaleX": 1.27,
+        "scaleY": 1.0,
+        "scaleZ": 1.27
+      },
+      "Nickname": "Imperial Navy Breachers - Firefight Ploys",
+      "Description": "[B1A9FF]IMPERIAL NAVY BREACHERS[-]   /   4 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
+      "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_imperial_navy_breachers-e8pz95sg80-n949wv0uht.pdf",
+      "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "ColorDiffuse": {
+        "r": 0.713235259,
+        "g": 0.713235259,
+        "b": 0.713235259
+      },
+      "Tags": [],
+      "LayoutGroupSortIndex": 0,
+      "Value": 0,
+      "Locked": false,
+      "Grid": true,
+      "Snap": true,
+      "IgnoreFoW": false,
+      "MeasureMovement": false,
+      "DragSelectable": true,
+      "Autoraise": true,
+      "Sticky": true,
+      "Tooltip": true,
+      "GridProjection": false,
+      "HideWhenFaceDown": true,
+      "Hands": false,
+      "SidewaysCard": false,
+      "CustomDeck": {
+        "4134": {
+          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/imperial-navy-breachers/Art/Face-04.jpg",
+          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/imperial-navy-breachers/Art/Back-04.jpg",
+          "NumWidth": 3,
+          "NumHeight": 2,
+          "BackIsHidden": true,
+          "UniqueBack": false,
+          "Type": 0
+        }
+      },
+      "DeckIDs": [
+        413400,
+        413401,
+        413402,
+        413403
+      ],
+      "ContainedObjects": [
+        {
+          "GUID": "50d017",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0,
+            "posY": 1.5,
+            "posZ": 0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Overwhelm Target",
+          "Description": "[B1A9FF]IMPERIAL NAVY BREACHERS[-]   /   Firefight ploys   /   PDF p. 7\nBreach and Clear / +1 APL",
+          "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_imperial_navy_breachers-e8pz95sg80-n949wv0uht.pdf#page=7",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CardID": 413400,
+          "CustomDeck": {
+            "4134": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/imperial-navy-breachers/Art/Face-04.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/imperial-navy-breachers/Art/Back-04.jpg",
+              "NumWidth": 3,
+              "NumHeight": 2,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          }
+        },
+        {
+          "GUID": "50d018",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0,
+            "posY": 1.5,
+            "posZ": 0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Blitz",
+          "Description": "[B1A9FF]IMPERIAL NAVY BREACHERS[-]   /   Firefight ploys   /   PDF p. 7\nFirst attack within 6″ / Accurate 1",
+          "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_imperial_navy_breachers-e8pz95sg80-n949wv0uht.pdf#page=7",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CardID": 413401,
+          "CustomDeck": {
+            "4134": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/imperial-navy-breachers/Art/Face-04.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/imperial-navy-breachers/Art/Back-04.jpg",
+              "NumWidth": 3,
+              "NumHeight": 2,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          }
+        },
+        {
+          "GUID": "50d019",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0,
+            "posY": 1.5,
+            "posZ": 0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Lock It Down",
+          "Description": "[B1A9FF]IMPERIAL NAVY BREACHERS[-]   /   Firefight ploys   /   PDF p. 7\nMark objective / +1 control APL",
+          "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_imperial_navy_breachers-e8pz95sg80-n949wv0uht.pdf#page=7",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CardID": 413402,
+          "CustomDeck": {
+            "4134": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/imperial-navy-breachers/Art/Face-04.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/imperial-navy-breachers/Art/Back-04.jpg",
+              "NumWidth": 3,
+              "NumHeight": 2,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          }
+        },
+        {
+          "GUID": "50d01a",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0,
+            "posY": 1.5,
+            "posZ": 0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Deck Hand",
+          "Description": "[B1A9FF]IMPERIAL NAVY BREACHERS[-]   /   Firefight ploys   /   PDF p. 8\nSkip 1″ access cost or operate hatch free",
+          "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_imperial_navy_breachers-e8pz95sg80-n949wv0uht.pdf#page=8",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CardID": 413403,
+          "CustomDeck": {
+            "4134": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/imperial-navy-breachers/Art/Face-04.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/imperial-navy-breachers/Art/Back-04.jpg",
+              "NumWidth": 3,
+              "NumHeight": 2,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "GUID": "50d01b",
+      "Name": "DeckCustom",
+      "Transform": {
+        "posX": 5.65,
+        "posY": 1.5,
+        "posZ": -1.65,
+        "rotX": 0.0,
+        "rotY": 180.0,
+        "rotZ": 0.0,
+        "scaleX": 1.27,
+        "scaleY": 1.0,
+        "scaleZ": 1.27
+      },
+      "Nickname": "Imperial Navy Breachers - Faction Equipment",
+      "Description": "[73CAFA]IMPERIAL NAVY BREACHERS[-]   /   4 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
+      "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_imperial_navy_breachers-e8pz95sg80-n949wv0uht.pdf",
+      "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "ColorDiffuse": {
+        "r": 0.713235259,
+        "g": 0.713235259,
+        "b": 0.713235259
+      },
+      "Tags": [],
+      "LayoutGroupSortIndex": 0,
+      "Value": 0,
+      "Locked": false,
+      "Grid": true,
+      "Snap": true,
+      "IgnoreFoW": false,
+      "MeasureMovement": false,
+      "DragSelectable": true,
+      "Autoraise": true,
+      "Sticky": true,
+      "Tooltip": true,
+      "GridProjection": false,
+      "HideWhenFaceDown": true,
+      "Hands": false,
+      "SidewaysCard": false,
+      "CustomDeck": {
+        "4135": {
+          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/imperial-navy-breachers/Art/Face-05.jpg",
+          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/imperial-navy-breachers/Art/Back-05.jpg",
+          "NumWidth": 3,
+          "NumHeight": 2,
+          "BackIsHidden": true,
+          "UniqueBack": false,
+          "Type": 0
+        }
+      },
+      "DeckIDs": [
+        413500,
+        413501,
+        413502,
+        413503
+      ],
+      "ContainedObjects": [
+        {
+          "GUID": "50d01c",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0,
+            "posY": 1.5,
+            "posZ": 0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Rebreathers",
+          "Description": "[73CAFA]IMPERIAL NAVY BREACHERS[-]   /   Faction equipment   /   PDF p. 8\nIgnore APL changes and Shock",
+          "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_imperial_navy_breachers-e8pz95sg80-n949wv0uht.pdf#page=8",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CardID": 413500,
+          "CustomDeck": {
+            "4135": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/imperial-navy-breachers/Art/Face-05.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/imperial-navy-breachers/Art/Back-05.jpg",
+              "NumWidth": 3,
+              "NumHeight": 2,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          }
+        },
+        {
+          "GUID": "50d01d",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0,
+            "posY": 1.5,
+            "posZ": 0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Slugs",
+          "Description": "[73CAFA]IMPERIAL NAVY BREACHERS[-]   /   Faction equipment   /   PDF p. 8\nLong shotgun / Better Hit, damage, Accurate 1",
+          "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_imperial_navy_breachers-e8pz95sg80-n949wv0uht.pdf#page=8",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CardID": 413501,
+          "CustomDeck": {
+            "4135": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/imperial-navy-breachers/Art/Face-05.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/imperial-navy-breachers/Art/Back-05.jpg",
+              "NumWidth": 3,
+              "NumHeight": 2,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          }
+        },
+        {
+          "GUID": "50d01e",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0,
+            "posY": 1.5,
+            "posZ": 0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Combat Stimms",
+          "Description": "[73CAFA]IMPERIAL NAVY BREACHERS[-]   /   Faction equipment   /   PDF p. 8\nMove / Ignore injury",
+          "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_imperial_navy_breachers-e8pz95sg80-n949wv0uht.pdf#page=8",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CardID": 413502,
+          "CustomDeck": {
+            "4135": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/imperial-navy-breachers/Art/Face-05.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/imperial-navy-breachers/Art/Back-05.jpg",
+              "NumWidth": 3,
+              "NumHeight": 2,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          }
+        },
+        {
+          "GUID": "50d01f",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0,
+            "posY": 1.5,
+            "posZ": 0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "System Override Device",
+          "Description": "[73CAFA]IMPERIAL NAVY BREACHERS[-]   /   Faction equipment   /   PDF p. 9\nBreach or hatch / Save 1 AP",
+          "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_imperial_navy_breachers-e8pz95sg80-n949wv0uht.pdf#page=9",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CardID": 413503,
+          "CustomDeck": {
+            "4135": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/imperial-navy-breachers/Art/Face-05.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/imperial-navy-breachers/Art/Back-05.jpg",
+              "NumWidth": 3,
+              "NumHeight": 2,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

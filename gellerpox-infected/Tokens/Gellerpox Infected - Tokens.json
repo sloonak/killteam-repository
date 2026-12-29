@@ -1,0 +1,1028 @@
+{
+  "SaveName": "",
+  "Date": "",
+  "VersionNumber": "",
+  "GameMode": "",
+  "GameType": "",
+  "GameComplexity": "",
+  "Tags": [],
+  "Gravity": 0.5,
+  "PlayArea": 0.5,
+  "Table": "",
+  "Sky": "",
+  "Note": "",
+  "TabStates": {},
+  "LuaScript": "",
+  "LuaScriptState": "",
+  "XmlUI": "",
+  "ObjectStates": [
+    {
+      "GUID": "511020",
+      "Name": "Custom_Token",
+      "Transform": {
+        "posX": -5.68,
+        "posY": 1.5,
+        "posZ": 0.0,
+        "rotX": 0.0,
+        "rotY": 180.0,
+        "rotZ": 0.0,
+        "scaleX": 0.206,
+        "scaleY": 1.0,
+        "scaleZ": 0.206
+      },
+      "Nickname": "Techno-curse",
+      "Description": "Gellerpox Infected\n[FFCF8C]1  Ready    2  Used[-]",
+      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_gellerpox_infected-evq8uo0plg-qpmkhqzr3n.pdf",
+      "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "ColorDiffuse": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0
+      },
+      "Tags": [],
+      "LayoutGroupSortIndex": 0,
+      "Value": 0,
+      "Locked": false,
+      "Grid": false,
+      "Snap": false,
+      "IgnoreFoW": false,
+      "MeasureMovement": false,
+      "DragSelectable": true,
+      "Autoraise": true,
+      "Sticky": false,
+      "Tooltip": true,
+      "GridProjection": false,
+      "HideWhenFaceDown": false,
+      "Hands": false,
+      "CustomImage": {
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/gellerpox-infected/Tokens/Art/techno-curse.png",
+        "ImageSecondaryURL": "",
+        "ImageScalar": 1.0,
+        "WidthScale": 0.0,
+        "CustomToken": {
+          "Thickness": 0.085,
+          "MergeDistancePixels": 4.0,
+          "StandUp": false,
+          "Stackable": false
+        }
+      },
+      "States": {
+        "2": {
+          "GUID": "511021",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": -5.68,
+            "posY": 1.5,
+            "posZ": 0.0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 0.206,
+            "scaleY": 1.0,
+            "scaleZ": 0.206
+          },
+          "Nickname": "Techno-curse - Used",
+          "Description": "Gellerpox Infected\n[FFCF8C]1  Ready    2  Used[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_gellerpox_infected-evq8uo0plg-qpmkhqzr3n.pdf",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": false,
+          "Snap": false,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": false,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": false,
+          "Hands": false,
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/gellerpox-infected/Tokens/Art/techno-curse-2.png",
+            "ImageSecondaryURL": "",
+            "ImageScalar": 1.0,
+            "WidthScale": 0.0,
+            "CustomToken": {
+              "Thickness": 0.085,
+              "MergeDistancePixels": 4.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "GUID": "511022",
+      "Name": "Custom_Token",
+      "Transform": {
+        "posX": -4.26,
+        "posY": 1.5,
+        "posZ": 0.0,
+        "rotX": 0.0,
+        "rotY": 180.0,
+        "rotZ": 0.0,
+        "scaleX": 0.206,
+        "scaleY": 1.0,
+        "scaleZ": 0.206
+      },
+      "Nickname": "Rust Emanations",
+      "Description": "Gellerpox Infected\n[FFCF8C]1  Ready    2  Used[-]",
+      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_gellerpox_infected-evq8uo0plg-qpmkhqzr3n.pdf",
+      "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "ColorDiffuse": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0
+      },
+      "Tags": [],
+      "LayoutGroupSortIndex": 0,
+      "Value": 0,
+      "Locked": false,
+      "Grid": false,
+      "Snap": false,
+      "IgnoreFoW": false,
+      "MeasureMovement": false,
+      "DragSelectable": true,
+      "Autoraise": true,
+      "Sticky": false,
+      "Tooltip": true,
+      "GridProjection": false,
+      "HideWhenFaceDown": false,
+      "Hands": false,
+      "CustomImage": {
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/gellerpox-infected/Tokens/Art/rust-emanations.png",
+        "ImageSecondaryURL": "",
+        "ImageScalar": 1.0,
+        "WidthScale": 0.0,
+        "CustomToken": {
+          "Thickness": 0.085,
+          "MergeDistancePixels": 4.0,
+          "StandUp": false,
+          "Stackable": false
+        }
+      },
+      "States": {
+        "2": {
+          "GUID": "511023",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": -4.26,
+            "posY": 1.5,
+            "posZ": 0.0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 0.206,
+            "scaleY": 1.0,
+            "scaleZ": 0.206
+          },
+          "Nickname": "Rust Emanations - Used",
+          "Description": "Gellerpox Infected\n[FFCF8C]1  Ready    2  Used[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_gellerpox_infected-evq8uo0plg-qpmkhqzr3n.pdf",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": false,
+          "Snap": false,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": false,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": false,
+          "Hands": false,
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/gellerpox-infected/Tokens/Art/rust-emanations-2.png",
+            "ImageSecondaryURL": "",
+            "ImageScalar": 1.0,
+            "WidthScale": 0.0,
+            "CustomToken": {
+              "Thickness": 0.085,
+              "MergeDistancePixels": 4.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "GUID": "511024",
+      "Name": "Custom_Token",
+      "Transform": {
+        "posX": -2.84,
+        "posY": 1.5,
+        "posZ": 0.0,
+        "rotX": 0.0,
+        "rotY": 180.0,
+        "rotZ": 0.0,
+        "scaleX": 0.206,
+        "scaleY": 1.0,
+        "scaleZ": 0.206
+      },
+      "Nickname": "Mutated Symptoms",
+      "Description": "Gellerpox Infected\n[FFCF8C]1  Ready    2  Used[-]",
+      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_gellerpox_infected-evq8uo0plg-qpmkhqzr3n.pdf",
+      "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "ColorDiffuse": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0
+      },
+      "Tags": [],
+      "LayoutGroupSortIndex": 0,
+      "Value": 0,
+      "Locked": false,
+      "Grid": false,
+      "Snap": false,
+      "IgnoreFoW": false,
+      "MeasureMovement": false,
+      "DragSelectable": true,
+      "Autoraise": true,
+      "Sticky": false,
+      "Tooltip": true,
+      "GridProjection": false,
+      "HideWhenFaceDown": false,
+      "Hands": false,
+      "CustomImage": {
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/gellerpox-infected/Tokens/Art/mutated-symptoms.png",
+        "ImageSecondaryURL": "",
+        "ImageScalar": 1.0,
+        "WidthScale": 0.0,
+        "CustomToken": {
+          "Thickness": 0.085,
+          "MergeDistancePixels": 4.0,
+          "StandUp": false,
+          "Stackable": false
+        }
+      },
+      "States": {
+        "2": {
+          "GUID": "511025",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": -2.84,
+            "posY": 1.5,
+            "posZ": 0.0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 0.206,
+            "scaleY": 1.0,
+            "scaleZ": 0.206
+          },
+          "Nickname": "Mutated Symptoms - Used",
+          "Description": "Gellerpox Infected\n[FFCF8C]1  Ready    2  Used[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_gellerpox_infected-evq8uo0plg-qpmkhqzr3n.pdf",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": false,
+          "Snap": false,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": false,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": false,
+          "Hands": false,
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/gellerpox-infected/Tokens/Art/mutated-symptoms-2.png",
+            "ImageSecondaryURL": "",
+            "ImageScalar": 1.0,
+            "WidthScale": 0.0,
+            "CustomToken": {
+              "Thickness": 0.085,
+              "MergeDistancePixels": 4.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "GUID": "511026",
+      "Name": "Custom_Token",
+      "Transform": {
+        "posX": -1.42,
+        "posY": 1.5,
+        "posZ": 0.0,
+        "rotX": 0.0,
+        "rotY": 180.0,
+        "rotZ": 0.0,
+        "scaleX": 0.206,
+        "scaleY": 1.0,
+        "scaleZ": 0.206
+      },
+      "Nickname": "Polluted Stockpile",
+      "Description": "Gellerpox Infected\n[FFCF8C]1  Ready    2  Used[-]",
+      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_gellerpox_infected-evq8uo0plg-qpmkhqzr3n.pdf",
+      "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "ColorDiffuse": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0
+      },
+      "Tags": [],
+      "LayoutGroupSortIndex": 0,
+      "Value": 0,
+      "Locked": false,
+      "Grid": false,
+      "Snap": false,
+      "IgnoreFoW": false,
+      "MeasureMovement": false,
+      "DragSelectable": true,
+      "Autoraise": true,
+      "Sticky": false,
+      "Tooltip": true,
+      "GridProjection": false,
+      "HideWhenFaceDown": false,
+      "Hands": false,
+      "CustomImage": {
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/gellerpox-infected/Tokens/Art/polluted-stockpile.png",
+        "ImageSecondaryURL": "",
+        "ImageScalar": 1.0,
+        "WidthScale": 0.0,
+        "CustomToken": {
+          "Thickness": 0.085,
+          "MergeDistancePixels": 4.0,
+          "StandUp": false,
+          "Stackable": false
+        }
+      },
+      "States": {
+        "2": {
+          "GUID": "511027",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": -1.42,
+            "posY": 1.5,
+            "posZ": 0.0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 0.206,
+            "scaleY": 1.0,
+            "scaleZ": 0.206
+          },
+          "Nickname": "Polluted Stockpile - Used",
+          "Description": "Gellerpox Infected\n[FFCF8C]1  Ready    2  Used[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_gellerpox_infected-evq8uo0plg-qpmkhqzr3n.pdf",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": false,
+          "Snap": false,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": false,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": false,
+          "Hands": false,
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/gellerpox-infected/Tokens/Art/polluted-stockpile-2.png",
+            "ImageSecondaryURL": "",
+            "ImageScalar": 1.0,
+            "WidthScale": 0.0,
+            "CustomToken": {
+              "Thickness": 0.085,
+              "MergeDistancePixels": 4.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "GUID": "511028",
+      "Name": "Custom_Token",
+      "Transform": {
+        "posX": 0.0,
+        "posY": 1.5,
+        "posZ": 0.0,
+        "rotX": 0.0,
+        "rotY": 180.0,
+        "rotZ": 0.0,
+        "scaleX": 0.206,
+        "scaleY": 1.0,
+        "scaleZ": 0.206
+      },
+      "Nickname": "Plague Bellows",
+      "Description": "Gellerpox Infected\n[FFCF8C]1  Ready    2  Used[-]",
+      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_gellerpox_infected-evq8uo0plg-qpmkhqzr3n.pdf",
+      "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "ColorDiffuse": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0
+      },
+      "Tags": [],
+      "LayoutGroupSortIndex": 0,
+      "Value": 0,
+      "Locked": false,
+      "Grid": false,
+      "Snap": false,
+      "IgnoreFoW": false,
+      "MeasureMovement": false,
+      "DragSelectable": true,
+      "Autoraise": true,
+      "Sticky": false,
+      "Tooltip": true,
+      "GridProjection": false,
+      "HideWhenFaceDown": false,
+      "Hands": false,
+      "CustomImage": {
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/gellerpox-infected/Tokens/Art/plague-bellows.png",
+        "ImageSecondaryURL": "",
+        "ImageScalar": 1.0,
+        "WidthScale": 0.0,
+        "CustomToken": {
+          "Thickness": 0.085,
+          "MergeDistancePixels": 4.0,
+          "StandUp": false,
+          "Stackable": false
+        }
+      },
+      "States": {
+        "2": {
+          "GUID": "511029",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": 0.0,
+            "posY": 1.5,
+            "posZ": 0.0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 0.206,
+            "scaleY": 1.0,
+            "scaleZ": 0.206
+          },
+          "Nickname": "Plague Bellows - Used",
+          "Description": "Gellerpox Infected\n[FFCF8C]1  Ready    2  Used[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_gellerpox_infected-evq8uo0plg-qpmkhqzr3n.pdf",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": false,
+          "Snap": false,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": false,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": false,
+          "Hands": false,
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/gellerpox-infected/Tokens/Art/plague-bellows-2.png",
+            "ImageSecondaryURL": "",
+            "ImageScalar": 1.0,
+            "WidthScale": 0.0,
+            "CustomToken": {
+              "Thickness": 0.085,
+              "MergeDistancePixels": 4.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "GUID": "51102a",
+      "Name": "Custom_Token",
+      "Transform": {
+        "posX": 1.42,
+        "posY": 1.5,
+        "posZ": 0.0,
+        "rotX": 0.0,
+        "rotY": 180.0,
+        "rotZ": 0.0,
+        "scaleX": 0.206,
+        "scaleY": 1.0,
+        "scaleZ": 0.206
+      },
+      "Nickname": "Mutoid Vermin",
+      "Description": "Gellerpox Infected\n[FFCF8C]1  Ready    2  Used[-]",
+      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_gellerpox_infected-evq8uo0plg-qpmkhqzr3n.pdf",
+      "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "ColorDiffuse": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0
+      },
+      "Tags": [],
+      "LayoutGroupSortIndex": 0,
+      "Value": 0,
+      "Locked": false,
+      "Grid": false,
+      "Snap": false,
+      "IgnoreFoW": false,
+      "MeasureMovement": false,
+      "DragSelectable": true,
+      "Autoraise": true,
+      "Sticky": false,
+      "Tooltip": true,
+      "GridProjection": false,
+      "HideWhenFaceDown": false,
+      "Hands": false,
+      "CustomImage": {
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/gellerpox-infected/Tokens/Art/mutoid-vermin.png",
+        "ImageSecondaryURL": "",
+        "ImageScalar": 1.0,
+        "WidthScale": 0.0,
+        "CustomToken": {
+          "Thickness": 0.085,
+          "MergeDistancePixels": 4.0,
+          "StandUp": false,
+          "Stackable": false
+        }
+      },
+      "States": {
+        "2": {
+          "GUID": "51102b",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": 1.42,
+            "posY": 1.5,
+            "posZ": 0.0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 0.206,
+            "scaleY": 1.0,
+            "scaleZ": 0.206
+          },
+          "Nickname": "Mutoid Vermin - Used",
+          "Description": "Gellerpox Infected\n[FFCF8C]1  Ready    2  Used[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_gellerpox_infected-evq8uo0plg-qpmkhqzr3n.pdf",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": false,
+          "Snap": false,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": false,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": false,
+          "Hands": false,
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/gellerpox-infected/Tokens/Art/mutoid-vermin-2.png",
+            "ImageSecondaryURL": "",
+            "ImageScalar": 1.0,
+            "WidthScale": 0.0,
+            "CustomToken": {
+              "Thickness": 0.085,
+              "MergeDistancePixels": 4.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "GUID": "51102c",
+      "Name": "Custom_Token",
+      "Transform": {
+        "posX": 2.84,
+        "posY": 1.5,
+        "posZ": 0.0,
+        "rotX": 0.0,
+        "rotY": 180.0,
+        "rotZ": 0.0,
+        "scaleX": 0.206,
+        "scaleY": 1.0,
+        "scaleZ": 0.206
+      },
+      "Nickname": "Mutoid Vermin",
+      "Description": "Gellerpox Infected\n[FFCF8C]1  Ready    2  Used[-]",
+      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_gellerpox_infected-evq8uo0plg-qpmkhqzr3n.pdf",
+      "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "ColorDiffuse": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0
+      },
+      "Tags": [],
+      "LayoutGroupSortIndex": 0,
+      "Value": 0,
+      "Locked": false,
+      "Grid": false,
+      "Snap": false,
+      "IgnoreFoW": false,
+      "MeasureMovement": false,
+      "DragSelectable": true,
+      "Autoraise": true,
+      "Sticky": false,
+      "Tooltip": true,
+      "GridProjection": false,
+      "HideWhenFaceDown": false,
+      "Hands": false,
+      "CustomImage": {
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/gellerpox-infected/Tokens/Art/mutoid-vermin.png",
+        "ImageSecondaryURL": "",
+        "ImageScalar": 1.0,
+        "WidthScale": 0.0,
+        "CustomToken": {
+          "Thickness": 0.085,
+          "MergeDistancePixels": 4.0,
+          "StandUp": false,
+          "Stackable": false
+        }
+      },
+      "States": {
+        "2": {
+          "GUID": "51102d",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": 2.84,
+            "posY": 1.5,
+            "posZ": 0.0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 0.206,
+            "scaleY": 1.0,
+            "scaleZ": 0.206
+          },
+          "Nickname": "Mutoid Vermin - Used",
+          "Description": "Gellerpox Infected\n[FFCF8C]1  Ready    2  Used[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_gellerpox_infected-evq8uo0plg-qpmkhqzr3n.pdf",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": false,
+          "Snap": false,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": false,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": false,
+          "Hands": false,
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/gellerpox-infected/Tokens/Art/mutoid-vermin-2.png",
+            "ImageSecondaryURL": "",
+            "ImageScalar": 1.0,
+            "WidthScale": 0.0,
+            "CustomToken": {
+              "Thickness": 0.085,
+              "MergeDistancePixels": 4.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "GUID": "51102e",
+      "Name": "Custom_Token",
+      "Transform": {
+        "posX": 4.26,
+        "posY": 1.5,
+        "posZ": 0.0,
+        "rotX": 0.0,
+        "rotY": 180.0,
+        "rotZ": 0.0,
+        "scaleX": 0.206,
+        "scaleY": 1.0,
+        "scaleZ": 0.206
+      },
+      "Nickname": "Mutoid Vermin",
+      "Description": "Gellerpox Infected\n[FFCF8C]1  Ready    2  Used[-]",
+      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_gellerpox_infected-evq8uo0plg-qpmkhqzr3n.pdf",
+      "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "ColorDiffuse": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0
+      },
+      "Tags": [],
+      "LayoutGroupSortIndex": 0,
+      "Value": 0,
+      "Locked": false,
+      "Grid": false,
+      "Snap": false,
+      "IgnoreFoW": false,
+      "MeasureMovement": false,
+      "DragSelectable": true,
+      "Autoraise": true,
+      "Sticky": false,
+      "Tooltip": true,
+      "GridProjection": false,
+      "HideWhenFaceDown": false,
+      "Hands": false,
+      "CustomImage": {
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/gellerpox-infected/Tokens/Art/mutoid-vermin.png",
+        "ImageSecondaryURL": "",
+        "ImageScalar": 1.0,
+        "WidthScale": 0.0,
+        "CustomToken": {
+          "Thickness": 0.085,
+          "MergeDistancePixels": 4.0,
+          "StandUp": false,
+          "Stackable": false
+        }
+      },
+      "States": {
+        "2": {
+          "GUID": "51102f",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": 4.26,
+            "posY": 1.5,
+            "posZ": 0.0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 0.206,
+            "scaleY": 1.0,
+            "scaleZ": 0.206
+          },
+          "Nickname": "Mutoid Vermin - Used",
+          "Description": "Gellerpox Infected\n[FFCF8C]1  Ready    2  Used[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_gellerpox_infected-evq8uo0plg-qpmkhqzr3n.pdf",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": false,
+          "Snap": false,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": false,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": false,
+          "Hands": false,
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/gellerpox-infected/Tokens/Art/mutoid-vermin-2.png",
+            "ImageSecondaryURL": "",
+            "ImageScalar": 1.0,
+            "WidthScale": 0.0,
+            "CustomToken": {
+              "Thickness": 0.085,
+              "MergeDistancePixels": 4.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "GUID": "511030",
+      "Name": "Custom_Token",
+      "Transform": {
+        "posX": 5.68,
+        "posY": 1.5,
+        "posZ": 0.0,
+        "rotX": 0.0,
+        "rotY": 180.0,
+        "rotZ": 0.0,
+        "scaleX": 0.206,
+        "scaleY": 1.0,
+        "scaleZ": 0.206
+      },
+      "Nickname": "Mutoid Vermin",
+      "Description": "Gellerpox Infected\n[FFCF8C]1  Ready    2  Used[-]",
+      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_gellerpox_infected-evq8uo0plg-qpmkhqzr3n.pdf",
+      "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "ColorDiffuse": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0
+      },
+      "Tags": [],
+      "LayoutGroupSortIndex": 0,
+      "Value": 0,
+      "Locked": false,
+      "Grid": false,
+      "Snap": false,
+      "IgnoreFoW": false,
+      "MeasureMovement": false,
+      "DragSelectable": true,
+      "Autoraise": true,
+      "Sticky": false,
+      "Tooltip": true,
+      "GridProjection": false,
+      "HideWhenFaceDown": false,
+      "Hands": false,
+      "CustomImage": {
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/gellerpox-infected/Tokens/Art/mutoid-vermin.png",
+        "ImageSecondaryURL": "",
+        "ImageScalar": 1.0,
+        "WidthScale": 0.0,
+        "CustomToken": {
+          "Thickness": 0.085,
+          "MergeDistancePixels": 4.0,
+          "StandUp": false,
+          "Stackable": false
+        }
+      },
+      "States": {
+        "2": {
+          "GUID": "511031",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": 5.68,
+            "posY": 1.5,
+            "posZ": 0.0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 0.206,
+            "scaleY": 1.0,
+            "scaleZ": 0.206
+          },
+          "Nickname": "Mutoid Vermin - Used",
+          "Description": "Gellerpox Infected\n[FFCF8C]1  Ready    2  Used[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_gellerpox_infected-evq8uo0plg-qpmkhqzr3n.pdf",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": false,
+          "Snap": false,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": false,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": false,
+          "Hands": false,
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/gellerpox-infected/Tokens/Art/mutoid-vermin-2.png",
+            "ImageSecondaryURL": "",
+            "ImageScalar": 1.0,
+            "WidthScale": 0.0,
+            "CustomToken": {
+              "Thickness": 0.085,
+              "MergeDistancePixels": 4.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        }
+      }
+    }
+  ]
+}

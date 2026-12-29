@@ -1,0 +1,1364 @@
+{
+  "SaveName": "",
+  "Date": "",
+  "VersionNumber": "",
+  "GameMode": "",
+  "GameType": "",
+  "GameComplexity": "",
+  "Tags": [],
+  "Gravity": 0.5,
+  "PlayArea": 0.5,
+  "Table": "",
+  "Sky": "",
+  "Note": "",
+  "TabStates": {},
+  "LuaScript": "",
+  "LuaScriptState": "",
+  "XmlUI": "",
+  "ObjectStates": [
+    {
+      "GUID": "52d01d",
+      "Name": "Custom_Token",
+      "Transform": {
+        "posX": -3.55,
+        "posY": 1.5,
+        "posZ": 0.71,
+        "rotX": 0.0,
+        "rotY": 180.0,
+        "rotZ": 0.0,
+        "scaleX": 0.206,
+        "scaleY": 1.0,
+        "scaleZ": 0.206
+      },
+      "Nickname": "Poison",
+      "Description": "Plague Marines\n[FFCF8C]1  Ready    2  Used[-]",
+      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_plague_marines-g24es2y2sf-w099ltpkoa.pdf",
+      "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "ColorDiffuse": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0
+      },
+      "Tags": [],
+      "LayoutGroupSortIndex": 0,
+      "Value": 0,
+      "Locked": false,
+      "Grid": false,
+      "Snap": false,
+      "IgnoreFoW": false,
+      "MeasureMovement": false,
+      "DragSelectable": true,
+      "Autoraise": true,
+      "Sticky": false,
+      "Tooltip": true,
+      "GridProjection": false,
+      "HideWhenFaceDown": false,
+      "Hands": false,
+      "CustomImage": {
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/plague-marines/Tokens/Art/poison.png",
+        "ImageSecondaryURL": "",
+        "ImageScalar": 1.0,
+        "WidthScale": 0.0,
+        "CustomToken": {
+          "Thickness": 0.085,
+          "MergeDistancePixels": 4.0,
+          "StandUp": false,
+          "Stackable": false
+        }
+      },
+      "States": {
+        "2": {
+          "GUID": "52d01e",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": -3.55,
+            "posY": 1.5,
+            "posZ": 0.71,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 0.206,
+            "scaleY": 1.0,
+            "scaleZ": 0.206
+          },
+          "Nickname": "Poison - Used",
+          "Description": "Plague Marines\n[FFCF8C]1  Ready    2  Used[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_plague_marines-g24es2y2sf-w099ltpkoa.pdf",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": false,
+          "Snap": false,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": false,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": false,
+          "Hands": false,
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/plague-marines/Tokens/Art/poison-2.png",
+            "ImageSecondaryURL": "",
+            "ImageScalar": 1.0,
+            "WidthScale": 0.0,
+            "CustomToken": {
+              "Thickness": 0.085,
+              "MergeDistancePixels": 4.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "GUID": "52d01f",
+      "Name": "Custom_Token",
+      "Transform": {
+        "posX": -2.13,
+        "posY": 1.5,
+        "posZ": 0.71,
+        "rotX": 0.0,
+        "rotY": 180.0,
+        "rotZ": 0.0,
+        "scaleX": 0.206,
+        "scaleY": 1.0,
+        "scaleZ": 0.206
+      },
+      "Nickname": "Poison",
+      "Description": "Plague Marines\n[FFCF8C]1  Ready    2  Used[-]",
+      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_plague_marines-g24es2y2sf-w099ltpkoa.pdf",
+      "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "ColorDiffuse": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0
+      },
+      "Tags": [],
+      "LayoutGroupSortIndex": 0,
+      "Value": 0,
+      "Locked": false,
+      "Grid": false,
+      "Snap": false,
+      "IgnoreFoW": false,
+      "MeasureMovement": false,
+      "DragSelectable": true,
+      "Autoraise": true,
+      "Sticky": false,
+      "Tooltip": true,
+      "GridProjection": false,
+      "HideWhenFaceDown": false,
+      "Hands": false,
+      "CustomImage": {
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/plague-marines/Tokens/Art/poison.png",
+        "ImageSecondaryURL": "",
+        "ImageScalar": 1.0,
+        "WidthScale": 0.0,
+        "CustomToken": {
+          "Thickness": 0.085,
+          "MergeDistancePixels": 4.0,
+          "StandUp": false,
+          "Stackable": false
+        }
+      },
+      "States": {
+        "2": {
+          "GUID": "52d020",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": -2.13,
+            "posY": 1.5,
+            "posZ": 0.71,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 0.206,
+            "scaleY": 1.0,
+            "scaleZ": 0.206
+          },
+          "Nickname": "Poison - Used",
+          "Description": "Plague Marines\n[FFCF8C]1  Ready    2  Used[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_plague_marines-g24es2y2sf-w099ltpkoa.pdf",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": false,
+          "Snap": false,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": false,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": false,
+          "Hands": false,
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/plague-marines/Tokens/Art/poison-2.png",
+            "ImageSecondaryURL": "",
+            "ImageScalar": 1.0,
+            "WidthScale": 0.0,
+            "CustomToken": {
+              "Thickness": 0.085,
+              "MergeDistancePixels": 4.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "GUID": "52d021",
+      "Name": "Custom_Token",
+      "Transform": {
+        "posX": -0.71,
+        "posY": 1.5,
+        "posZ": 0.71,
+        "rotX": 0.0,
+        "rotY": 180.0,
+        "rotZ": 0.0,
+        "scaleX": 0.206,
+        "scaleY": 1.0,
+        "scaleZ": 0.206
+      },
+      "Nickname": "Poison",
+      "Description": "Plague Marines\n[FFCF8C]1  Ready    2  Used[-]",
+      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_plague_marines-g24es2y2sf-w099ltpkoa.pdf",
+      "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "ColorDiffuse": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0
+      },
+      "Tags": [],
+      "LayoutGroupSortIndex": 0,
+      "Value": 0,
+      "Locked": false,
+      "Grid": false,
+      "Snap": false,
+      "IgnoreFoW": false,
+      "MeasureMovement": false,
+      "DragSelectable": true,
+      "Autoraise": true,
+      "Sticky": false,
+      "Tooltip": true,
+      "GridProjection": false,
+      "HideWhenFaceDown": false,
+      "Hands": false,
+      "CustomImage": {
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/plague-marines/Tokens/Art/poison.png",
+        "ImageSecondaryURL": "",
+        "ImageScalar": 1.0,
+        "WidthScale": 0.0,
+        "CustomToken": {
+          "Thickness": 0.085,
+          "MergeDistancePixels": 4.0,
+          "StandUp": false,
+          "Stackable": false
+        }
+      },
+      "States": {
+        "2": {
+          "GUID": "52d022",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": -0.71,
+            "posY": 1.5,
+            "posZ": 0.71,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 0.206,
+            "scaleY": 1.0,
+            "scaleZ": 0.206
+          },
+          "Nickname": "Poison - Used",
+          "Description": "Plague Marines\n[FFCF8C]1  Ready    2  Used[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_plague_marines-g24es2y2sf-w099ltpkoa.pdf",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": false,
+          "Snap": false,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": false,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": false,
+          "Hands": false,
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/plague-marines/Tokens/Art/poison-2.png",
+            "ImageSecondaryURL": "",
+            "ImageScalar": 1.0,
+            "WidthScale": 0.0,
+            "CustomToken": {
+              "Thickness": 0.085,
+              "MergeDistancePixels": 4.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "GUID": "52d023",
+      "Name": "Custom_Token",
+      "Transform": {
+        "posX": 0.71,
+        "posY": 1.5,
+        "posZ": 0.71,
+        "rotX": 0.0,
+        "rotY": 180.0,
+        "rotZ": 0.0,
+        "scaleX": 0.206,
+        "scaleY": 1.0,
+        "scaleZ": 0.206
+      },
+      "Nickname": "Poison",
+      "Description": "Plague Marines\n[FFCF8C]1  Ready    2  Used[-]",
+      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_plague_marines-g24es2y2sf-w099ltpkoa.pdf",
+      "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "ColorDiffuse": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0
+      },
+      "Tags": [],
+      "LayoutGroupSortIndex": 0,
+      "Value": 0,
+      "Locked": false,
+      "Grid": false,
+      "Snap": false,
+      "IgnoreFoW": false,
+      "MeasureMovement": false,
+      "DragSelectable": true,
+      "Autoraise": true,
+      "Sticky": false,
+      "Tooltip": true,
+      "GridProjection": false,
+      "HideWhenFaceDown": false,
+      "Hands": false,
+      "CustomImage": {
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/plague-marines/Tokens/Art/poison.png",
+        "ImageSecondaryURL": "",
+        "ImageScalar": 1.0,
+        "WidthScale": 0.0,
+        "CustomToken": {
+          "Thickness": 0.085,
+          "MergeDistancePixels": 4.0,
+          "StandUp": false,
+          "Stackable": false
+        }
+      },
+      "States": {
+        "2": {
+          "GUID": "52d024",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": 0.71,
+            "posY": 1.5,
+            "posZ": 0.71,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 0.206,
+            "scaleY": 1.0,
+            "scaleZ": 0.206
+          },
+          "Nickname": "Poison - Used",
+          "Description": "Plague Marines\n[FFCF8C]1  Ready    2  Used[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_plague_marines-g24es2y2sf-w099ltpkoa.pdf",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": false,
+          "Snap": false,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": false,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": false,
+          "Hands": false,
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/plague-marines/Tokens/Art/poison-2.png",
+            "ImageSecondaryURL": "",
+            "ImageScalar": 1.0,
+            "WidthScale": 0.0,
+            "CustomToken": {
+              "Thickness": 0.085,
+              "MergeDistancePixels": 4.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "GUID": "52d025",
+      "Name": "Custom_Token",
+      "Transform": {
+        "posX": 2.13,
+        "posY": 1.5,
+        "posZ": 0.71,
+        "rotX": 0.0,
+        "rotY": 180.0,
+        "rotZ": 0.0,
+        "scaleX": 0.206,
+        "scaleY": 1.0,
+        "scaleZ": 0.206
+      },
+      "Nickname": "Poison",
+      "Description": "Plague Marines\n[FFCF8C]1  Ready    2  Used[-]",
+      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_plague_marines-g24es2y2sf-w099ltpkoa.pdf",
+      "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "ColorDiffuse": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0
+      },
+      "Tags": [],
+      "LayoutGroupSortIndex": 0,
+      "Value": 0,
+      "Locked": false,
+      "Grid": false,
+      "Snap": false,
+      "IgnoreFoW": false,
+      "MeasureMovement": false,
+      "DragSelectable": true,
+      "Autoraise": true,
+      "Sticky": false,
+      "Tooltip": true,
+      "GridProjection": false,
+      "HideWhenFaceDown": false,
+      "Hands": false,
+      "CustomImage": {
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/plague-marines/Tokens/Art/poison.png",
+        "ImageSecondaryURL": "",
+        "ImageScalar": 1.0,
+        "WidthScale": 0.0,
+        "CustomToken": {
+          "Thickness": 0.085,
+          "MergeDistancePixels": 4.0,
+          "StandUp": false,
+          "Stackable": false
+        }
+      },
+      "States": {
+        "2": {
+          "GUID": "52d026",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": 2.13,
+            "posY": 1.5,
+            "posZ": 0.71,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 0.206,
+            "scaleY": 1.0,
+            "scaleZ": 0.206
+          },
+          "Nickname": "Poison - Used",
+          "Description": "Plague Marines\n[FFCF8C]1  Ready    2  Used[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_plague_marines-g24es2y2sf-w099ltpkoa.pdf",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": false,
+          "Snap": false,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": false,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": false,
+          "Hands": false,
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/plague-marines/Tokens/Art/poison-2.png",
+            "ImageSecondaryURL": "",
+            "ImageScalar": 1.0,
+            "WidthScale": 0.0,
+            "CustomToken": {
+              "Thickness": 0.085,
+              "MergeDistancePixels": 4.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "GUID": "52d027",
+      "Name": "Custom_Token",
+      "Transform": {
+        "posX": 3.55,
+        "posY": 1.5,
+        "posZ": 0.71,
+        "rotX": 0.0,
+        "rotY": 180.0,
+        "rotZ": 0.0,
+        "scaleX": 0.206,
+        "scaleY": 1.0,
+        "scaleZ": 0.206
+      },
+      "Nickname": "Poison",
+      "Description": "Plague Marines\n[FFCF8C]1  Ready    2  Used[-]",
+      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_plague_marines-g24es2y2sf-w099ltpkoa.pdf",
+      "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "ColorDiffuse": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0
+      },
+      "Tags": [],
+      "LayoutGroupSortIndex": 0,
+      "Value": 0,
+      "Locked": false,
+      "Grid": false,
+      "Snap": false,
+      "IgnoreFoW": false,
+      "MeasureMovement": false,
+      "DragSelectable": true,
+      "Autoraise": true,
+      "Sticky": false,
+      "Tooltip": true,
+      "GridProjection": false,
+      "HideWhenFaceDown": false,
+      "Hands": false,
+      "CustomImage": {
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/plague-marines/Tokens/Art/poison.png",
+        "ImageSecondaryURL": "",
+        "ImageScalar": 1.0,
+        "WidthScale": 0.0,
+        "CustomToken": {
+          "Thickness": 0.085,
+          "MergeDistancePixels": 4.0,
+          "StandUp": false,
+          "Stackable": false
+        }
+      },
+      "States": {
+        "2": {
+          "GUID": "52d028",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": 3.55,
+            "posY": 1.5,
+            "posZ": 0.71,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 0.206,
+            "scaleY": 1.0,
+            "scaleZ": 0.206
+          },
+          "Nickname": "Poison - Used",
+          "Description": "Plague Marines\n[FFCF8C]1  Ready    2  Used[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_plague_marines-g24es2y2sf-w099ltpkoa.pdf",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": false,
+          "Snap": false,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": false,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": false,
+          "Hands": false,
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/plague-marines/Tokens/Art/poison-2.png",
+            "ImageSecondaryURL": "",
+            "ImageScalar": 1.0,
+            "WidthScale": 0.0,
+            "CustomToken": {
+              "Thickness": 0.085,
+              "MergeDistancePixels": 4.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "GUID": "52d029",
+      "Name": "Custom_Token",
+      "Transform": {
+        "posX": -3.55,
+        "posY": 1.5,
+        "posZ": -0.71,
+        "rotX": 0.0,
+        "rotY": 180.0,
+        "rotZ": 0.0,
+        "scaleX": 0.206,
+        "scaleY": 1.0,
+        "scaleZ": 0.206
+      },
+      "Nickname": "Contagion",
+      "Description": "Plague Marines\n[FFCF8C]1  Ready    2  Used[-]",
+      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_plague_marines-g24es2y2sf-w099ltpkoa.pdf",
+      "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "ColorDiffuse": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0
+      },
+      "Tags": [],
+      "LayoutGroupSortIndex": 0,
+      "Value": 0,
+      "Locked": false,
+      "Grid": false,
+      "Snap": false,
+      "IgnoreFoW": false,
+      "MeasureMovement": false,
+      "DragSelectable": true,
+      "Autoraise": true,
+      "Sticky": false,
+      "Tooltip": true,
+      "GridProjection": false,
+      "HideWhenFaceDown": false,
+      "Hands": false,
+      "CustomImage": {
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/plague-marines/Tokens/Art/contagion.png",
+        "ImageSecondaryURL": "",
+        "ImageScalar": 1.0,
+        "WidthScale": 0.0,
+        "CustomToken": {
+          "Thickness": 0.085,
+          "MergeDistancePixels": 4.0,
+          "StandUp": false,
+          "Stackable": false
+        }
+      },
+      "States": {
+        "2": {
+          "GUID": "52d02a",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": -3.55,
+            "posY": 1.5,
+            "posZ": -0.71,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 0.206,
+            "scaleY": 1.0,
+            "scaleZ": 0.206
+          },
+          "Nickname": "Contagion - Used",
+          "Description": "Plague Marines\n[FFCF8C]1  Ready    2  Used[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_plague_marines-g24es2y2sf-w099ltpkoa.pdf",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": false,
+          "Snap": false,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": false,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": false,
+          "Hands": false,
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/plague-marines/Tokens/Art/contagion-2.png",
+            "ImageSecondaryURL": "",
+            "ImageScalar": 1.0,
+            "WidthScale": 0.0,
+            "CustomToken": {
+              "Thickness": 0.085,
+              "MergeDistancePixels": 4.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "GUID": "52d02b",
+      "Name": "Custom_Token",
+      "Transform": {
+        "posX": -2.13,
+        "posY": 1.5,
+        "posZ": -0.71,
+        "rotX": 0.0,
+        "rotY": 180.0,
+        "rotZ": 0.0,
+        "scaleX": 0.206,
+        "scaleY": 1.0,
+        "scaleZ": 0.206
+      },
+      "Nickname": "Cloud of Flies",
+      "Description": "Plague Marines\n[FFCF8C]1  Ready    2  Used[-]",
+      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_plague_marines-g24es2y2sf-w099ltpkoa.pdf",
+      "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "ColorDiffuse": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0
+      },
+      "Tags": [],
+      "LayoutGroupSortIndex": 0,
+      "Value": 0,
+      "Locked": false,
+      "Grid": false,
+      "Snap": false,
+      "IgnoreFoW": false,
+      "MeasureMovement": false,
+      "DragSelectable": true,
+      "Autoraise": true,
+      "Sticky": false,
+      "Tooltip": true,
+      "GridProjection": false,
+      "HideWhenFaceDown": false,
+      "Hands": false,
+      "CustomImage": {
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/plague-marines/Tokens/Art/cloud-of-flies.png",
+        "ImageSecondaryURL": "",
+        "ImageScalar": 1.0,
+        "WidthScale": 0.0,
+        "CustomToken": {
+          "Thickness": 0.085,
+          "MergeDistancePixels": 4.0,
+          "StandUp": false,
+          "Stackable": false
+        }
+      },
+      "States": {
+        "2": {
+          "GUID": "52d02c",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": -2.13,
+            "posY": 1.5,
+            "posZ": -0.71,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 0.206,
+            "scaleY": 1.0,
+            "scaleZ": 0.206
+          },
+          "Nickname": "Cloud of Flies - Used",
+          "Description": "Plague Marines\n[FFCF8C]1  Ready    2  Used[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_plague_marines-g24es2y2sf-w099ltpkoa.pdf",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": false,
+          "Snap": false,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": false,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": false,
+          "Hands": false,
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/plague-marines/Tokens/Art/cloud-of-flies-2.png",
+            "ImageSecondaryURL": "",
+            "ImageScalar": 1.0,
+            "WidthScale": 0.0,
+            "CustomToken": {
+              "Thickness": 0.085,
+              "MergeDistancePixels": 4.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "GUID": "52d02d",
+      "Name": "Custom_Token",
+      "Transform": {
+        "posX": -0.71,
+        "posY": 1.5,
+        "posZ": -0.71,
+        "rotX": 0.0,
+        "rotY": 180.0,
+        "rotZ": 0.0,
+        "scaleX": 0.206,
+        "scaleY": 1.0,
+        "scaleZ": 0.206
+      },
+      "Nickname": "Plague Bells",
+      "Description": "Plague Marines\n[FFCF8C]1  Ready    2  Used[-]",
+      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_plague_marines-g24es2y2sf-w099ltpkoa.pdf",
+      "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "ColorDiffuse": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0
+      },
+      "Tags": [],
+      "LayoutGroupSortIndex": 0,
+      "Value": 0,
+      "Locked": false,
+      "Grid": false,
+      "Snap": false,
+      "IgnoreFoW": false,
+      "MeasureMovement": false,
+      "DragSelectable": true,
+      "Autoraise": true,
+      "Sticky": false,
+      "Tooltip": true,
+      "GridProjection": false,
+      "HideWhenFaceDown": false,
+      "Hands": false,
+      "CustomImage": {
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/plague-marines/Tokens/Art/plague-bells.png",
+        "ImageSecondaryURL": "",
+        "ImageScalar": 1.0,
+        "WidthScale": 0.0,
+        "CustomToken": {
+          "Thickness": 0.085,
+          "MergeDistancePixels": 4.0,
+          "StandUp": false,
+          "Stackable": false
+        }
+      },
+      "States": {
+        "2": {
+          "GUID": "52d02e",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": -0.71,
+            "posY": 1.5,
+            "posZ": -0.71,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 0.206,
+            "scaleY": 1.0,
+            "scaleZ": 0.206
+          },
+          "Nickname": "Plague Bells - Used",
+          "Description": "Plague Marines\n[FFCF8C]1  Ready    2  Used[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_plague_marines-g24es2y2sf-w099ltpkoa.pdf",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": false,
+          "Snap": false,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": false,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": false,
+          "Hands": false,
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/plague-marines/Tokens/Art/plague-bells-2.png",
+            "ImageSecondaryURL": "",
+            "ImageScalar": 1.0,
+            "WidthScale": 0.0,
+            "CustomToken": {
+              "Thickness": 0.085,
+              "MergeDistancePixels": 4.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "GUID": "52d02f",
+      "Name": "Custom_Token",
+      "Transform": {
+        "posX": 0.71,
+        "posY": 1.5,
+        "posZ": -0.71,
+        "rotX": 0.0,
+        "rotY": 180.0,
+        "rotZ": 0.0,
+        "scaleX": 0.206,
+        "scaleY": 1.0,
+        "scaleZ": 0.206
+      },
+      "Nickname": "Blight Grenades",
+      "Description": "Plague Marines\n[FFCF8C]1  Ready    2  Used[-]",
+      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_plague_marines-g24es2y2sf-w099ltpkoa.pdf",
+      "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "ColorDiffuse": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0
+      },
+      "Tags": [],
+      "LayoutGroupSortIndex": 0,
+      "Value": 0,
+      "Locked": false,
+      "Grid": false,
+      "Snap": false,
+      "IgnoreFoW": false,
+      "MeasureMovement": false,
+      "DragSelectable": true,
+      "Autoraise": true,
+      "Sticky": false,
+      "Tooltip": true,
+      "GridProjection": false,
+      "HideWhenFaceDown": false,
+      "Hands": false,
+      "CustomImage": {
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/plague-marines/Tokens/Art/blight-grenades.png",
+        "ImageSecondaryURL": "",
+        "ImageScalar": 1.0,
+        "WidthScale": 0.0,
+        "CustomToken": {
+          "Thickness": 0.085,
+          "MergeDistancePixels": 4.0,
+          "StandUp": false,
+          "Stackable": false
+        }
+      },
+      "States": {
+        "2": {
+          "GUID": "52d030",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": 0.71,
+            "posY": 1.5,
+            "posZ": -0.71,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 0.206,
+            "scaleY": 1.0,
+            "scaleZ": 0.206
+          },
+          "Nickname": "Blight Grenades - Used",
+          "Description": "Plague Marines\n[FFCF8C]1  Ready    2  Used[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_plague_marines-g24es2y2sf-w099ltpkoa.pdf",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": false,
+          "Snap": false,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": false,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": false,
+          "Hands": false,
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/plague-marines/Tokens/Art/blight-grenades-2.png",
+            "ImageSecondaryURL": "",
+            "ImageScalar": 1.0,
+            "WidthScale": 0.0,
+            "CustomToken": {
+              "Thickness": 0.085,
+              "MergeDistancePixels": 4.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "GUID": "52d031",
+      "Name": "Custom_Token",
+      "Transform": {
+        "posX": 2.13,
+        "posY": 1.5,
+        "posZ": -0.71,
+        "rotX": 0.0,
+        "rotY": 180.0,
+        "rotZ": 0.0,
+        "scaleX": 0.206,
+        "scaleY": 1.0,
+        "scaleZ": 0.206
+      },
+      "Nickname": "Plague Rounds",
+      "Description": "Plague Marines\n[FFCF8C]1  Ready    2  Used[-]",
+      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_plague_marines-g24es2y2sf-w099ltpkoa.pdf",
+      "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "ColorDiffuse": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0
+      },
+      "Tags": [],
+      "LayoutGroupSortIndex": 0,
+      "Value": 0,
+      "Locked": false,
+      "Grid": false,
+      "Snap": false,
+      "IgnoreFoW": false,
+      "MeasureMovement": false,
+      "DragSelectable": true,
+      "Autoraise": true,
+      "Sticky": false,
+      "Tooltip": true,
+      "GridProjection": false,
+      "HideWhenFaceDown": false,
+      "Hands": false,
+      "CustomImage": {
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/plague-marines/Tokens/Art/plague-rounds.png",
+        "ImageSecondaryURL": "",
+        "ImageScalar": 1.0,
+        "WidthScale": 0.0,
+        "CustomToken": {
+          "Thickness": 0.085,
+          "MergeDistancePixels": 4.0,
+          "StandUp": false,
+          "Stackable": false
+        }
+      },
+      "States": {
+        "2": {
+          "GUID": "52d032",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": 2.13,
+            "posY": 1.5,
+            "posZ": -0.71,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 0.206,
+            "scaleY": 1.0,
+            "scaleZ": 0.206
+          },
+          "Nickname": "Plague Rounds - Used",
+          "Description": "Plague Marines\n[FFCF8C]1  Ready    2  Used[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_plague_marines-g24es2y2sf-w099ltpkoa.pdf",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": false,
+          "Snap": false,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": false,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": false,
+          "Hands": false,
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/plague-marines/Tokens/Art/plague-rounds-2.png",
+            "ImageSecondaryURL": "",
+            "ImageScalar": 1.0,
+            "WidthScale": 0.0,
+            "CustomToken": {
+              "Thickness": 0.085,
+              "MergeDistancePixels": 4.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "GUID": "52d033",
+      "Name": "Custom_Token",
+      "Transform": {
+        "posX": 3.55,
+        "posY": 1.5,
+        "posZ": -0.71,
+        "rotX": 0.0,
+        "rotY": 180.0,
+        "rotZ": 0.0,
+        "scaleX": 0.206,
+        "scaleY": 1.0,
+        "scaleZ": 0.206
+      },
+      "Nickname": "Poison Vents",
+      "Description": "Plague Marines\n[FFCF8C]1  Ready    2  Used[-]",
+      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_plague_marines-g24es2y2sf-w099ltpkoa.pdf",
+      "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "ColorDiffuse": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0
+      },
+      "Tags": [],
+      "LayoutGroupSortIndex": 0,
+      "Value": 0,
+      "Locked": false,
+      "Grid": false,
+      "Snap": false,
+      "IgnoreFoW": false,
+      "MeasureMovement": false,
+      "DragSelectable": true,
+      "Autoraise": true,
+      "Sticky": false,
+      "Tooltip": true,
+      "GridProjection": false,
+      "HideWhenFaceDown": false,
+      "Hands": false,
+      "CustomImage": {
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/plague-marines/Tokens/Art/poison-vents.png",
+        "ImageSecondaryURL": "",
+        "ImageScalar": 1.0,
+        "WidthScale": 0.0,
+        "CustomToken": {
+          "Thickness": 0.085,
+          "MergeDistancePixels": 4.0,
+          "StandUp": false,
+          "Stackable": false
+        }
+      },
+      "States": {
+        "2": {
+          "GUID": "52d034",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": 3.55,
+            "posY": 1.5,
+            "posZ": -0.71,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 0.206,
+            "scaleY": 1.0,
+            "scaleZ": 0.206
+          },
+          "Nickname": "Poison Vents - Used",
+          "Description": "Plague Marines\n[FFCF8C]1  Ready    2  Used[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_plague_marines-g24es2y2sf-w099ltpkoa.pdf",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": false,
+          "Snap": false,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": false,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": false,
+          "Hands": false,
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/plague-marines/Tokens/Art/poison-vents-2.png",
+            "ImageSecondaryURL": "",
+            "ImageScalar": 1.0,
+            "WidthScale": 0.0,
+            "CustomToken": {
+              "Thickness": 0.085,
+              "MergeDistancePixels": 4.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        }
+      }
+    }
+  ]
+}

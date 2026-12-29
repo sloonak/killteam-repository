@@ -1,0 +1,1569 @@
+{
+  "SaveName": "",
+  "Date": "",
+  "VersionNumber": "",
+  "GameMode": "",
+  "GameType": "",
+  "GameComplexity": "",
+  "Tags": [],
+  "Gravity": 0.5,
+  "PlayArea": 0.5,
+  "Table": "",
+  "Sky": "",
+  "Note": "",
+  "TabStates": {},
+  "LuaScript": "",
+  "LuaScriptState": "",
+  "XmlUI": "",
+  "ObjectStates": [
+    {
+      "GUID": "514000",
+      "Name": "DeckCustom",
+      "Transform": {
+        "posX": -6.3,
+        "posY": 1.5,
+        "posZ": 1.35,
+        "rotX": 0.0,
+        "rotY": 180.0,
+        "rotZ": 0.0,
+        "scaleX": 1.27,
+        "scaleY": 1.0,
+        "scaleZ": 1.27
+      },
+      "Nickname": "Battleclade - Operatives",
+      "Description": "[FB9569]BATTLECLADE[-]   /   7 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
+      "GMNotes": "https://assets.warhammer-community.com/eng_battleclade_online_rules-crotgv4bz2-4lvylnxlku.pdf",
+      "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "ColorDiffuse": {
+        "r": 0.713235259,
+        "g": 0.713235259,
+        "b": 0.713235259
+      },
+      "Tags": [],
+      "LayoutGroupSortIndex": 0,
+      "Value": 0,
+      "Locked": false,
+      "Grid": true,
+      "Snap": true,
+      "IgnoreFoW": false,
+      "MeasureMovement": false,
+      "DragSelectable": true,
+      "Autoraise": true,
+      "Sticky": true,
+      "Tooltip": true,
+      "GridProjection": false,
+      "HideWhenFaceDown": true,
+      "Hands": false,
+      "SidewaysCard": false,
+      "CustomDeck": {
+        "4201": {
+          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/battleclade/Art/Face-01.jpg",
+          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/battleclade/Art/Back-01.jpg",
+          "NumWidth": 2,
+          "NumHeight": 4,
+          "BackIsHidden": true,
+          "UniqueBack": false,
+          "Type": 0
+        }
+      },
+      "DeckIDs": [
+        420100,
+        420101,
+        420102,
+        420103,
+        420104,
+        420105,
+        420106
+      ],
+      "ContainedObjects": [
+        {
+          "GUID": "514001",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0,
+            "posY": 1.5,
+            "posZ": 0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Battleclade Technoarcheologist",
+          "Description": "[FB9569]BATTLECLADE[-]   /   Operatives   /   PDF p. 1\nSeeker of Divine Arcana · OMNISCANNER · 1AP",
+          "GMNotes": "https://assets.warhammer-community.com/eng_battleclade_online_rules-crotgv4bz2-4lvylnxlku.pdf#page=1",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CardID": 420100,
+          "CustomDeck": {
+            "4201": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/battleclade/Art/Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/battleclade/Art/Back-01.jpg",
+              "NumWidth": 2,
+              "NumHeight": 4,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          }
+        },
+        {
+          "GUID": "514002",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0,
+            "posY": 1.5,
+            "posZ": 0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Battleclade Auto-Proxy Servitor",
+          "Description": "[FB9569]BATTLECLADE[-]   /   Operatives   /   PDF p. 1\nAchillan Eye · GAZE OF THE OMNISSIAH · 1AP",
+          "GMNotes": "https://assets.warhammer-community.com/eng_battleclade_online_rules-crotgv4bz2-4lvylnxlku.pdf#page=1",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CardID": 420101,
+          "CustomDeck": {
+            "4201": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/battleclade/Art/Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/battleclade/Art/Back-01.jpg",
+              "NumWidth": 2,
+              "NumHeight": 4,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          }
+        },
+        {
+          "GUID": "514003",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0,
+            "posY": 1.5,
+            "posZ": 0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Battleclade Breacher Servitor",
+          "Description": "[FB9569]BATTLECLADE[-]   /   Operatives   /   PDF p. 1\nBREACH · 1AP",
+          "GMNotes": "https://assets.warhammer-community.com/eng_battleclade_online_rules-crotgv4bz2-4lvylnxlku.pdf#page=1",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CardID": 420102,
+          "CustomDeck": {
+            "4201": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/battleclade/Art/Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/battleclade/Art/Back-01.jpg",
+              "NumWidth": 2,
+              "NumHeight": 4,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          }
+        },
+        {
+          "GUID": "514004",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0,
+            "posY": 1.5,
+            "posZ": 0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Battleclade Combat Servitor",
+          "Description": "[FB9569]BATTLECLADE[-]   /   Operatives   /   PDF p. 1",
+          "GMNotes": "https://assets.warhammer-community.com/eng_battleclade_online_rules-crotgv4bz2-4lvylnxlku.pdf#page=1",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CardID": 420103,
+          "CustomDeck": {
+            "4201": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/battleclade/Art/Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/battleclade/Art/Back-01.jpg",
+              "NumWidth": 2,
+              "NumHeight": 4,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          }
+        },
+        {
+          "GUID": "514005",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0,
+            "posY": 1.5,
+            "posZ": 0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Battleclade Gun Servitor",
+          "Description": "[FB9569]BATTLECLADE[-]   /   Operatives   /   PDF p. 2",
+          "GMNotes": "https://assets.warhammer-community.com/eng_battleclade_online_rules-crotgv4bz2-4lvylnxlku.pdf#page=2",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CardID": 420104,
+          "CustomDeck": {
+            "4201": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/battleclade/Art/Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/battleclade/Art/Back-01.jpg",
+              "NumWidth": 2,
+              "NumHeight": 4,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          }
+        },
+        {
+          "GUID": "514006",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0,
+            "posY": 1.5,
+            "posZ": 0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Battleclade Servitor Underseer",
+          "Description": "[FB9569]BATTLECLADE[-]   /   Operatives   /   PDF p. 2\nDATACORONAL ACCUMULATOR · 1AP · NETWORK OVERRIDE · 1AP",
+          "GMNotes": "https://assets.warhammer-community.com/eng_battleclade_online_rules-crotgv4bz2-4lvylnxlku.pdf#page=2",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CardID": 420105,
+          "CustomDeck": {
+            "4201": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/battleclade/Art/Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/battleclade/Art/Back-01.jpg",
+              "NumWidth": 2,
+              "NumHeight": 4,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          }
+        },
+        {
+          "GUID": "514007",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0,
+            "posY": 1.5,
+            "posZ": 0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Battleclade Technomedic Servitor",
+          "Description": "[FB9569]BATTLECLADE[-]   /   Operatives   /   PDF p. 2\nMechanosuture Array · EXPEDIENT REPAIR · 1AP",
+          "GMNotes": "https://assets.warhammer-community.com/eng_battleclade_online_rules-crotgv4bz2-4lvylnxlku.pdf#page=2",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CardID": 420106,
+          "CustomDeck": {
+            "4201": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/battleclade/Art/Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/battleclade/Art/Back-01.jpg",
+              "NumWidth": 2,
+              "NumHeight": 4,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "GUID": "514008",
+      "Name": "DeckCustom",
+      "Transform": {
+        "posX": 0.1,
+        "posY": 1.5,
+        "posZ": 4.35,
+        "rotX": 0.0,
+        "rotY": 180.0,
+        "rotZ": 0.0,
+        "scaleX": 1.27,
+        "scaleY": 1.0,
+        "scaleZ": 1.27
+      },
+      "Nickname": "Battleclade - Faction Rules",
+      "Description": "[73CAFA]BATTLECLADE[-]   /   3 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
+      "GMNotes": "https://assets.warhammer-community.com/eng_battleclade_online_rules-crotgv4bz2-4lvylnxlku.pdf",
+      "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "ColorDiffuse": {
+        "r": 0.713235259,
+        "g": 0.713235259,
+        "b": 0.713235259
+      },
+      "Tags": [],
+      "LayoutGroupSortIndex": 0,
+      "Value": 0,
+      "Locked": false,
+      "Grid": true,
+      "Snap": true,
+      "IgnoreFoW": false,
+      "MeasureMovement": false,
+      "DragSelectable": true,
+      "Autoraise": true,
+      "Sticky": true,
+      "Tooltip": true,
+      "GridProjection": false,
+      "HideWhenFaceDown": true,
+      "Hands": false,
+      "SidewaysCard": false,
+      "CustomDeck": {
+        "4202": {
+          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/battleclade/Art/Face-02.jpg",
+          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/battleclade/Art/Back-02.jpg",
+          "NumWidth": 2,
+          "NumHeight": 2,
+          "BackIsHidden": true,
+          "UniqueBack": false,
+          "Type": 0
+        }
+      },
+      "DeckIDs": [
+        420200,
+        420201,
+        420202
+      ],
+      "ContainedObjects": [
+        {
+          "GUID": "514009",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0,
+            "posY": 1.5,
+            "posZ": 0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Operative index",
+          "Description": "[73CAFA]BATTLECLADE[-]   /   Faction rules   /   PDF p. 4\nINFILTRATION, RECON",
+          "GMNotes": "https://assets.warhammer-community.com/eng_battleclade_online_rules-crotgv4bz2-4lvylnxlku.pdf#page=4",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CardID": 420200,
+          "CustomDeck": {
+            "4202": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/battleclade/Art/Face-02.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/battleclade/Art/Back-02.jpg",
+              "NumWidth": 2,
+              "NumHeight": 2,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          }
+        },
+        {
+          "GUID": "51400a",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0,
+            "posY": 1.5,
+            "posZ": 0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Noospheric Network",
+          "Description": "[73CAFA]BATTLECLADE[-]   /   Faction rules   /   PDF p. 4\nServitor / Transfer power for 1 AP before network counteraction",
+          "GMNotes": "https://assets.warhammer-community.com/eng_battleclade_online_rules-crotgv4bz2-4lvylnxlku.pdf#page=4",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CardID": 420201,
+          "CustomDeck": {
+            "4202": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/battleclade/Art/Face-02.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/battleclade/Art/Back-02.jpg",
+              "NumWidth": 2,
+              "NumHeight": 2,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          }
+        },
+        {
+          "GUID": "51400b",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0,
+            "posY": 1.5,
+            "posZ": 0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Token guide",
+          "Description": "[73CAFA]BATTLECLADE[-]   /   Faction rules   /   PDF p. 5\nNUMBER KEYS   /   SWITCH STATES",
+          "GMNotes": "https://assets.warhammer-community.com/eng_battleclade_online_rules-crotgv4bz2-4lvylnxlku.pdf#page=5",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CardID": 420202,
+          "CustomDeck": {
+            "4202": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/battleclade/Art/Face-02.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/battleclade/Art/Back-02.jpg",
+              "NumWidth": 2,
+              "NumHeight": 2,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "GUID": "51400c",
+      "Name": "DeckCustom",
+      "Transform": {
+        "posX": 5.65,
+        "posY": 1.5,
+        "posZ": 4.35,
+        "rotX": 0.0,
+        "rotY": 180.0,
+        "rotZ": 0.0,
+        "scaleX": 1.27,
+        "scaleY": 1.0,
+        "scaleZ": 1.27
+      },
+      "Nickname": "Battleclade - Strategy Ploys",
+      "Description": "[60DFC8]BATTLECLADE[-]   /   4 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
+      "GMNotes": "https://assets.warhammer-community.com/eng_battleclade_online_rules-crotgv4bz2-4lvylnxlku.pdf",
+      "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "ColorDiffuse": {
+        "r": 0.713235259,
+        "g": 0.713235259,
+        "b": 0.713235259
+      },
+      "Tags": [],
+      "LayoutGroupSortIndex": 0,
+      "Value": 0,
+      "Locked": false,
+      "Grid": true,
+      "Snap": true,
+      "IgnoreFoW": false,
+      "MeasureMovement": false,
+      "DragSelectable": true,
+      "Autoraise": true,
+      "Sticky": true,
+      "Tooltip": true,
+      "GridProjection": false,
+      "HideWhenFaceDown": true,
+      "Hands": false,
+      "SidewaysCard": false,
+      "CustomDeck": {
+        "4203": {
+          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/battleclade/Art/Face-03.jpg",
+          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/battleclade/Art/Back-03.jpg",
+          "NumWidth": 3,
+          "NumHeight": 2,
+          "BackIsHidden": true,
+          "UniqueBack": false,
+          "Type": 0
+        }
+      },
+      "DeckIDs": [
+        420300,
+        420301,
+        420302,
+        420303
+      ],
+      "ContainedObjects": [
+        {
+          "GUID": "51400d",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0,
+            "posY": 1.5,
+            "posZ": 0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Noospheric Possession",
+          "Description": "[60DFC8]BATTLECLADE[-]   /   Strategy ploys   /   PDF p. 5\nNearby commander / Servitor Accurate 1",
+          "GMNotes": "https://assets.warhammer-community.com/eng_battleclade_online_rules-crotgv4bz2-4lvylnxlku.pdf#page=5",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CardID": 420300,
+          "CustomDeck": {
+            "4203": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/battleclade/Art/Face-03.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/battleclade/Art/Back-03.jpg",
+              "NumWidth": 3,
+              "NumHeight": 2,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          }
+        },
+        {
+          "GUID": "51400e",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0,
+            "posY": 1.5,
+            "posZ": 0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Duty Of Reclamation",
+          "Description": "[60DFC8]BATTLECLADE[-]   /   Strategy ploys   /   PDF p. 5\nContest marker / Free Command Re-roll",
+          "GMNotes": "https://assets.warhammer-community.com/eng_battleclade_online_rules-crotgv4bz2-4lvylnxlku.pdf#page=5",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CardID": 420301,
+          "CustomDeck": {
+            "4203": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/battleclade/Art/Face-03.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/battleclade/Art/Back-03.jpg",
+              "NumWidth": 3,
+              "NumHeight": 2,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          }
+        },
+        {
+          "GUID": "51400f",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0,
+            "posY": 1.5,
+            "posZ": 0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Incantation Of The Iron Soul",
+          "Description": "[60DFC8]BATTLECLADE[-]   /   Strategy ploys   /   PDF p. 5\nDamage 3+ / Roll to reduce by 1",
+          "GMNotes": "https://assets.warhammer-community.com/eng_battleclade_online_rules-crotgv4bz2-4lvylnxlku.pdf#page=5",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CardID": 420302,
+          "CustomDeck": {
+            "4203": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/battleclade/Art/Face-03.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/battleclade/Art/Back-03.jpg",
+              "NumWidth": 3,
+              "NumHeight": 2,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          }
+        },
+        {
+          "GUID": "514010",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0,
+            "posY": 1.5,
+            "posZ": 0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Prioritised Acquisition",
+          "Description": "[60DFC8]BATTLECLADE[-]   /   Strategy ploys   /   PDF p. 6\nMarker / Control and melee bonus",
+          "GMNotes": "https://assets.warhammer-community.com/eng_battleclade_online_rules-crotgv4bz2-4lvylnxlku.pdf#page=6",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CardID": 420303,
+          "CustomDeck": {
+            "4203": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/battleclade/Art/Face-03.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/battleclade/Art/Back-03.jpg",
+              "NumWidth": 3,
+              "NumHeight": 2,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "GUID": "514011",
+      "Name": "DeckCustom",
+      "Transform": {
+        "posX": 0.1,
+        "posY": 1.5,
+        "posZ": -1.65,
+        "rotX": 0.0,
+        "rotY": 180.0,
+        "rotZ": 0.0,
+        "scaleX": 1.27,
+        "scaleY": 1.0,
+        "scaleZ": 1.27
+      },
+      "Nickname": "Battleclade - Firefight Ploys",
+      "Description": "[FFCC6E]BATTLECLADE[-]   /   4 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
+      "GMNotes": "https://assets.warhammer-community.com/eng_battleclade_online_rules-crotgv4bz2-4lvylnxlku.pdf",
+      "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "ColorDiffuse": {
+        "r": 0.713235259,
+        "g": 0.713235259,
+        "b": 0.713235259
+      },
+      "Tags": [],
+      "LayoutGroupSortIndex": 0,
+      "Value": 0,
+      "Locked": false,
+      "Grid": true,
+      "Snap": true,
+      "IgnoreFoW": false,
+      "MeasureMovement": false,
+      "DragSelectable": true,
+      "Autoraise": true,
+      "Sticky": true,
+      "Tooltip": true,
+      "GridProjection": false,
+      "HideWhenFaceDown": true,
+      "Hands": false,
+      "SidewaysCard": false,
+      "CustomDeck": {
+        "4204": {
+          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/battleclade/Art/Face-04.jpg",
+          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/battleclade/Art/Back-04.jpg",
+          "NumWidth": 3,
+          "NumHeight": 2,
+          "BackIsHidden": true,
+          "UniqueBack": false,
+          "Type": 0
+        }
+      },
+      "DeckIDs": [
+        420400,
+        420401,
+        420402,
+        420403
+      ],
+      "ContainedObjects": [
+        {
+          "GUID": "514012",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0,
+            "posY": 1.5,
+            "posZ": 0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "System Exorcism",
+          "Description": "[FFCC6E]BATTLECLADE[-]   /   Firefight ploys   /   PDF p. 6\nActivate / Clear a hostile modifier",
+          "GMNotes": "https://assets.warhammer-community.com/eng_battleclade_online_rules-crotgv4bz2-4lvylnxlku.pdf#page=6",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CardID": 420400,
+          "CustomDeck": {
+            "4204": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/battleclade/Art/Face-04.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/battleclade/Art/Back-04.jpg",
+              "NumWidth": 3,
+              "NumHeight": 2,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          }
+        },
+        {
+          "GUID": "514013",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0,
+            "posY": 1.5,
+            "posZ": 0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Remote Access",
+          "Description": "[FFCC6E]BATTLECLADE[-]   /   Firefight ploys   /   PDF p. 6\nTech-priest / Remote access at 4″",
+          "GMNotes": "https://assets.warhammer-community.com/eng_battleclade_online_rules-crotgv4bz2-4lvylnxlku.pdf#page=6",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CardID": 420401,
+          "CustomDeck": {
+            "4204": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/battleclade/Art/Face-04.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/battleclade/Art/Back-04.jpg",
+              "NumWidth": 3,
+              "NumHeight": 2,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          }
+        },
+        {
+          "GUID": "514014",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0,
+            "posY": 1.5,
+            "posZ": 0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Auto-Ferric Supplication",
+          "Description": "[FFCC6E]BATTLECLADE[-]   /   Firefight ploys   /   PDF p. 6\nTech-priest / Ignore Piercing",
+          "GMNotes": "https://assets.warhammer-community.com/eng_battleclade_online_rules-crotgv4bz2-4lvylnxlku.pdf#page=6",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CardID": 420402,
+          "CustomDeck": {
+            "4204": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/battleclade/Art/Face-04.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/battleclade/Art/Back-04.jpg",
+              "NumWidth": 3,
+              "NumHeight": 2,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          }
+        },
+        {
+          "GUID": "514015",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0,
+            "posY": 1.5,
+            "posZ": 0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Servile Surrogacy",
+          "Description": "[FFCC6E]BATTLECLADE[-]   /   Firefight ploys   /   PDF p. 7\nNearby Servitor / Intercept shot",
+          "GMNotes": "https://assets.warhammer-community.com/eng_battleclade_online_rules-crotgv4bz2-4lvylnxlku.pdf#page=7",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CardID": 420403,
+          "CustomDeck": {
+            "4204": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/battleclade/Art/Face-04.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/battleclade/Art/Back-04.jpg",
+              "NumWidth": 3,
+              "NumHeight": 2,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "GUID": "514016",
+      "Name": "DeckCustom",
+      "Transform": {
+        "posX": 5.65,
+        "posY": 1.5,
+        "posZ": -1.65,
+        "rotX": 0.0,
+        "rotY": 180.0,
+        "rotZ": 0.0,
+        "scaleX": 1.27,
+        "scaleY": 1.0,
+        "scaleZ": 1.27
+      },
+      "Nickname": "Battleclade - Faction Equipment",
+      "Description": "[B1A9FF]BATTLECLADE[-]   /   4 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
+      "GMNotes": "https://assets.warhammer-community.com/eng_battleclade_online_rules-crotgv4bz2-4lvylnxlku.pdf",
+      "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "ColorDiffuse": {
+        "r": 0.713235259,
+        "g": 0.713235259,
+        "b": 0.713235259
+      },
+      "Tags": [],
+      "LayoutGroupSortIndex": 0,
+      "Value": 0,
+      "Locked": false,
+      "Grid": true,
+      "Snap": true,
+      "IgnoreFoW": false,
+      "MeasureMovement": false,
+      "DragSelectable": true,
+      "Autoraise": true,
+      "Sticky": true,
+      "Tooltip": true,
+      "GridProjection": false,
+      "HideWhenFaceDown": true,
+      "Hands": false,
+      "SidewaysCard": false,
+      "CustomDeck": {
+        "4205": {
+          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/battleclade/Art/Face-05.jpg",
+          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/battleclade/Art/Back-05.jpg",
+          "NumWidth": 3,
+          "NumHeight": 2,
+          "BackIsHidden": true,
+          "UniqueBack": false,
+          "Type": 0
+        }
+      },
+      "DeckIDs": [
+        420500,
+        420501,
+        420502,
+        420503
+      ],
+      "ContainedObjects": [
+        {
+          "GUID": "514017",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0,
+            "posY": 1.5,
+            "posZ": 0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Covert Guises",
+          "Description": "[B1A9FF]BATTLECLADE[-]   /   Faction equipment   /   PDF p. 7\nFirst turn / Reposition D3 allies",
+          "GMNotes": "https://assets.warhammer-community.com/eng_battleclade_online_rules-crotgv4bz2-4lvylnxlku.pdf#page=7",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CardID": 420500,
+          "CustomDeck": {
+            "4205": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/battleclade/Art/Face-05.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/battleclade/Art/Back-05.jpg",
+              "NumWidth": 3,
+              "NumHeight": 2,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          }
+        },
+        {
+          "GUID": "514018",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0,
+            "posY": 1.5,
+            "posZ": 0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Electromantic Capacitors",
+          "Description": "[B1A9FF]BATTLECLADE[-]   /   Faction equipment   /   PDF p. 7\nMelee Shock / Severe on retaliation",
+          "GMNotes": "https://assets.warhammer-community.com/eng_battleclade_online_rules-crotgv4bz2-4lvylnxlku.pdf#page=7",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CardID": 420501,
+          "CustomDeck": {
+            "4205": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/battleclade/Art/Face-05.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/battleclade/Art/Back-05.jpg",
+              "NumWidth": 3,
+              "NumHeight": 2,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          }
+        },
+        {
+          "GUID": "514019",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0,
+            "posY": 1.5,
+            "posZ": 0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Concealed Apparatus",
+          "Description": "[B1A9FF]BATTLECLADE[-]   /   Faction equipment   /   PDF p. 7\nServitor / Access alternate weapon",
+          "GMNotes": "https://assets.warhammer-community.com/eng_battleclade_online_rules-crotgv4bz2-4lvylnxlku.pdf#page=7",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CardID": 420502,
+          "CustomDeck": {
+            "4205": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/battleclade/Art/Face-05.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/battleclade/Art/Back-05.jpg",
+              "NumWidth": 3,
+              "NumHeight": 2,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          }
+        },
+        {
+          "GUID": "51401a",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0,
+            "posY": 1.5,
+            "posZ": 0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Neurocyclic Reserve Cells",
+          "Description": "[B1A9FF]BATTLECLADE[-]   /   Faction equipment   /   PDF p. 8\nTransfer Power / 0 AP once per TP",
+          "GMNotes": "https://assets.warhammer-community.com/eng_battleclade_online_rules-crotgv4bz2-4lvylnxlku.pdf#page=8",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CardID": 420503,
+          "CustomDeck": {
+            "4205": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/battleclade/Art/Face-05.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/battleclade/Art/Back-05.jpg",
+              "NumWidth": 3,
+              "NumHeight": 2,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,631 @@
+{
+  "SaveName": "",
+  "Date": "",
+  "VersionNumber": "",
+  "GameMode": "",
+  "GameType": "",
+  "GameComplexity": "",
+  "Tags": [],
+  "Gravity": 0.5,
+  "PlayArea": 0.5,
+  "Table": "",
+  "Sky": "",
+  "Note": "",
+  "TabStates": {},
+  "LuaScript": "",
+  "LuaScriptState": "",
+  "XmlUI": "",
+  "ObjectStates": [
+    {
+      "GUID": "500021",
+      "Name": "Custom_Token",
+      "Transform": {
+        "posX": -4.97,
+        "posY": 1.5,
+        "posZ": 0.0,
+        "rotX": 0.0,
+        "rotY": 180.0,
+        "rotZ": 0.0,
+        "scaleX": 0.206,
+        "scaleY": 1.0,
+        "scaleZ": 0.206
+      },
+      "Nickname": "Damnation Point",
+      "Description": "Murderwing",
+      "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_murderwing-zxllmaqp3f-lgnyy66vvq.pdf#page=7",
+      "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "ColorDiffuse": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0
+      },
+      "Tags": [],
+      "LayoutGroupSortIndex": 0,
+      "Value": 0,
+      "Locked": false,
+      "Grid": false,
+      "Snap": false,
+      "IgnoreFoW": false,
+      "MeasureMovement": false,
+      "DragSelectable": true,
+      "Autoraise": true,
+      "Sticky": false,
+      "Tooltip": true,
+      "GridProjection": false,
+      "HideWhenFaceDown": false,
+      "Hands": false,
+      "CustomImage": {
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Tokens/Art/damnation-point.png",
+        "ImageSecondaryURL": "",
+        "ImageScalar": 1.0,
+        "WidthScale": 0.0,
+        "CustomToken": {
+          "Thickness": 0.085,
+          "MergeDistancePixels": 4.0,
+          "StandUp": false,
+          "Stackable": false
+        }
+      }
+    },
+    {
+      "GUID": "500022",
+      "Name": "Custom_Token",
+      "Transform": {
+        "posX": -3.55,
+        "posY": 1.5,
+        "posZ": 0.0,
+        "rotX": 0.0,
+        "rotY": 180.0,
+        "rotZ": 0.0,
+        "scaleX": 0.206,
+        "scaleY": 1.0,
+        "scaleZ": 0.206
+      },
+      "Nickname": "Damnation Point",
+      "Description": "Murderwing",
+      "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_murderwing-zxllmaqp3f-lgnyy66vvq.pdf#page=7",
+      "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "ColorDiffuse": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0
+      },
+      "Tags": [],
+      "LayoutGroupSortIndex": 0,
+      "Value": 0,
+      "Locked": false,
+      "Grid": false,
+      "Snap": false,
+      "IgnoreFoW": false,
+      "MeasureMovement": false,
+      "DragSelectable": true,
+      "Autoraise": true,
+      "Sticky": false,
+      "Tooltip": true,
+      "GridProjection": false,
+      "HideWhenFaceDown": false,
+      "Hands": false,
+      "CustomImage": {
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Tokens/Art/damnation-point.png",
+        "ImageSecondaryURL": "",
+        "ImageScalar": 1.0,
+        "WidthScale": 0.0,
+        "CustomToken": {
+          "Thickness": 0.085,
+          "MergeDistancePixels": 4.0,
+          "StandUp": false,
+          "Stackable": false
+        }
+      }
+    },
+    {
+      "GUID": "500023",
+      "Name": "Custom_Token",
+      "Transform": {
+        "posX": -2.13,
+        "posY": 1.5,
+        "posZ": 0.0,
+        "rotX": 0.0,
+        "rotY": 180.0,
+        "rotZ": 0.0,
+        "scaleX": 0.206,
+        "scaleY": 1.0,
+        "scaleZ": 0.206
+      },
+      "Nickname": "Damnation Point",
+      "Description": "Murderwing",
+      "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_murderwing-zxllmaqp3f-lgnyy66vvq.pdf#page=7",
+      "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "ColorDiffuse": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0
+      },
+      "Tags": [],
+      "LayoutGroupSortIndex": 0,
+      "Value": 0,
+      "Locked": false,
+      "Grid": false,
+      "Snap": false,
+      "IgnoreFoW": false,
+      "MeasureMovement": false,
+      "DragSelectable": true,
+      "Autoraise": true,
+      "Sticky": false,
+      "Tooltip": true,
+      "GridProjection": false,
+      "HideWhenFaceDown": false,
+      "Hands": false,
+      "CustomImage": {
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Tokens/Art/damnation-point.png",
+        "ImageSecondaryURL": "",
+        "ImageScalar": 1.0,
+        "WidthScale": 0.0,
+        "CustomToken": {
+          "Thickness": 0.085,
+          "MergeDistancePixels": 4.0,
+          "StandUp": false,
+          "Stackable": false
+        }
+      }
+    },
+    {
+      "GUID": "500024",
+      "Name": "Custom_Token",
+      "Transform": {
+        "posX": -0.71,
+        "posY": 1.5,
+        "posZ": 0.0,
+        "rotX": 0.0,
+        "rotY": 180.0,
+        "rotZ": 0.0,
+        "scaleX": 0.206,
+        "scaleY": 1.0,
+        "scaleZ": 0.206
+      },
+      "Nickname": "Damnation Point",
+      "Description": "Murderwing",
+      "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_murderwing-zxllmaqp3f-lgnyy66vvq.pdf#page=7",
+      "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "ColorDiffuse": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0
+      },
+      "Tags": [],
+      "LayoutGroupSortIndex": 0,
+      "Value": 0,
+      "Locked": false,
+      "Grid": false,
+      "Snap": false,
+      "IgnoreFoW": false,
+      "MeasureMovement": false,
+      "DragSelectable": true,
+      "Autoraise": true,
+      "Sticky": false,
+      "Tooltip": true,
+      "GridProjection": false,
+      "HideWhenFaceDown": false,
+      "Hands": false,
+      "CustomImage": {
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Tokens/Art/damnation-point.png",
+        "ImageSecondaryURL": "",
+        "ImageScalar": 1.0,
+        "WidthScale": 0.0,
+        "CustomToken": {
+          "Thickness": 0.085,
+          "MergeDistancePixels": 4.0,
+          "StandUp": false,
+          "Stackable": false
+        }
+      }
+    },
+    {
+      "GUID": "500025",
+      "Name": "Custom_Token",
+      "Transform": {
+        "posX": 0.71,
+        "posY": 1.5,
+        "posZ": 0.0,
+        "rotX": 0.0,
+        "rotY": 180.0,
+        "rotZ": 0.0,
+        "scaleX": 0.22784,
+        "scaleY": 1.0,
+        "scaleZ": 0.22784
+      },
+      "Nickname": "Warp Marker",
+      "Description": "Murderwing",
+      "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_murderwing-zxllmaqp3f-lgnyy66vvq.pdf#page=7",
+      "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "ColorDiffuse": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0
+      },
+      "Tags": [],
+      "LayoutGroupSortIndex": 0,
+      "Value": 0,
+      "Locked": false,
+      "Grid": false,
+      "Snap": false,
+      "IgnoreFoW": false,
+      "MeasureMovement": false,
+      "DragSelectable": true,
+      "Autoraise": true,
+      "Sticky": false,
+      "Tooltip": true,
+      "GridProjection": false,
+      "HideWhenFaceDown": false,
+      "Hands": false,
+      "CustomImage": {
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Tokens/Art/warp-marker.png",
+        "ImageSecondaryURL": "",
+        "ImageScalar": 1.0,
+        "WidthScale": 0.0,
+        "CustomToken": {
+          "Thickness": 0.085,
+          "MergeDistancePixels": 4.0,
+          "StandUp": false,
+          "Stackable": false
+        }
+      }
+    },
+    {
+      "GUID": "500026",
+      "Name": "Custom_Token",
+      "Transform": {
+        "posX": 2.13,
+        "posY": 1.5,
+        "posZ": 0.0,
+        "rotX": 0.0,
+        "rotY": 180.0,
+        "rotZ": 0.0,
+        "scaleX": 0.206,
+        "scaleY": 1.0,
+        "scaleZ": 0.206
+      },
+      "Nickname": "Challenge",
+      "Description": "Murderwing\n[FFCF8C]1  Ready    2  Used[-]",
+      "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_murderwing-zxllmaqp3f-lgnyy66vvq.pdf#page=7",
+      "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "ColorDiffuse": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0
+      },
+      "Tags": [],
+      "LayoutGroupSortIndex": 0,
+      "Value": 0,
+      "Locked": false,
+      "Grid": false,
+      "Snap": false,
+      "IgnoreFoW": false,
+      "MeasureMovement": false,
+      "DragSelectable": true,
+      "Autoraise": true,
+      "Sticky": false,
+      "Tooltip": true,
+      "GridProjection": false,
+      "HideWhenFaceDown": false,
+      "Hands": false,
+      "CustomImage": {
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Tokens/Art/challenge.png",
+        "ImageSecondaryURL": "",
+        "ImageScalar": 1.0,
+        "WidthScale": 0.0,
+        "CustomToken": {
+          "Thickness": 0.085,
+          "MergeDistancePixels": 4.0,
+          "StandUp": false,
+          "Stackable": false
+        }
+      },
+      "States": {
+        "2": {
+          "GUID": "500027",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": 2.13,
+            "posY": 1.5,
+            "posZ": 0.0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 0.206,
+            "scaleY": 1.0,
+            "scaleZ": 0.206
+          },
+          "Nickname": "Challenge - Used",
+          "Description": "Murderwing\n[FFCF8C]1  Ready    2  Used[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_murderwing-zxllmaqp3f-lgnyy66vvq.pdf#page=7",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": false,
+          "Snap": false,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": false,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": false,
+          "Hands": false,
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Tokens/Art/challenge-2.png",
+            "ImageSecondaryURL": "",
+            "ImageScalar": 1.0,
+            "WidthScale": 0.0,
+            "CustomToken": {
+              "Thickness": 0.085,
+              "MergeDistancePixels": 4.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "GUID": "500028",
+      "Name": "Custom_Token",
+      "Transform": {
+        "posX": 3.55,
+        "posY": 1.5,
+        "posZ": 0.0,
+        "rotX": 0.0,
+        "rotY": 180.0,
+        "rotZ": 0.0,
+        "scaleX": 0.206,
+        "scaleY": 1.0,
+        "scaleZ": 0.206
+      },
+      "Nickname": "Warp Fuel",
+      "Description": "Murderwing\n[FFCF8C]1  Ready    2  Used[-]",
+      "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_murderwing-zxllmaqp3f-lgnyy66vvq.pdf#page=7",
+      "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "ColorDiffuse": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0
+      },
+      "Tags": [],
+      "LayoutGroupSortIndex": 0,
+      "Value": 0,
+      "Locked": false,
+      "Grid": false,
+      "Snap": false,
+      "IgnoreFoW": false,
+      "MeasureMovement": false,
+      "DragSelectable": true,
+      "Autoraise": true,
+      "Sticky": false,
+      "Tooltip": true,
+      "GridProjection": false,
+      "HideWhenFaceDown": false,
+      "Hands": false,
+      "CustomImage": {
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Tokens/Art/warp-fuel.png",
+        "ImageSecondaryURL": "",
+        "ImageScalar": 1.0,
+        "WidthScale": 0.0,
+        "CustomToken": {
+          "Thickness": 0.085,
+          "MergeDistancePixels": 4.0,
+          "StandUp": false,
+          "Stackable": false
+        }
+      },
+      "States": {
+        "2": {
+          "GUID": "500029",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": 3.55,
+            "posY": 1.5,
+            "posZ": 0.0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 0.206,
+            "scaleY": 1.0,
+            "scaleZ": 0.206
+          },
+          "Nickname": "Warp Fuel - Used",
+          "Description": "Murderwing\n[FFCF8C]1  Ready    2  Used[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_murderwing-zxllmaqp3f-lgnyy66vvq.pdf#page=7",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": false,
+          "Snap": false,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": false,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": false,
+          "Hands": false,
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Tokens/Art/warp-fuel-2.png",
+            "ImageSecondaryURL": "",
+            "ImageScalar": 1.0,
+            "WidthScale": 0.0,
+            "CustomToken": {
+              "Thickness": 0.085,
+              "MergeDistancePixels": 4.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "GUID": "50002a",
+      "Name": "Custom_Token",
+      "Transform": {
+        "posX": 4.97,
+        "posY": 1.5,
+        "posZ": 0.0,
+        "rotX": 0.0,
+        "rotY": 180.0,
+        "rotZ": 0.0,
+        "scaleX": 0.206,
+        "scaleY": 1.0,
+        "scaleZ": 0.206
+      },
+      "Nickname": "Vox-casters",
+      "Description": "Murderwing\n[FFCF8C]1  Ready    2  Used[-]",
+      "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_murderwing-zxllmaqp3f-lgnyy66vvq.pdf#page=7",
+      "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "ColorDiffuse": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0
+      },
+      "Tags": [],
+      "LayoutGroupSortIndex": 0,
+      "Value": 0,
+      "Locked": false,
+      "Grid": false,
+      "Snap": false,
+      "IgnoreFoW": false,
+      "MeasureMovement": false,
+      "DragSelectable": true,
+      "Autoraise": true,
+      "Sticky": false,
+      "Tooltip": true,
+      "GridProjection": false,
+      "HideWhenFaceDown": false,
+      "Hands": false,
+      "CustomImage": {
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Tokens/Art/vox-casters.png",
+        "ImageSecondaryURL": "",
+        "ImageScalar": 1.0,
+        "WidthScale": 0.0,
+        "CustomToken": {
+          "Thickness": 0.085,
+          "MergeDistancePixels": 4.0,
+          "StandUp": false,
+          "Stackable": false
+        }
+      },
+      "States": {
+        "2": {
+          "GUID": "50002b",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": 4.97,
+            "posY": 1.5,
+            "posZ": 0.0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 0.206,
+            "scaleY": 1.0,
+            "scaleZ": 0.206
+          },
+          "Nickname": "Vox-casters - Used",
+          "Description": "Murderwing\n[FFCF8C]1  Ready    2  Used[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_murderwing-zxllmaqp3f-lgnyy66vvq.pdf#page=7",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": false,
+          "Snap": false,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": false,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": false,
+          "Hands": false,
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/murderwing/Tokens/Art/vox-casters-2.png",
+            "ImageSecondaryURL": "",
+            "ImageScalar": 1.0,
+            "WidthScale": 0.0,
+            "CustomToken": {
+              "Thickness": 0.085,
+              "MergeDistancePixels": 4.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        }
+      }
+    }
+  ]
+}

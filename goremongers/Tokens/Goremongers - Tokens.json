@@ -1,0 +1,2250 @@
+{
+  "SaveName": "",
+  "Date": "",
+  "VersionNumber": "",
+  "GameMode": "",
+  "GameType": "",
+  "GameComplexity": "",
+  "Tags": [],
+  "Gravity": 0.5,
+  "PlayArea": 0.5,
+  "Table": "",
+  "Sky": "",
+  "Note": "",
+  "TabStates": {},
+  "LuaScript": "",
+  "LuaScriptState": "",
+  "XmlUI": "",
+  "ObjectStates": [
+    {
+      "GUID": "52b023",
+      "Name": "Custom_Token",
+      "Transform": {
+        "posX": -5.68,
+        "posY": 1.5,
+        "posZ": 0.71,
+        "rotX": 0.0,
+        "rotY": 180.0,
+        "rotZ": 0.0,
+        "scaleX": 0.206,
+        "scaleY": 1.0,
+        "scaleZ": 0.206
+      },
+      "Nickname": "Gore Tank - Half",
+      "Description": "Goremongers\n[FFCF8C]1  Half    2  Full    3  Empty[-]",
+      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_goremongers-koq98fxysa-7cc5ewsb8n.pdf#page=6",
+      "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "ColorDiffuse": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0
+      },
+      "Tags": [],
+      "LayoutGroupSortIndex": 0,
+      "Value": 0,
+      "Locked": false,
+      "Grid": false,
+      "Snap": false,
+      "IgnoreFoW": false,
+      "MeasureMovement": false,
+      "DragSelectable": true,
+      "Autoraise": true,
+      "Sticky": false,
+      "Tooltip": true,
+      "GridProjection": false,
+      "HideWhenFaceDown": false,
+      "Hands": false,
+      "CustomImage": {
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/goremongers/Tokens/Art/gore-tank.png",
+        "ImageSecondaryURL": "",
+        "ImageScalar": 1.0,
+        "WidthScale": 0.0,
+        "CustomToken": {
+          "Thickness": 0.085,
+          "MergeDistancePixels": 4.0,
+          "StandUp": false,
+          "Stackable": false
+        }
+      },
+      "States": {
+        "2": {
+          "GUID": "52b024",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": -5.68,
+            "posY": 1.5,
+            "posZ": 0.71,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 0.206,
+            "scaleY": 1.0,
+            "scaleZ": 0.206
+          },
+          "Nickname": "Gore Tank - Full",
+          "Description": "Goremongers\n[FFCF8C]1  Half    2  Full    3  Empty[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_goremongers-koq98fxysa-7cc5ewsb8n.pdf#page=6",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": false,
+          "Snap": false,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": false,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": false,
+          "Hands": false,
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/goremongers/Tokens/Art/gore-tank-2.png",
+            "ImageSecondaryURL": "",
+            "ImageScalar": 1.0,
+            "WidthScale": 0.0,
+            "CustomToken": {
+              "Thickness": 0.085,
+              "MergeDistancePixels": 4.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        },
+        "3": {
+          "GUID": "52b025",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": -5.68,
+            "posY": 1.5,
+            "posZ": 0.71,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 0.206,
+            "scaleY": 1.0,
+            "scaleZ": 0.206
+          },
+          "Nickname": "Gore Tank - Empty",
+          "Description": "Goremongers\n[FFCF8C]1  Half    2  Full    3  Empty[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_goremongers-koq98fxysa-7cc5ewsb8n.pdf#page=6",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": false,
+          "Snap": false,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": false,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": false,
+          "Hands": false,
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/goremongers/Tokens/Art/gore-tank-3.png",
+            "ImageSecondaryURL": "",
+            "ImageScalar": 1.0,
+            "WidthScale": 0.0,
+            "CustomToken": {
+              "Thickness": 0.085,
+              "MergeDistancePixels": 4.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "GUID": "52b026",
+      "Name": "Custom_Token",
+      "Transform": {
+        "posX": -4.26,
+        "posY": 1.5,
+        "posZ": 0.71,
+        "rotX": 0.0,
+        "rotY": 180.0,
+        "rotZ": 0.0,
+        "scaleX": 0.206,
+        "scaleY": 1.0,
+        "scaleZ": 0.206
+      },
+      "Nickname": "Gore Tank - Half",
+      "Description": "Goremongers\n[FFCF8C]1  Half    2  Full    3  Empty[-]",
+      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_goremongers-koq98fxysa-7cc5ewsb8n.pdf#page=6",
+      "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "ColorDiffuse": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0
+      },
+      "Tags": [],
+      "LayoutGroupSortIndex": 0,
+      "Value": 0,
+      "Locked": false,
+      "Grid": false,
+      "Snap": false,
+      "IgnoreFoW": false,
+      "MeasureMovement": false,
+      "DragSelectable": true,
+      "Autoraise": true,
+      "Sticky": false,
+      "Tooltip": true,
+      "GridProjection": false,
+      "HideWhenFaceDown": false,
+      "Hands": false,
+      "CustomImage": {
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/goremongers/Tokens/Art/gore-tank.png",
+        "ImageSecondaryURL": "",
+        "ImageScalar": 1.0,
+        "WidthScale": 0.0,
+        "CustomToken": {
+          "Thickness": 0.085,
+          "MergeDistancePixels": 4.0,
+          "StandUp": false,
+          "Stackable": false
+        }
+      },
+      "States": {
+        "2": {
+          "GUID": "52b027",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": -4.26,
+            "posY": 1.5,
+            "posZ": 0.71,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 0.206,
+            "scaleY": 1.0,
+            "scaleZ": 0.206
+          },
+          "Nickname": "Gore Tank - Full",
+          "Description": "Goremongers\n[FFCF8C]1  Half    2  Full    3  Empty[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_goremongers-koq98fxysa-7cc5ewsb8n.pdf#page=6",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": false,
+          "Snap": false,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": false,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": false,
+          "Hands": false,
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/goremongers/Tokens/Art/gore-tank-2.png",
+            "ImageSecondaryURL": "",
+            "ImageScalar": 1.0,
+            "WidthScale": 0.0,
+            "CustomToken": {
+              "Thickness": 0.085,
+              "MergeDistancePixels": 4.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        },
+        "3": {
+          "GUID": "52b028",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": -4.26,
+            "posY": 1.5,
+            "posZ": 0.71,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 0.206,
+            "scaleY": 1.0,
+            "scaleZ": 0.206
+          },
+          "Nickname": "Gore Tank - Empty",
+          "Description": "Goremongers\n[FFCF8C]1  Half    2  Full    3  Empty[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_goremongers-koq98fxysa-7cc5ewsb8n.pdf#page=6",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": false,
+          "Snap": false,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": false,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": false,
+          "Hands": false,
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/goremongers/Tokens/Art/gore-tank-3.png",
+            "ImageSecondaryURL": "",
+            "ImageScalar": 1.0,
+            "WidthScale": 0.0,
+            "CustomToken": {
+              "Thickness": 0.085,
+              "MergeDistancePixels": 4.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "GUID": "52b029",
+      "Name": "Custom_Token",
+      "Transform": {
+        "posX": -2.84,
+        "posY": 1.5,
+        "posZ": 0.71,
+        "rotX": 0.0,
+        "rotY": 180.0,
+        "rotZ": 0.0,
+        "scaleX": 0.206,
+        "scaleY": 1.0,
+        "scaleZ": 0.206
+      },
+      "Nickname": "Gore Tank - Half",
+      "Description": "Goremongers\n[FFCF8C]1  Half    2  Full    3  Empty[-]",
+      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_goremongers-koq98fxysa-7cc5ewsb8n.pdf#page=6",
+      "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "ColorDiffuse": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0
+      },
+      "Tags": [],
+      "LayoutGroupSortIndex": 0,
+      "Value": 0,
+      "Locked": false,
+      "Grid": false,
+      "Snap": false,
+      "IgnoreFoW": false,
+      "MeasureMovement": false,
+      "DragSelectable": true,
+      "Autoraise": true,
+      "Sticky": false,
+      "Tooltip": true,
+      "GridProjection": false,
+      "HideWhenFaceDown": false,
+      "Hands": false,
+      "CustomImage": {
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/goremongers/Tokens/Art/gore-tank.png",
+        "ImageSecondaryURL": "",
+        "ImageScalar": 1.0,
+        "WidthScale": 0.0,
+        "CustomToken": {
+          "Thickness": 0.085,
+          "MergeDistancePixels": 4.0,
+          "StandUp": false,
+          "Stackable": false
+        }
+      },
+      "States": {
+        "2": {
+          "GUID": "52b02a",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": -2.84,
+            "posY": 1.5,
+            "posZ": 0.71,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 0.206,
+            "scaleY": 1.0,
+            "scaleZ": 0.206
+          },
+          "Nickname": "Gore Tank - Full",
+          "Description": "Goremongers\n[FFCF8C]1  Half    2  Full    3  Empty[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_goremongers-koq98fxysa-7cc5ewsb8n.pdf#page=6",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": false,
+          "Snap": false,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": false,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": false,
+          "Hands": false,
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/goremongers/Tokens/Art/gore-tank-2.png",
+            "ImageSecondaryURL": "",
+            "ImageScalar": 1.0,
+            "WidthScale": 0.0,
+            "CustomToken": {
+              "Thickness": 0.085,
+              "MergeDistancePixels": 4.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        },
+        "3": {
+          "GUID": "52b02b",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": -2.84,
+            "posY": 1.5,
+            "posZ": 0.71,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 0.206,
+            "scaleY": 1.0,
+            "scaleZ": 0.206
+          },
+          "Nickname": "Gore Tank - Empty",
+          "Description": "Goremongers\n[FFCF8C]1  Half    2  Full    3  Empty[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_goremongers-koq98fxysa-7cc5ewsb8n.pdf#page=6",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": false,
+          "Snap": false,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": false,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": false,
+          "Hands": false,
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/goremongers/Tokens/Art/gore-tank-3.png",
+            "ImageSecondaryURL": "",
+            "ImageScalar": 1.0,
+            "WidthScale": 0.0,
+            "CustomToken": {
+              "Thickness": 0.085,
+              "MergeDistancePixels": 4.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "GUID": "52b02c",
+      "Name": "Custom_Token",
+      "Transform": {
+        "posX": -1.42,
+        "posY": 1.5,
+        "posZ": 0.71,
+        "rotX": 0.0,
+        "rotY": 180.0,
+        "rotZ": 0.0,
+        "scaleX": 0.206,
+        "scaleY": 1.0,
+        "scaleZ": 0.206
+      },
+      "Nickname": "Gore Tank - Half",
+      "Description": "Goremongers\n[FFCF8C]1  Half    2  Full    3  Empty[-]",
+      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_goremongers-koq98fxysa-7cc5ewsb8n.pdf#page=6",
+      "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "ColorDiffuse": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0
+      },
+      "Tags": [],
+      "LayoutGroupSortIndex": 0,
+      "Value": 0,
+      "Locked": false,
+      "Grid": false,
+      "Snap": false,
+      "IgnoreFoW": false,
+      "MeasureMovement": false,
+      "DragSelectable": true,
+      "Autoraise": true,
+      "Sticky": false,
+      "Tooltip": true,
+      "GridProjection": false,
+      "HideWhenFaceDown": false,
+      "Hands": false,
+      "CustomImage": {
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/goremongers/Tokens/Art/gore-tank.png",
+        "ImageSecondaryURL": "",
+        "ImageScalar": 1.0,
+        "WidthScale": 0.0,
+        "CustomToken": {
+          "Thickness": 0.085,
+          "MergeDistancePixels": 4.0,
+          "StandUp": false,
+          "Stackable": false
+        }
+      },
+      "States": {
+        "2": {
+          "GUID": "52b02d",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": -1.42,
+            "posY": 1.5,
+            "posZ": 0.71,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 0.206,
+            "scaleY": 1.0,
+            "scaleZ": 0.206
+          },
+          "Nickname": "Gore Tank - Full",
+          "Description": "Goremongers\n[FFCF8C]1  Half    2  Full    3  Empty[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_goremongers-koq98fxysa-7cc5ewsb8n.pdf#page=6",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": false,
+          "Snap": false,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": false,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": false,
+          "Hands": false,
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/goremongers/Tokens/Art/gore-tank-2.png",
+            "ImageSecondaryURL": "",
+            "ImageScalar": 1.0,
+            "WidthScale": 0.0,
+            "CustomToken": {
+              "Thickness": 0.085,
+              "MergeDistancePixels": 4.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        },
+        "3": {
+          "GUID": "52b02e",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": -1.42,
+            "posY": 1.5,
+            "posZ": 0.71,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 0.206,
+            "scaleY": 1.0,
+            "scaleZ": 0.206
+          },
+          "Nickname": "Gore Tank - Empty",
+          "Description": "Goremongers\n[FFCF8C]1  Half    2  Full    3  Empty[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_goremongers-koq98fxysa-7cc5ewsb8n.pdf#page=6",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": false,
+          "Snap": false,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": false,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": false,
+          "Hands": false,
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/goremongers/Tokens/Art/gore-tank-3.png",
+            "ImageSecondaryURL": "",
+            "ImageScalar": 1.0,
+            "WidthScale": 0.0,
+            "CustomToken": {
+              "Thickness": 0.085,
+              "MergeDistancePixels": 4.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "GUID": "52b02f",
+      "Name": "Custom_Token",
+      "Transform": {
+        "posX": 0.0,
+        "posY": 1.5,
+        "posZ": 0.71,
+        "rotX": 0.0,
+        "rotY": 180.0,
+        "rotZ": 0.0,
+        "scaleX": 0.206,
+        "scaleY": 1.0,
+        "scaleZ": 0.206
+      },
+      "Nickname": "Gore Tank - Half",
+      "Description": "Goremongers\n[FFCF8C]1  Half    2  Full    3  Empty[-]",
+      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_goremongers-koq98fxysa-7cc5ewsb8n.pdf#page=6",
+      "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "ColorDiffuse": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0
+      },
+      "Tags": [],
+      "LayoutGroupSortIndex": 0,
+      "Value": 0,
+      "Locked": false,
+      "Grid": false,
+      "Snap": false,
+      "IgnoreFoW": false,
+      "MeasureMovement": false,
+      "DragSelectable": true,
+      "Autoraise": true,
+      "Sticky": false,
+      "Tooltip": true,
+      "GridProjection": false,
+      "HideWhenFaceDown": false,
+      "Hands": false,
+      "CustomImage": {
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/goremongers/Tokens/Art/gore-tank.png",
+        "ImageSecondaryURL": "",
+        "ImageScalar": 1.0,
+        "WidthScale": 0.0,
+        "CustomToken": {
+          "Thickness": 0.085,
+          "MergeDistancePixels": 4.0,
+          "StandUp": false,
+          "Stackable": false
+        }
+      },
+      "States": {
+        "2": {
+          "GUID": "52b030",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": 0.0,
+            "posY": 1.5,
+            "posZ": 0.71,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 0.206,
+            "scaleY": 1.0,
+            "scaleZ": 0.206
+          },
+          "Nickname": "Gore Tank - Full",
+          "Description": "Goremongers\n[FFCF8C]1  Half    2  Full    3  Empty[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_goremongers-koq98fxysa-7cc5ewsb8n.pdf#page=6",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": false,
+          "Snap": false,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": false,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": false,
+          "Hands": false,
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/goremongers/Tokens/Art/gore-tank-2.png",
+            "ImageSecondaryURL": "",
+            "ImageScalar": 1.0,
+            "WidthScale": 0.0,
+            "CustomToken": {
+              "Thickness": 0.085,
+              "MergeDistancePixels": 4.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        },
+        "3": {
+          "GUID": "52b031",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": 0.0,
+            "posY": 1.5,
+            "posZ": 0.71,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 0.206,
+            "scaleY": 1.0,
+            "scaleZ": 0.206
+          },
+          "Nickname": "Gore Tank - Empty",
+          "Description": "Goremongers\n[FFCF8C]1  Half    2  Full    3  Empty[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_goremongers-koq98fxysa-7cc5ewsb8n.pdf#page=6",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": false,
+          "Snap": false,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": false,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": false,
+          "Hands": false,
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/goremongers/Tokens/Art/gore-tank-3.png",
+            "ImageSecondaryURL": "",
+            "ImageScalar": 1.0,
+            "WidthScale": 0.0,
+            "CustomToken": {
+              "Thickness": 0.085,
+              "MergeDistancePixels": 4.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "GUID": "52b032",
+      "Name": "Custom_Token",
+      "Transform": {
+        "posX": 1.42,
+        "posY": 1.5,
+        "posZ": 0.71,
+        "rotX": 0.0,
+        "rotY": 180.0,
+        "rotZ": 0.0,
+        "scaleX": 0.206,
+        "scaleY": 1.0,
+        "scaleZ": 0.206
+      },
+      "Nickname": "Gore Tank - Half",
+      "Description": "Goremongers\n[FFCF8C]1  Half    2  Full    3  Empty[-]",
+      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_goremongers-koq98fxysa-7cc5ewsb8n.pdf#page=6",
+      "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "ColorDiffuse": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0
+      },
+      "Tags": [],
+      "LayoutGroupSortIndex": 0,
+      "Value": 0,
+      "Locked": false,
+      "Grid": false,
+      "Snap": false,
+      "IgnoreFoW": false,
+      "MeasureMovement": false,
+      "DragSelectable": true,
+      "Autoraise": true,
+      "Sticky": false,
+      "Tooltip": true,
+      "GridProjection": false,
+      "HideWhenFaceDown": false,
+      "Hands": false,
+      "CustomImage": {
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/goremongers/Tokens/Art/gore-tank.png",
+        "ImageSecondaryURL": "",
+        "ImageScalar": 1.0,
+        "WidthScale": 0.0,
+        "CustomToken": {
+          "Thickness": 0.085,
+          "MergeDistancePixels": 4.0,
+          "StandUp": false,
+          "Stackable": false
+        }
+      },
+      "States": {
+        "2": {
+          "GUID": "52b033",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": 1.42,
+            "posY": 1.5,
+            "posZ": 0.71,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 0.206,
+            "scaleY": 1.0,
+            "scaleZ": 0.206
+          },
+          "Nickname": "Gore Tank - Full",
+          "Description": "Goremongers\n[FFCF8C]1  Half    2  Full    3  Empty[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_goremongers-koq98fxysa-7cc5ewsb8n.pdf#page=6",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": false,
+          "Snap": false,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": false,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": false,
+          "Hands": false,
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/goremongers/Tokens/Art/gore-tank-2.png",
+            "ImageSecondaryURL": "",
+            "ImageScalar": 1.0,
+            "WidthScale": 0.0,
+            "CustomToken": {
+              "Thickness": 0.085,
+              "MergeDistancePixels": 4.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        },
+        "3": {
+          "GUID": "52b034",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": 1.42,
+            "posY": 1.5,
+            "posZ": 0.71,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 0.206,
+            "scaleY": 1.0,
+            "scaleZ": 0.206
+          },
+          "Nickname": "Gore Tank - Empty",
+          "Description": "Goremongers\n[FFCF8C]1  Half    2  Full    3  Empty[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_goremongers-koq98fxysa-7cc5ewsb8n.pdf#page=6",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": false,
+          "Snap": false,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": false,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": false,
+          "Hands": false,
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/goremongers/Tokens/Art/gore-tank-3.png",
+            "ImageSecondaryURL": "",
+            "ImageScalar": 1.0,
+            "WidthScale": 0.0,
+            "CustomToken": {
+              "Thickness": 0.085,
+              "MergeDistancePixels": 4.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "GUID": "52b035",
+      "Name": "Custom_Token",
+      "Transform": {
+        "posX": 2.84,
+        "posY": 1.5,
+        "posZ": 0.71,
+        "rotX": 0.0,
+        "rotY": 180.0,
+        "rotZ": 0.0,
+        "scaleX": 0.206,
+        "scaleY": 1.0,
+        "scaleZ": 0.206
+      },
+      "Nickname": "Gore Tank - Half",
+      "Description": "Goremongers\n[FFCF8C]1  Half    2  Full    3  Empty[-]",
+      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_goremongers-koq98fxysa-7cc5ewsb8n.pdf#page=6",
+      "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "ColorDiffuse": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0
+      },
+      "Tags": [],
+      "LayoutGroupSortIndex": 0,
+      "Value": 0,
+      "Locked": false,
+      "Grid": false,
+      "Snap": false,
+      "IgnoreFoW": false,
+      "MeasureMovement": false,
+      "DragSelectable": true,
+      "Autoraise": true,
+      "Sticky": false,
+      "Tooltip": true,
+      "GridProjection": false,
+      "HideWhenFaceDown": false,
+      "Hands": false,
+      "CustomImage": {
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/goremongers/Tokens/Art/gore-tank.png",
+        "ImageSecondaryURL": "",
+        "ImageScalar": 1.0,
+        "WidthScale": 0.0,
+        "CustomToken": {
+          "Thickness": 0.085,
+          "MergeDistancePixels": 4.0,
+          "StandUp": false,
+          "Stackable": false
+        }
+      },
+      "States": {
+        "2": {
+          "GUID": "52b036",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": 2.84,
+            "posY": 1.5,
+            "posZ": 0.71,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 0.206,
+            "scaleY": 1.0,
+            "scaleZ": 0.206
+          },
+          "Nickname": "Gore Tank - Full",
+          "Description": "Goremongers\n[FFCF8C]1  Half    2  Full    3  Empty[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_goremongers-koq98fxysa-7cc5ewsb8n.pdf#page=6",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": false,
+          "Snap": false,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": false,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": false,
+          "Hands": false,
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/goremongers/Tokens/Art/gore-tank-2.png",
+            "ImageSecondaryURL": "",
+            "ImageScalar": 1.0,
+            "WidthScale": 0.0,
+            "CustomToken": {
+              "Thickness": 0.085,
+              "MergeDistancePixels": 4.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        },
+        "3": {
+          "GUID": "52b037",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": 2.84,
+            "posY": 1.5,
+            "posZ": 0.71,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 0.206,
+            "scaleY": 1.0,
+            "scaleZ": 0.206
+          },
+          "Nickname": "Gore Tank - Empty",
+          "Description": "Goremongers\n[FFCF8C]1  Half    2  Full    3  Empty[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_goremongers-koq98fxysa-7cc5ewsb8n.pdf#page=6",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": false,
+          "Snap": false,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": false,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": false,
+          "Hands": false,
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/goremongers/Tokens/Art/gore-tank-3.png",
+            "ImageSecondaryURL": "",
+            "ImageScalar": 1.0,
+            "WidthScale": 0.0,
+            "CustomToken": {
+              "Thickness": 0.085,
+              "MergeDistancePixels": 4.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "GUID": "52b038",
+      "Name": "Custom_Token",
+      "Transform": {
+        "posX": 4.26,
+        "posY": 1.5,
+        "posZ": 0.71,
+        "rotX": 0.0,
+        "rotY": 180.0,
+        "rotZ": 0.0,
+        "scaleX": 0.206,
+        "scaleY": 1.0,
+        "scaleZ": 0.206
+      },
+      "Nickname": "Gore Tank - Half",
+      "Description": "Goremongers\n[FFCF8C]1  Half    2  Full    3  Empty[-]",
+      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_goremongers-koq98fxysa-7cc5ewsb8n.pdf#page=6",
+      "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "ColorDiffuse": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0
+      },
+      "Tags": [],
+      "LayoutGroupSortIndex": 0,
+      "Value": 0,
+      "Locked": false,
+      "Grid": false,
+      "Snap": false,
+      "IgnoreFoW": false,
+      "MeasureMovement": false,
+      "DragSelectable": true,
+      "Autoraise": true,
+      "Sticky": false,
+      "Tooltip": true,
+      "GridProjection": false,
+      "HideWhenFaceDown": false,
+      "Hands": false,
+      "CustomImage": {
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/goremongers/Tokens/Art/gore-tank.png",
+        "ImageSecondaryURL": "",
+        "ImageScalar": 1.0,
+        "WidthScale": 0.0,
+        "CustomToken": {
+          "Thickness": 0.085,
+          "MergeDistancePixels": 4.0,
+          "StandUp": false,
+          "Stackable": false
+        }
+      },
+      "States": {
+        "2": {
+          "GUID": "52b039",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": 4.26,
+            "posY": 1.5,
+            "posZ": 0.71,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 0.206,
+            "scaleY": 1.0,
+            "scaleZ": 0.206
+          },
+          "Nickname": "Gore Tank - Full",
+          "Description": "Goremongers\n[FFCF8C]1  Half    2  Full    3  Empty[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_goremongers-koq98fxysa-7cc5ewsb8n.pdf#page=6",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": false,
+          "Snap": false,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": false,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": false,
+          "Hands": false,
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/goremongers/Tokens/Art/gore-tank-2.png",
+            "ImageSecondaryURL": "",
+            "ImageScalar": 1.0,
+            "WidthScale": 0.0,
+            "CustomToken": {
+              "Thickness": 0.085,
+              "MergeDistancePixels": 4.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        },
+        "3": {
+          "GUID": "52b03a",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": 4.26,
+            "posY": 1.5,
+            "posZ": 0.71,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 0.206,
+            "scaleY": 1.0,
+            "scaleZ": 0.206
+          },
+          "Nickname": "Gore Tank - Empty",
+          "Description": "Goremongers\n[FFCF8C]1  Half    2  Full    3  Empty[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_goremongers-koq98fxysa-7cc5ewsb8n.pdf#page=6",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": false,
+          "Snap": false,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": false,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": false,
+          "Hands": false,
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/goremongers/Tokens/Art/gore-tank-3.png",
+            "ImageSecondaryURL": "",
+            "ImageScalar": 1.0,
+            "WidthScale": 0.0,
+            "CustomToken": {
+              "Thickness": 0.085,
+              "MergeDistancePixels": 4.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "GUID": "52b03b",
+      "Name": "Custom_Token",
+      "Transform": {
+        "posX": 5.68,
+        "posY": 1.5,
+        "posZ": 0.71,
+        "rotX": 0.0,
+        "rotY": 180.0,
+        "rotZ": 0.0,
+        "scaleX": 0.206,
+        "scaleY": 1.0,
+        "scaleZ": 0.206
+      },
+      "Nickname": "Bleeding",
+      "Description": "Goremongers\n[FFCF8C]1  Ready    2  Used[-]",
+      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_goremongers-koq98fxysa-7cc5ewsb8n.pdf#page=6",
+      "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "ColorDiffuse": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0
+      },
+      "Tags": [],
+      "LayoutGroupSortIndex": 0,
+      "Value": 0,
+      "Locked": false,
+      "Grid": false,
+      "Snap": false,
+      "IgnoreFoW": false,
+      "MeasureMovement": false,
+      "DragSelectable": true,
+      "Autoraise": true,
+      "Sticky": false,
+      "Tooltip": true,
+      "GridProjection": false,
+      "HideWhenFaceDown": false,
+      "Hands": false,
+      "CustomImage": {
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/goremongers/Tokens/Art/bleeding.png",
+        "ImageSecondaryURL": "",
+        "ImageScalar": 1.0,
+        "WidthScale": 0.0,
+        "CustomToken": {
+          "Thickness": 0.085,
+          "MergeDistancePixels": 4.0,
+          "StandUp": false,
+          "Stackable": false
+        }
+      },
+      "States": {
+        "2": {
+          "GUID": "52b03c",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": 5.68,
+            "posY": 1.5,
+            "posZ": 0.71,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 0.206,
+            "scaleY": 1.0,
+            "scaleZ": 0.206
+          },
+          "Nickname": "Bleeding - Used",
+          "Description": "Goremongers\n[FFCF8C]1  Ready    2  Used[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_goremongers-koq98fxysa-7cc5ewsb8n.pdf#page=6",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": false,
+          "Snap": false,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": false,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": false,
+          "Hands": false,
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/goremongers/Tokens/Art/bleeding-2.png",
+            "ImageSecondaryURL": "",
+            "ImageScalar": 1.0,
+            "WidthScale": 0.0,
+            "CustomToken": {
+              "Thickness": 0.085,
+              "MergeDistancePixels": 4.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "GUID": "52b03d",
+      "Name": "Custom_Token",
+      "Transform": {
+        "posX": -4.97,
+        "posY": 1.5,
+        "posZ": -0.71,
+        "rotX": 0.0,
+        "rotY": 180.0,
+        "rotZ": 0.0,
+        "scaleX": 0.206,
+        "scaleY": 1.0,
+        "scaleZ": 0.206
+      },
+      "Nickname": "Bleeding",
+      "Description": "Goremongers\n[FFCF8C]1  Ready    2  Used[-]",
+      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_goremongers-koq98fxysa-7cc5ewsb8n.pdf#page=6",
+      "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "ColorDiffuse": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0
+      },
+      "Tags": [],
+      "LayoutGroupSortIndex": 0,
+      "Value": 0,
+      "Locked": false,
+      "Grid": false,
+      "Snap": false,
+      "IgnoreFoW": false,
+      "MeasureMovement": false,
+      "DragSelectable": true,
+      "Autoraise": true,
+      "Sticky": false,
+      "Tooltip": true,
+      "GridProjection": false,
+      "HideWhenFaceDown": false,
+      "Hands": false,
+      "CustomImage": {
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/goremongers/Tokens/Art/bleeding.png",
+        "ImageSecondaryURL": "",
+        "ImageScalar": 1.0,
+        "WidthScale": 0.0,
+        "CustomToken": {
+          "Thickness": 0.085,
+          "MergeDistancePixels": 4.0,
+          "StandUp": false,
+          "Stackable": false
+        }
+      },
+      "States": {
+        "2": {
+          "GUID": "52b03e",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": -4.97,
+            "posY": 1.5,
+            "posZ": -0.71,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 0.206,
+            "scaleY": 1.0,
+            "scaleZ": 0.206
+          },
+          "Nickname": "Bleeding - Used",
+          "Description": "Goremongers\n[FFCF8C]1  Ready    2  Used[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_goremongers-koq98fxysa-7cc5ewsb8n.pdf#page=6",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": false,
+          "Snap": false,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": false,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": false,
+          "Hands": false,
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/goremongers/Tokens/Art/bleeding-2.png",
+            "ImageSecondaryURL": "",
+            "ImageScalar": 1.0,
+            "WidthScale": 0.0,
+            "CustomToken": {
+              "Thickness": 0.085,
+              "MergeDistancePixels": 4.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "GUID": "52b03f",
+      "Name": "Custom_Token",
+      "Transform": {
+        "posX": -3.55,
+        "posY": 1.5,
+        "posZ": -0.71,
+        "rotX": 0.0,
+        "rotY": 180.0,
+        "rotZ": 0.0,
+        "scaleX": 0.206,
+        "scaleY": 1.0,
+        "scaleZ": 0.206
+      },
+      "Nickname": "Bleeding",
+      "Description": "Goremongers\n[FFCF8C]1  Ready    2  Used[-]",
+      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_goremongers-koq98fxysa-7cc5ewsb8n.pdf#page=6",
+      "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "ColorDiffuse": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0
+      },
+      "Tags": [],
+      "LayoutGroupSortIndex": 0,
+      "Value": 0,
+      "Locked": false,
+      "Grid": false,
+      "Snap": false,
+      "IgnoreFoW": false,
+      "MeasureMovement": false,
+      "DragSelectable": true,
+      "Autoraise": true,
+      "Sticky": false,
+      "Tooltip": true,
+      "GridProjection": false,
+      "HideWhenFaceDown": false,
+      "Hands": false,
+      "CustomImage": {
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/goremongers/Tokens/Art/bleeding.png",
+        "ImageSecondaryURL": "",
+        "ImageScalar": 1.0,
+        "WidthScale": 0.0,
+        "CustomToken": {
+          "Thickness": 0.085,
+          "MergeDistancePixels": 4.0,
+          "StandUp": false,
+          "Stackable": false
+        }
+      },
+      "States": {
+        "2": {
+          "GUID": "52b040",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": -3.55,
+            "posY": 1.5,
+            "posZ": -0.71,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 0.206,
+            "scaleY": 1.0,
+            "scaleZ": 0.206
+          },
+          "Nickname": "Bleeding - Used",
+          "Description": "Goremongers\n[FFCF8C]1  Ready    2  Used[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_goremongers-koq98fxysa-7cc5ewsb8n.pdf#page=6",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": false,
+          "Snap": false,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": false,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": false,
+          "Hands": false,
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/goremongers/Tokens/Art/bleeding-2.png",
+            "ImageSecondaryURL": "",
+            "ImageScalar": 1.0,
+            "WidthScale": 0.0,
+            "CustomToken": {
+              "Thickness": 0.085,
+              "MergeDistancePixels": 4.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "GUID": "52b041",
+      "Name": "Custom_Token",
+      "Transform": {
+        "posX": -2.13,
+        "posY": 1.5,
+        "posZ": -0.71,
+        "rotX": 0.0,
+        "rotY": 180.0,
+        "rotZ": 0.0,
+        "scaleX": 0.22784,
+        "scaleY": 1.0,
+        "scaleZ": 0.22784
+      },
+      "Nickname": "Gory Totem Marker",
+      "Description": "Goremongers",
+      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_goremongers-koq98fxysa-7cc5ewsb8n.pdf#page=6",
+      "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "ColorDiffuse": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0
+      },
+      "Tags": [],
+      "LayoutGroupSortIndex": 0,
+      "Value": 0,
+      "Locked": false,
+      "Grid": false,
+      "Snap": false,
+      "IgnoreFoW": false,
+      "MeasureMovement": false,
+      "DragSelectable": true,
+      "Autoraise": true,
+      "Sticky": false,
+      "Tooltip": true,
+      "GridProjection": false,
+      "HideWhenFaceDown": false,
+      "Hands": false,
+      "CustomImage": {
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/goremongers/Tokens/Art/gory-totem-marker.png",
+        "ImageSecondaryURL": "",
+        "ImageScalar": 1.0,
+        "WidthScale": 0.0,
+        "CustomToken": {
+          "Thickness": 0.085,
+          "MergeDistancePixels": 4.0,
+          "StandUp": false,
+          "Stackable": false
+        }
+      }
+    },
+    {
+      "GUID": "52b042",
+      "Name": "Custom_Token",
+      "Transform": {
+        "posX": -0.71,
+        "posY": 1.5,
+        "posZ": -0.71,
+        "rotX": 0.0,
+        "rotY": 180.0,
+        "rotZ": 0.0,
+        "scaleX": 0.206,
+        "scaleY": 1.0,
+        "scaleZ": 0.206
+      },
+      "Nickname": "Claim Skull",
+      "Description": "Goremongers\n[FFCF8C]1  Ready    2  Used[-]",
+      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_goremongers-koq98fxysa-7cc5ewsb8n.pdf#page=6",
+      "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "ColorDiffuse": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0
+      },
+      "Tags": [],
+      "LayoutGroupSortIndex": 0,
+      "Value": 0,
+      "Locked": false,
+      "Grid": false,
+      "Snap": false,
+      "IgnoreFoW": false,
+      "MeasureMovement": false,
+      "DragSelectable": true,
+      "Autoraise": true,
+      "Sticky": false,
+      "Tooltip": true,
+      "GridProjection": false,
+      "HideWhenFaceDown": false,
+      "Hands": false,
+      "CustomImage": {
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/goremongers/Tokens/Art/claim-skull.png",
+        "ImageSecondaryURL": "",
+        "ImageScalar": 1.0,
+        "WidthScale": 0.0,
+        "CustomToken": {
+          "Thickness": 0.085,
+          "MergeDistancePixels": 4.0,
+          "StandUp": false,
+          "Stackable": false
+        }
+      },
+      "States": {
+        "2": {
+          "GUID": "52b043",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": -0.71,
+            "posY": 1.5,
+            "posZ": -0.71,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 0.206,
+            "scaleY": 1.0,
+            "scaleZ": 0.206
+          },
+          "Nickname": "Claim Skull - Used",
+          "Description": "Goremongers\n[FFCF8C]1  Ready    2  Used[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_goremongers-koq98fxysa-7cc5ewsb8n.pdf#page=6",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": false,
+          "Snap": false,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": false,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": false,
+          "Hands": false,
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/goremongers/Tokens/Art/claim-skull-2.png",
+            "ImageSecondaryURL": "",
+            "ImageScalar": 1.0,
+            "WidthScale": 0.0,
+            "CustomToken": {
+              "Thickness": 0.085,
+              "MergeDistancePixels": 4.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "GUID": "52b044",
+      "Name": "Custom_Token",
+      "Transform": {
+        "posX": 0.71,
+        "posY": 1.5,
+        "posZ": -0.71,
+        "rotX": 0.0,
+        "rotY": 180.0,
+        "rotZ": 0.0,
+        "scaleX": 0.206,
+        "scaleY": 1.0,
+        "scaleZ": 0.206
+      },
+      "Nickname": "Chaos Sigil",
+      "Description": "Goremongers\n[FFCF8C]1  Ready    2  Used[-]",
+      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_goremongers-koq98fxysa-7cc5ewsb8n.pdf#page=6",
+      "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "ColorDiffuse": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0
+      },
+      "Tags": [],
+      "LayoutGroupSortIndex": 0,
+      "Value": 0,
+      "Locked": false,
+      "Grid": false,
+      "Snap": false,
+      "IgnoreFoW": false,
+      "MeasureMovement": false,
+      "DragSelectable": true,
+      "Autoraise": true,
+      "Sticky": false,
+      "Tooltip": true,
+      "GridProjection": false,
+      "HideWhenFaceDown": false,
+      "Hands": false,
+      "CustomImage": {
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/goremongers/Tokens/Art/chaos-sigil.png",
+        "ImageSecondaryURL": "",
+        "ImageScalar": 1.0,
+        "WidthScale": 0.0,
+        "CustomToken": {
+          "Thickness": 0.085,
+          "MergeDistancePixels": 4.0,
+          "StandUp": false,
+          "Stackable": false
+        }
+      },
+      "States": {
+        "2": {
+          "GUID": "52b045",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": 0.71,
+            "posY": 1.5,
+            "posZ": -0.71,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 0.206,
+            "scaleY": 1.0,
+            "scaleZ": 0.206
+          },
+          "Nickname": "Chaos Sigil - Used",
+          "Description": "Goremongers\n[FFCF8C]1  Ready    2  Used[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_goremongers-koq98fxysa-7cc5ewsb8n.pdf#page=6",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": false,
+          "Snap": false,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": false,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": false,
+          "Hands": false,
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/goremongers/Tokens/Art/chaos-sigil-2.png",
+            "ImageSecondaryURL": "",
+            "ImageScalar": 1.0,
+            "WidthScale": 0.0,
+            "CustomToken": {
+              "Thickness": 0.085,
+              "MergeDistancePixels": 4.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "GUID": "52b046",
+      "Name": "Custom_Token",
+      "Transform": {
+        "posX": 2.13,
+        "posY": 1.5,
+        "posZ": -0.71,
+        "rotX": 0.0,
+        "rotY": 180.0,
+        "rotZ": 0.0,
+        "scaleX": 0.206,
+        "scaleY": 1.0,
+        "scaleZ": 0.206
+      },
+      "Nickname": "Impending Apotheosis",
+      "Description": "Goremongers\n[FFCF8C]1  Ready    2  Used[-]",
+      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_goremongers-koq98fxysa-7cc5ewsb8n.pdf#page=6",
+      "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "ColorDiffuse": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0
+      },
+      "Tags": [],
+      "LayoutGroupSortIndex": 0,
+      "Value": 0,
+      "Locked": false,
+      "Grid": false,
+      "Snap": false,
+      "IgnoreFoW": false,
+      "MeasureMovement": false,
+      "DragSelectable": true,
+      "Autoraise": true,
+      "Sticky": false,
+      "Tooltip": true,
+      "GridProjection": false,
+      "HideWhenFaceDown": false,
+      "Hands": false,
+      "CustomImage": {
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/goremongers/Tokens/Art/impending-apotheosis.png",
+        "ImageSecondaryURL": "",
+        "ImageScalar": 1.0,
+        "WidthScale": 0.0,
+        "CustomToken": {
+          "Thickness": 0.085,
+          "MergeDistancePixels": 4.0,
+          "StandUp": false,
+          "Stackable": false
+        }
+      },
+      "States": {
+        "2": {
+          "GUID": "52b047",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": 2.13,
+            "posY": 1.5,
+            "posZ": -0.71,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 0.206,
+            "scaleY": 1.0,
+            "scaleZ": 0.206
+          },
+          "Nickname": "Impending Apotheosis - Used",
+          "Description": "Goremongers\n[FFCF8C]1  Ready    2  Used[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_goremongers-koq98fxysa-7cc5ewsb8n.pdf#page=6",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": false,
+          "Snap": false,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": false,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": false,
+          "Hands": false,
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/goremongers/Tokens/Art/impending-apotheosis-2.png",
+            "ImageSecondaryURL": "",
+            "ImageScalar": 1.0,
+            "WidthScale": 0.0,
+            "CustomToken": {
+              "Thickness": 0.085,
+              "MergeDistancePixels": 4.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "GUID": "52b048",
+      "Name": "Custom_Token",
+      "Transform": {
+        "posX": 3.55,
+        "posY": 1.5,
+        "posZ": -0.71,
+        "rotX": 0.0,
+        "rotY": 180.0,
+        "rotZ": 0.0,
+        "scaleX": 0.22784,
+        "scaleY": 1.0,
+        "scaleZ": 0.22784
+      },
+      "Nickname": "Bloody Cadaver Marker",
+      "Description": "Goremongers",
+      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_goremongers-koq98fxysa-7cc5ewsb8n.pdf#page=6",
+      "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "ColorDiffuse": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0
+      },
+      "Tags": [],
+      "LayoutGroupSortIndex": 0,
+      "Value": 0,
+      "Locked": false,
+      "Grid": false,
+      "Snap": false,
+      "IgnoreFoW": false,
+      "MeasureMovement": false,
+      "DragSelectable": true,
+      "Autoraise": true,
+      "Sticky": false,
+      "Tooltip": true,
+      "GridProjection": false,
+      "HideWhenFaceDown": false,
+      "Hands": false,
+      "CustomImage": {
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/goremongers/Tokens/Art/bloody-cadaver-marker.png",
+        "ImageSecondaryURL": "",
+        "ImageScalar": 1.0,
+        "WidthScale": 0.0,
+        "CustomToken": {
+          "Thickness": 0.085,
+          "MergeDistancePixels": 4.0,
+          "StandUp": false,
+          "Stackable": false
+        }
+      }
+    },
+    {
+      "GUID": "52b049",
+      "Name": "Custom_Token",
+      "Transform": {
+        "posX": 4.97,
+        "posY": 1.5,
+        "posZ": -0.71,
+        "rotX": 0.0,
+        "rotY": 180.0,
+        "rotZ": 0.0,
+        "scaleX": 0.206,
+        "scaleY": 1.0,
+        "scaleZ": 0.206
+      },
+      "Nickname": "Wrist Chains",
+      "Description": "Goremongers\n[FFCF8C]1  Ready    2  Used[-]",
+      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_goremongers-koq98fxysa-7cc5ewsb8n.pdf#page=6",
+      "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "ColorDiffuse": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0
+      },
+      "Tags": [],
+      "LayoutGroupSortIndex": 0,
+      "Value": 0,
+      "Locked": false,
+      "Grid": false,
+      "Snap": false,
+      "IgnoreFoW": false,
+      "MeasureMovement": false,
+      "DragSelectable": true,
+      "Autoraise": true,
+      "Sticky": false,
+      "Tooltip": true,
+      "GridProjection": false,
+      "HideWhenFaceDown": false,
+      "Hands": false,
+      "CustomImage": {
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/goremongers/Tokens/Art/wrist-chains.png",
+        "ImageSecondaryURL": "",
+        "ImageScalar": 1.0,
+        "WidthScale": 0.0,
+        "CustomToken": {
+          "Thickness": 0.085,
+          "MergeDistancePixels": 4.0,
+          "StandUp": false,
+          "Stackable": false
+        }
+      },
+      "States": {
+        "2": {
+          "GUID": "52b04a",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": 4.97,
+            "posY": 1.5,
+            "posZ": -0.71,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 0.206,
+            "scaleY": 1.0,
+            "scaleZ": 0.206
+          },
+          "Nickname": "Wrist Chains - Used",
+          "Description": "Goremongers\n[FFCF8C]1  Ready    2  Used[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_goremongers-koq98fxysa-7cc5ewsb8n.pdf#page=6",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": false,
+          "Snap": false,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": false,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": false,
+          "Hands": false,
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/goremongers/Tokens/Art/wrist-chains-2.png",
+            "ImageSecondaryURL": "",
+            "ImageScalar": 1.0,
+            "WidthScale": 0.0,
+            "CustomToken": {
+              "Thickness": 0.085,
+              "MergeDistancePixels": 4.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        }
+      }
+    }
+  ]
+}

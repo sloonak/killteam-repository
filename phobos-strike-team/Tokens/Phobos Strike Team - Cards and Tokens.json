@@ -1,0 +1,3088 @@
+{
+  "SaveName": "",
+  "Date": "",
+  "VersionNumber": "",
+  "GameMode": "",
+  "GameType": "",
+  "GameComplexity": "",
+  "Tags": [],
+  "Gravity": 0.5,
+  "PlayArea": 0.5,
+  "Table": "",
+  "Sky": "",
+  "Note": "",
+  "TabStates": {},
+  "LuaScript": "",
+  "LuaScriptState": "",
+  "XmlUI": "",
+  "ObjectStates": [
+    {
+      "GUID": "505000",
+      "Name": "DeckCustom",
+      "Transform": {
+        "posX": -6.3,
+        "posY": 1.5,
+        "posZ": 1.35,
+        "rotX": 0.0,
+        "rotY": 180.0,
+        "rotZ": 0.0,
+        "scaleX": 1.27,
+        "scaleY": 1.0,
+        "scaleZ": 1.27
+      },
+      "Nickname": "Phobos Strike Team - Operatives",
+      "Description": "[73CAFA]PHOBOS STRIKE TEAM[-]   /   13 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
+      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_phobos_strike_team-znmntb2b4z-ggsfs2pgba.pdf",
+      "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "ColorDiffuse": {
+        "r": 0.713235259,
+        "g": 0.713235259,
+        "b": 0.713235259
+      },
+      "Tags": [],
+      "LayoutGroupSortIndex": 0,
+      "Value": 0,
+      "Locked": false,
+      "Grid": true,
+      "Snap": true,
+      "IgnoreFoW": false,
+      "MeasureMovement": false,
+      "DragSelectable": true,
+      "Autoraise": true,
+      "Sticky": true,
+      "Tooltip": true,
+      "GridProjection": false,
+      "HideWhenFaceDown": true,
+      "Hands": false,
+      "SidewaysCard": false,
+      "CustomDeck": {
+        "4051": {
+          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/phobos-strike-team/Art/Face-01.jpg",
+          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/phobos-strike-team/Art/Back-01.jpg",
+          "NumWidth": 3,
+          "NumHeight": 5,
+          "BackIsHidden": true,
+          "UniqueBack": false,
+          "Type": 0
+        }
+      },
+      "DeckIDs": [
+        405100,
+        405101,
+        405102,
+        405103,
+        405104,
+        405105,
+        405106,
+        405107,
+        405108,
+        405109,
+        405110,
+        405111,
+        405112
+      ],
+      "ContainedObjects": [
+        {
+          "GUID": "505001",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0,
+            "posY": 1.5,
+            "posZ": 0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Infiltrator Sergeant",
+          "Description": "[73CAFA]PHOBOS STRIKE TEAM[-]   /   Operatives   /   PDF p. 1\nTactical Advantage",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_phobos_strike_team-znmntb2b4z-ggsfs2pgba.pdf#page=1",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CardID": 405100,
+          "CustomDeck": {
+            "4051": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/phobos-strike-team/Art/Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/phobos-strike-team/Art/Back-01.jpg",
+              "NumWidth": 3,
+              "NumHeight": 5,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          }
+        },
+        {
+          "GUID": "505002",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0,
+            "posY": 1.5,
+            "posZ": 0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Infiltrator Commsman",
+          "Description": "[73CAFA]PHOBOS STRIKE TEAM[-]   /   Operatives   /   PDF p. 1\nStrategic Oversight · Comms Array",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_phobos_strike_team-znmntb2b4z-ggsfs2pgba.pdf#page=1",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CardID": 405101,
+          "CustomDeck": {
+            "4051": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/phobos-strike-team/Art/Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/phobos-strike-team/Art/Back-01.jpg",
+              "NumWidth": 3,
+              "NumHeight": 5,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          }
+        },
+        {
+          "GUID": "505003",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0,
+            "posY": 1.5,
+            "posZ": 0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Infiltrator Helix Adept",
+          "Description": "[73CAFA]PHOBOS STRIKE TEAM[-]   /   Operatives   /   PDF p. 1\nMedic! · HELIX GAUNTLET · 1AP",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_phobos_strike_team-znmntb2b4z-ggsfs2pgba.pdf#page=1",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CardID": 405102,
+          "CustomDeck": {
+            "4051": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/phobos-strike-team/Art/Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/phobos-strike-team/Art/Back-01.jpg",
+              "NumWidth": 3,
+              "NumHeight": 5,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          }
+        },
+        {
+          "GUID": "505004",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0,
+            "posY": 1.5,
+            "posZ": 0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Infiltrator Saboteur",
+          "Description": "[73CAFA]PHOBOS STRIKE TEAM[-]   /   Operatives   /   PDF p. 2\nPlant Explosives · Detonate",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_phobos_strike_team-znmntb2b4z-ggsfs2pgba.pdf#page=2",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CardID": 405103,
+          "CustomDeck": {
+            "4051": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/phobos-strike-team/Art/Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/phobos-strike-team/Art/Back-01.jpg",
+              "NumWidth": 3,
+              "NumHeight": 5,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          }
+        },
+        {
+          "GUID": "505005",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0,
+            "posY": 1.5,
+            "posZ": 0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Infiltrator Veteran",
+          "Description": "[73CAFA]PHOBOS STRIKE TEAM[-]   /   Operatives   /   PDF p. 2\nCustom",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_phobos_strike_team-znmntb2b4z-ggsfs2pgba.pdf#page=2",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CardID": 405104,
+          "CustomDeck": {
+            "4051": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/phobos-strike-team/Art/Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/phobos-strike-team/Art/Back-01.jpg",
+              "NumWidth": 3,
+              "NumHeight": 5,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          }
+        },
+        {
+          "GUID": "505006",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0,
+            "posY": 1.5,
+            "posZ": 0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Infiltrator Voxbreaker",
+          "Description": "[73CAFA]PHOBOS STRIKE TEAM[-]   /   Operatives   /   PDF p. 2\nVoxbreak · AUSPEX SCAN · 1AP",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_phobos_strike_team-znmntb2b4z-ggsfs2pgba.pdf#page=2",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CardID": 405105,
+          "CustomDeck": {
+            "4051": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/phobos-strike-team/Art/Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/phobos-strike-team/Art/Back-01.jpg",
+              "NumWidth": 3,
+              "NumHeight": 5,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          }
+        },
+        {
+          "GUID": "505007",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0,
+            "posY": 1.5,
+            "posZ": 0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Infiltrator Warrior",
+          "Description": "[73CAFA]PHOBOS STRIKE TEAM[-]   /   Operatives   /   PDF p. 2\nVanguard",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_phobos_strike_team-znmntb2b4z-ggsfs2pgba.pdf#page=2",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CardID": 405106,
+          "CustomDeck": {
+            "4051": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/phobos-strike-team/Art/Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/phobos-strike-team/Art/Back-01.jpg",
+              "NumWidth": 3,
+              "NumHeight": 5,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          }
+        },
+        {
+          "GUID": "505008",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0,
+            "posY": 1.5,
+            "posZ": 0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Incursor Sergeant",
+          "Description": "[73CAFA]PHOBOS STRIKE TEAM[-]   /   Operatives   /   PDF p. 3\nTactical Advantage",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_phobos_strike_team-znmntb2b4z-ggsfs2pgba.pdf#page=3",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CardID": 405107,
+          "CustomDeck": {
+            "4051": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/phobos-strike-team/Art/Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/phobos-strike-team/Art/Back-01.jpg",
+              "NumWidth": 3,
+              "NumHeight": 5,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          }
+        },
+        {
+          "GUID": "505009",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0,
+            "posY": 1.5,
+            "posZ": 0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Incursor Marksman",
+          "Description": "[73CAFA]PHOBOS STRIKE TEAM[-]   /   Operatives   /   PDF p. 3\nTrack Target",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_phobos_strike_team-znmntb2b4z-ggsfs2pgba.pdf#page=3",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CardID": 405108,
+          "CustomDeck": {
+            "4051": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/phobos-strike-team/Art/Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/phobos-strike-team/Art/Back-01.jpg",
+              "NumWidth": 3,
+              "NumHeight": 5,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          }
+        },
+        {
+          "GUID": "50500a",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0,
+            "posY": 1.5,
+            "posZ": 0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Incursor Minelayer",
+          "Description": "[73CAFA]PHOBOS STRIKE TEAM[-]   /   Operatives   /   PDF p. 3\nHaywire Mine · Proximity Mine",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_phobos_strike_team-znmntb2b4z-ggsfs2pgba.pdf#page=3",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CardID": 405109,
+          "CustomDeck": {
+            "4051": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/phobos-strike-team/Art/Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/phobos-strike-team/Art/Back-01.jpg",
+              "NumWidth": 3,
+              "NumHeight": 5,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          }
+        },
+        {
+          "GUID": "50500b",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0,
+            "posY": 1.5,
+            "posZ": 0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Incursor Warrior",
+          "Description": "[73CAFA]PHOBOS STRIKE TEAM[-]   /   Operatives   /   PDF p. 3\nVanguard",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_phobos_strike_team-znmntb2b4z-ggsfs2pgba.pdf#page=3",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CardID": 405110,
+          "CustomDeck": {
+            "4051": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/phobos-strike-team/Art/Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/phobos-strike-team/Art/Back-01.jpg",
+              "NumWidth": 3,
+              "NumHeight": 5,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          }
+        },
+        {
+          "GUID": "50500c",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0,
+            "posY": 1.5,
+            "posZ": 0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Reiver Sergeant",
+          "Description": "[73CAFA]PHOBOS STRIKE TEAM[-]   /   Operatives   /   PDF p. 4\nGrav-chute and Grapnel Launcher · Tactical Advantage",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_phobos_strike_team-znmntb2b4z-ggsfs2pgba.pdf#page=4",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CardID": 405111,
+          "CustomDeck": {
+            "4051": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/phobos-strike-team/Art/Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/phobos-strike-team/Art/Back-01.jpg",
+              "NumWidth": 3,
+              "NumHeight": 5,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          }
+        },
+        {
+          "GUID": "50500d",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0,
+            "posY": 1.5,
+            "posZ": 0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Reiver Warrior",
+          "Description": "[73CAFA]PHOBOS STRIKE TEAM[-]   /   Operatives   /   PDF p. 4\nGrav-chute and Grapnel Launcher · Vanguard",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_phobos_strike_team-znmntb2b4z-ggsfs2pgba.pdf#page=4",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CardID": 405112,
+          "CustomDeck": {
+            "4051": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/phobos-strike-team/Art/Face-01.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/phobos-strike-team/Art/Back-01.jpg",
+              "NumWidth": 3,
+              "NumHeight": 5,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "GUID": "50500e",
+      "Name": "DeckCustom",
+      "Transform": {
+        "posX": 0.1,
+        "posY": 1.5,
+        "posZ": 4.35,
+        "rotX": 0.0,
+        "rotY": 180.0,
+        "rotZ": 0.0,
+        "scaleX": 1.27,
+        "scaleY": 1.0,
+        "scaleZ": 1.27
+      },
+      "Nickname": "Phobos Strike Team - Faction Rules",
+      "Description": "[FB9569]PHOBOS STRIKE TEAM[-]   /   6 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
+      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_phobos_strike_team-znmntb2b4z-ggsfs2pgba.pdf",
+      "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "ColorDiffuse": {
+        "r": 0.713235259,
+        "g": 0.713235259,
+        "b": 0.713235259
+      },
+      "Tags": [],
+      "LayoutGroupSortIndex": 0,
+      "Value": 0,
+      "Locked": false,
+      "Grid": true,
+      "Snap": true,
+      "IgnoreFoW": false,
+      "MeasureMovement": false,
+      "DragSelectable": true,
+      "Autoraise": true,
+      "Sticky": true,
+      "Tooltip": true,
+      "GridProjection": false,
+      "HideWhenFaceDown": true,
+      "Hands": false,
+      "SidewaysCard": false,
+      "CustomDeck": {
+        "4052": {
+          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/phobos-strike-team/Art/Face-02.jpg",
+          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/phobos-strike-team/Art/Back-02.jpg",
+          "NumWidth": 4,
+          "NumHeight": 2,
+          "BackIsHidden": true,
+          "UniqueBack": false,
+          "Type": 0
+        }
+      },
+      "DeckIDs": [
+        405200,
+        405201,
+        405202,
+        405203,
+        405204,
+        405205
+      ],
+      "ContainedObjects": [
+        {
+          "GUID": "50500f",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0,
+            "posY": 1.5,
+            "posZ": 0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Operative index",
+          "Description": "[FB9569]PHOBOS STRIKE TEAM[-]   /   Faction rules   /   PDF p. 5\nINFILTRATION, RECON",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_phobos_strike_team-znmntb2b4z-ggsfs2pgba.pdf#page=5",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CardID": 405200,
+          "CustomDeck": {
+            "4052": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/phobos-strike-team/Art/Face-02.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/phobos-strike-team/Art/Back-02.jpg",
+              "NumWidth": 4,
+              "NumHeight": 2,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          }
+        },
+        {
+          "GUID": "505010",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0,
+            "posY": 1.5,
+            "posZ": 0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Omni-Scrambler",
+          "Description": "[FB9569]PHOBOS STRIKE TEAM[-]   /   Faction rules   /   PDF p. 5\nInfiltrator gambit / Delay an enemy",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_phobos_strike_team-znmntb2b4z-ggsfs2pgba.pdf#page=5",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CardID": 405201,
+          "CustomDeck": {
+            "4052": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/phobos-strike-team/Art/Face-02.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/phobos-strike-team/Art/Back-02.jpg",
+              "NumWidth": 4,
+              "NumHeight": 2,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          }
+        },
+        {
+          "GUID": "505011",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0,
+            "posY": 1.5,
+            "posZ": 0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Terror",
+          "Description": "[FB9569]PHOBOS STRIKE TEAM[-]   /   Faction rules   /   PDF p. 5\nReiver within 3″ / Mission and pickup cost +1 AP",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_phobos_strike_team-znmntb2b4z-ggsfs2pgba.pdf#page=5",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CardID": 405202,
+          "CustomDeck": {
+            "4052": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/phobos-strike-team/Art/Face-02.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/phobos-strike-team/Art/Back-02.jpg",
+              "NumWidth": 4,
+              "NumHeight": 2,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          }
+        },
+        {
+          "GUID": "505012",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0,
+            "posY": 1.5,
+            "posZ": 0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Astartes",
+          "Description": "[FB9569]PHOBOS STRIKE TEAM[-]   /   Faction rules   /   PDF p. 6\nDouble Shoot or double Fight / Check weapon limits",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_phobos_strike_team-znmntb2b4z-ggsfs2pgba.pdf#page=6",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CardID": 405203,
+          "CustomDeck": {
+            "4052": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/phobos-strike-team/Art/Face-02.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/phobos-strike-team/Art/Back-02.jpg",
+              "NumWidth": 4,
+              "NumHeight": 2,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          }
+        },
+        {
+          "GUID": "505013",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0,
+            "posY": 1.5,
+            "posZ": 0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Multi-Spectrum Array",
+          "Description": "[FB9569]PHOBOS STRIKE TEAM[-]   /   Faction rules   /   PDF p. 6\nIncursor / Ignore obscuring",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_phobos_strike_team-znmntb2b4z-ggsfs2pgba.pdf#page=6",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CardID": 405204,
+          "CustomDeck": {
+            "4052": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/phobos-strike-team/Art/Face-02.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/phobos-strike-team/Art/Back-02.jpg",
+              "NumWidth": 4,
+              "NumHeight": 2,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          }
+        },
+        {
+          "GUID": "505014",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0,
+            "posY": 1.5,
+            "posZ": 0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Token guide",
+          "Description": "[FB9569]PHOBOS STRIKE TEAM[-]   /   Faction rules   /   PDF p. 6\nNUMBER KEYS   /   SWITCH STATES",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_phobos_strike_team-znmntb2b4z-ggsfs2pgba.pdf#page=6",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CardID": 405205,
+          "CustomDeck": {
+            "4052": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/phobos-strike-team/Art/Face-02.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/phobos-strike-team/Art/Back-02.jpg",
+              "NumWidth": 4,
+              "NumHeight": 2,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "GUID": "505015",
+      "Name": "DeckCustom",
+      "Transform": {
+        "posX": 5.65,
+        "posY": 1.5,
+        "posZ": 4.35,
+        "rotX": 0.0,
+        "rotY": 180.0,
+        "rotZ": 0.0,
+        "scaleX": 1.27,
+        "scaleY": 1.0,
+        "scaleZ": 1.27
+      },
+      "Nickname": "Phobos Strike Team - Strategy Ploys",
+      "Description": "[F29FBB]PHOBOS STRIKE TEAM[-]   /   4 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
+      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_phobos_strike_team-znmntb2b4z-ggsfs2pgba.pdf",
+      "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "ColorDiffuse": {
+        "r": 0.713235259,
+        "g": 0.713235259,
+        "b": 0.713235259
+      },
+      "Tags": [],
+      "LayoutGroupSortIndex": 0,
+      "Value": 0,
+      "Locked": false,
+      "Grid": true,
+      "Snap": true,
+      "IgnoreFoW": false,
+      "MeasureMovement": false,
+      "DragSelectable": true,
+      "Autoraise": true,
+      "Sticky": true,
+      "Tooltip": true,
+      "GridProjection": false,
+      "HideWhenFaceDown": true,
+      "Hands": false,
+      "SidewaysCard": false,
+      "CustomDeck": {
+        "4053": {
+          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/phobos-strike-team/Art/Face-03.jpg",
+          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/phobos-strike-team/Art/Back-03.jpg",
+          "NumWidth": 3,
+          "NumHeight": 2,
+          "BackIsHidden": true,
+          "UniqueBack": false,
+          "Type": 0
+        }
+      },
+      "DeckIDs": [
+        405300,
+        405301,
+        405302,
+        405303
+      ],
+      "ContainedObjects": [
+        {
+          "GUID": "505016",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0,
+            "posY": 1.5,
+            "posZ": 0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Guerrilla Warfare",
+          "Description": "[F29FBB]PHOBOS STRIKE TEAM[-]   /   Strategy ploys   /   PDF p. 6\nChange order / 1 AP outside enemy control",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_phobos_strike_team-znmntb2b4z-ggsfs2pgba.pdf#page=6",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CardID": 405300,
+          "CustomDeck": {
+            "4053": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/phobos-strike-team/Art/Face-03.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/phobos-strike-team/Art/Back-03.jpg",
+              "NumWidth": 3,
+              "NumHeight": 2,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          }
+        },
+        {
+          "GUID": "505017",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0,
+            "posY": 1.5,
+            "posZ": 0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "And They Shall Know No Fear",
+          "Description": "[F29FBB]PHOBOS STRIKE TEAM[-]   /   Strategy ploys   /   PDF p. 7\nIgnore injury penalties",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_phobos_strike_team-znmntb2b4z-ggsfs2pgba.pdf#page=7",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CardID": 405301,
+          "CustomDeck": {
+            "4053": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/phobos-strike-team/Art/Face-03.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/phobos-strike-team/Art/Back-03.jpg",
+              "NumWidth": 3,
+              "NumHeight": 2,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          }
+        },
+        {
+          "GUID": "505018",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0,
+            "posY": 1.5,
+            "posZ": 0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Deadly Shots",
+          "Description": "[F29FBB]PHOBOS STRIKE TEAM[-]   /   Strategy ploys   /   PDF p. 7\nBefore major moves or exposed past 6″ / Balanced",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_phobos_strike_team-znmntb2b4z-ggsfs2pgba.pdf#page=7",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CardID": 405302,
+          "CustomDeck": {
+            "4053": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/phobos-strike-team/Art/Face-03.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/phobos-strike-team/Art/Back-03.jpg",
+              "NumWidth": 3,
+              "NumHeight": 2,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          }
+        },
+        {
+          "GUID": "505019",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0,
+            "posY": 1.5,
+            "posZ": 0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Lethal Assaults",
+          "Description": "[F29FBB]PHOBOS STRIKE TEAM[-]   /   Strategy ploys   /   PDF p. 7\nMelee Balanced / Add Lethal 5+ on Charge",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_phobos_strike_team-znmntb2b4z-ggsfs2pgba.pdf#page=7",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CardID": 405303,
+          "CustomDeck": {
+            "4053": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/phobos-strike-team/Art/Face-03.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/phobos-strike-team/Art/Back-03.jpg",
+              "NumWidth": 3,
+              "NumHeight": 2,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "GUID": "50501a",
+      "Name": "DeckCustom",
+      "Transform": {
+        "posX": 0.1,
+        "posY": 1.5,
+        "posZ": -1.65,
+        "rotX": 0.0,
+        "rotY": 180.0,
+        "rotZ": 0.0,
+        "scaleX": 1.27,
+        "scaleY": 1.0,
+        "scaleZ": 1.27
+      },
+      "Nickname": "Phobos Strike Team - Firefight Ploys",
+      "Description": "[F3C662]PHOBOS STRIKE TEAM[-]   /   4 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
+      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_phobos_strike_team-znmntb2b4z-ggsfs2pgba.pdf",
+      "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "ColorDiffuse": {
+        "r": 0.713235259,
+        "g": 0.713235259,
+        "b": 0.713235259
+      },
+      "Tags": [],
+      "LayoutGroupSortIndex": 0,
+      "Value": 0,
+      "Locked": false,
+      "Grid": true,
+      "Snap": true,
+      "IgnoreFoW": false,
+      "MeasureMovement": false,
+      "DragSelectable": true,
+      "Autoraise": true,
+      "Sticky": true,
+      "Tooltip": true,
+      "GridProjection": false,
+      "HideWhenFaceDown": true,
+      "Hands": false,
+      "SidewaysCard": false,
+      "CustomDeck": {
+        "4054": {
+          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/phobos-strike-team/Art/Face-04.jpg",
+          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/phobos-strike-team/Art/Back-04.jpg",
+          "NumWidth": 3,
+          "NumHeight": 2,
+          "BackIsHidden": true,
+          "UniqueBack": false,
+          "Type": 0
+        }
+      },
+      "DeckIDs": [
+        405400,
+        405401,
+        405402,
+        405403
+      ],
+      "ContainedObjects": [
+        {
+          "GUID": "50501b",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0,
+            "posY": 1.5,
+            "posZ": 0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Patient Ambush",
+          "Description": "[F3C662]PHOBOS STRIKE TEAM[-]   /   Firefight ploys   /   PDF p. 7\nPass an activation",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_phobos_strike_team-znmntb2b4z-ggsfs2pgba.pdf#page=7",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CardID": 405400,
+          "CustomDeck": {
+            "4054": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/phobos-strike-team/Art/Face-04.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/phobos-strike-team/Art/Back-04.jpg",
+              "NumWidth": 3,
+              "NumHeight": 2,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          }
+        },
+        {
+          "GUID": "50501c",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0,
+            "posY": 1.5,
+            "posZ": 0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Critical Shot",
+          "Description": "[F3C662]PHOBOS STRIKE TEAM[-]   /   Firefight ploys   /   PDF p. 8\nBolt crit / +D3 damage",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_phobos_strike_team-znmntb2b4z-ggsfs2pgba.pdf#page=8",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CardID": 405401,
+          "CustomDeck": {
+            "4054": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/phobos-strike-team/Art/Face-04.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/phobos-strike-team/Art/Back-04.jpg",
+              "NumWidth": 3,
+              "NumHeight": 2,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          }
+        },
+        {
+          "GUID": "50501d",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0,
+            "posY": 1.5,
+            "posZ": 0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Transhuman Physiology",
+          "Description": "[F3C662]PHOBOS STRIKE TEAM[-]   /   Firefight ploys   /   PDF p. 8\nShooting defence / Upgrade a save to a crit",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_phobos_strike_team-znmntb2b4z-ggsfs2pgba.pdf#page=8",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CardID": 405402,
+          "CustomDeck": {
+            "4054": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/phobos-strike-team/Art/Face-04.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/phobos-strike-team/Art/Back-04.jpg",
+              "NumWidth": 3,
+              "NumHeight": 2,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          }
+        },
+        {
+          "GUID": "50501e",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0,
+            "posY": 1.5,
+            "posZ": 0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Stealth Assault",
+          "Description": "[F3C662]PHOBOS STRIKE TEAM[-]   /   Firefight ploys   /   PDF p. 8\nReveal, Charge then Fight / Resolve extra die",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_phobos_strike_team-znmntb2b4z-ggsfs2pgba.pdf#page=8",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CardID": 405403,
+          "CustomDeck": {
+            "4054": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/phobos-strike-team/Art/Face-04.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/phobos-strike-team/Art/Back-04.jpg",
+              "NumWidth": 3,
+              "NumHeight": 2,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "GUID": "50501f",
+      "Name": "DeckCustom",
+      "Transform": {
+        "posX": 5.65,
+        "posY": 1.5,
+        "posZ": -1.65,
+        "rotX": 0.0,
+        "rotY": 180.0,
+        "rotZ": 0.0,
+        "scaleX": 1.27,
+        "scaleY": 1.0,
+        "scaleZ": 1.27
+      },
+      "Nickname": "Phobos Strike Team - Faction Equipment",
+      "Description": "[A1DF94]PHOBOS STRIKE TEAM[-]   /   4 cards   /   EN\nRight-click to search. Hold Alt to inspect.",
+      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_phobos_strike_team-znmntb2b4z-ggsfs2pgba.pdf",
+      "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "ColorDiffuse": {
+        "r": 0.713235259,
+        "g": 0.713235259,
+        "b": 0.713235259
+      },
+      "Tags": [],
+      "LayoutGroupSortIndex": 0,
+      "Value": 0,
+      "Locked": false,
+      "Grid": true,
+      "Snap": true,
+      "IgnoreFoW": false,
+      "MeasureMovement": false,
+      "DragSelectable": true,
+      "Autoraise": true,
+      "Sticky": true,
+      "Tooltip": true,
+      "GridProjection": false,
+      "HideWhenFaceDown": true,
+      "Hands": false,
+      "SidewaysCard": false,
+      "CustomDeck": {
+        "4055": {
+          "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/phobos-strike-team/Art/Face-05.jpg",
+          "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/phobos-strike-team/Art/Back-05.jpg",
+          "NumWidth": 3,
+          "NumHeight": 2,
+          "BackIsHidden": true,
+          "UniqueBack": false,
+          "Type": 0
+        }
+      },
+      "DeckIDs": [
+        405500,
+        405501,
+        405502,
+        405503
+      ],
+      "ContainedObjects": [
+        {
+          "GUID": "505020",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0,
+            "posY": 1.5,
+            "posZ": 0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Purity Seals",
+          "Description": "[A1DF94]PHOBOS STRIKE TEAM[-]   /   Faction equipment   /   PDF p. 8\nTwo misses / Salvage one normal hit",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_phobos_strike_team-znmntb2b4z-ggsfs2pgba.pdf#page=8",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CardID": 405500,
+          "CustomDeck": {
+            "4055": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/phobos-strike-team/Art/Face-05.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/phobos-strike-team/Art/Back-05.jpg",
+              "NumWidth": 3,
+              "NumHeight": 2,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          }
+        },
+        {
+          "GUID": "505021",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0,
+            "posY": 1.5,
+            "posZ": 0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Additional Utility Grenades",
+          "Description": "[A1DF94]PHOBOS STRIKE TEAM[-]   /   Faction equipment   /   PDF p. 9\nAdd four utility grenades",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_phobos_strike_team-znmntb2b4z-ggsfs2pgba.pdf#page=9",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CardID": 405501,
+          "CustomDeck": {
+            "4055": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/phobos-strike-team/Art/Face-05.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/phobos-strike-team/Art/Back-05.jpg",
+              "NumWidth": 3,
+              "NumHeight": 2,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          }
+        },
+        {
+          "GUID": "505022",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0,
+            "posY": 1.5,
+            "posZ": 0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Combat Blades",
+          "Description": "[A1DF94]PHOBOS STRIKE TEAM[-]   /   Faction equipment   /   PDF p. 9\nEquip combat blades",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_phobos_strike_team-znmntb2b4z-ggsfs2pgba.pdf#page=9",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CardID": 405502,
+          "CustomDeck": {
+            "4055": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/phobos-strike-team/Art/Face-05.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/phobos-strike-team/Art/Back-05.jpg",
+              "NumWidth": 3,
+              "NumHeight": 2,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          }
+        },
+        {
+          "GUID": "505023",
+          "Name": "Card",
+          "Transform": {
+            "posX": 0,
+            "posY": 1.5,
+            "posZ": 0,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 1.27,
+            "scaleY": 1.0,
+            "scaleZ": 1.27
+          },
+          "Nickname": "Special Issue Ammunition",
+          "Description": "[A1DF94]PHOBOS STRIKE TEAM[-]   /   Faction equipment   /   PDF p. 9\nCarbine / Piercing 1 for the turn",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_phobos_strike_team-znmntb2b4z-ggsfs2pgba.pdf#page=9",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 0.713235259,
+            "g": 0.713235259,
+            "b": 0.713235259
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": true,
+          "Snap": true,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": true,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": true,
+          "Hands": true,
+          "SidewaysCard": false,
+          "CardID": 405503,
+          "CustomDeck": {
+            "4055": {
+              "FaceURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/phobos-strike-team/Art/Face-05.jpg",
+              "BackURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/phobos-strike-team/Art/Back-05.jpg",
+              "NumWidth": 3,
+              "NumHeight": 2,
+              "BackIsHidden": true,
+              "UniqueBack": false,
+              "Type": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "GUID": "505024",
+      "Name": "Custom_Token",
+      "Transform": {
+        "posX": -6.39,
+        "posY": 1.5,
+        "posZ": -6.15,
+        "rotX": 0.0,
+        "rotY": 180.0,
+        "rotZ": 0.0,
+        "scaleX": 0.206,
+        "scaleY": 1.0,
+        "scaleZ": 0.206
+      },
+      "Nickname": "Omni-scrambler",
+      "Description": "Phobos Strike Team\n[FFCF8C]1  Ready    2  Used[-]",
+      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_phobos_strike_team-znmntb2b4z-ggsfs2pgba.pdf#page=6",
+      "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "ColorDiffuse": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0
+      },
+      "Tags": [],
+      "LayoutGroupSortIndex": 0,
+      "Value": 0,
+      "Locked": false,
+      "Grid": false,
+      "Snap": false,
+      "IgnoreFoW": false,
+      "MeasureMovement": false,
+      "DragSelectable": true,
+      "Autoraise": true,
+      "Sticky": false,
+      "Tooltip": true,
+      "GridProjection": false,
+      "HideWhenFaceDown": false,
+      "Hands": false,
+      "CustomImage": {
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/phobos-strike-team/Tokens/Art/omni-scrambler.png",
+        "ImageSecondaryURL": "",
+        "ImageScalar": 1.0,
+        "WidthScale": 0.0,
+        "CustomToken": {
+          "Thickness": 0.085,
+          "MergeDistancePixels": 4.0,
+          "StandUp": false,
+          "Stackable": false
+        }
+      },
+      "States": {
+        "2": {
+          "GUID": "505025",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": -6.39,
+            "posY": 1.5,
+            "posZ": -6.15,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 0.206,
+            "scaleY": 1.0,
+            "scaleZ": 0.206
+          },
+          "Nickname": "Omni-scrambler - Used",
+          "Description": "Phobos Strike Team\n[FFCF8C]1  Ready    2  Used[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_phobos_strike_team-znmntb2b4z-ggsfs2pgba.pdf#page=6",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": false,
+          "Snap": false,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": false,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": false,
+          "Hands": false,
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/phobos-strike-team/Tokens/Art/omni-scrambler-2.png",
+            "ImageSecondaryURL": "",
+            "ImageScalar": 1.0,
+            "WidthScale": 0.0,
+            "CustomToken": {
+              "Thickness": 0.085,
+              "MergeDistancePixels": 4.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "GUID": "505026",
+      "Name": "Custom_Token",
+      "Transform": {
+        "posX": -4.97,
+        "posY": 1.5,
+        "posZ": -6.15,
+        "rotX": 0.0,
+        "rotY": 180.0,
+        "rotZ": 0.0,
+        "scaleX": 0.206,
+        "scaleY": 1.0,
+        "scaleZ": 0.206
+      },
+      "Nickname": "Tactical Advantage",
+      "Description": "Phobos Strike Team\n[FFCF8C]1  Ready    2  Used[-]",
+      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_phobos_strike_team-znmntb2b4z-ggsfs2pgba.pdf#page=6",
+      "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "ColorDiffuse": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0
+      },
+      "Tags": [],
+      "LayoutGroupSortIndex": 0,
+      "Value": 0,
+      "Locked": false,
+      "Grid": false,
+      "Snap": false,
+      "IgnoreFoW": false,
+      "MeasureMovement": false,
+      "DragSelectable": true,
+      "Autoraise": true,
+      "Sticky": false,
+      "Tooltip": true,
+      "GridProjection": false,
+      "HideWhenFaceDown": false,
+      "Hands": false,
+      "CustomImage": {
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/phobos-strike-team/Tokens/Art/tactical-advantage.png",
+        "ImageSecondaryURL": "",
+        "ImageScalar": 1.0,
+        "WidthScale": 0.0,
+        "CustomToken": {
+          "Thickness": 0.085,
+          "MergeDistancePixels": 4.0,
+          "StandUp": false,
+          "Stackable": false
+        }
+      },
+      "States": {
+        "2": {
+          "GUID": "505027",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": -4.97,
+            "posY": 1.5,
+            "posZ": -6.15,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 0.206,
+            "scaleY": 1.0,
+            "scaleZ": 0.206
+          },
+          "Nickname": "Tactical Advantage - Used",
+          "Description": "Phobos Strike Team\n[FFCF8C]1  Ready    2  Used[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_phobos_strike_team-znmntb2b4z-ggsfs2pgba.pdf#page=6",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": false,
+          "Snap": false,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": false,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": false,
+          "Hands": false,
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/phobos-strike-team/Tokens/Art/tactical-advantage-2.png",
+            "ImageSecondaryURL": "",
+            "ImageScalar": 1.0,
+            "WidthScale": 0.0,
+            "CustomToken": {
+              "Thickness": 0.085,
+              "MergeDistancePixels": 4.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "GUID": "505028",
+      "Name": "Custom_Token",
+      "Transform": {
+        "posX": -3.55,
+        "posY": 1.5,
+        "posZ": -6.15,
+        "rotX": 0.0,
+        "rotY": 180.0,
+        "rotZ": 0.0,
+        "scaleX": 0.206,
+        "scaleY": 1.0,
+        "scaleZ": 0.206
+      },
+      "Nickname": "Medic",
+      "Description": "Phobos Strike Team\n[FFCF8C]1  Ready    2  Used[-]",
+      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_phobos_strike_team-znmntb2b4z-ggsfs2pgba.pdf#page=6",
+      "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "ColorDiffuse": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0
+      },
+      "Tags": [],
+      "LayoutGroupSortIndex": 0,
+      "Value": 0,
+      "Locked": false,
+      "Grid": false,
+      "Snap": false,
+      "IgnoreFoW": false,
+      "MeasureMovement": false,
+      "DragSelectable": true,
+      "Autoraise": true,
+      "Sticky": false,
+      "Tooltip": true,
+      "GridProjection": false,
+      "HideWhenFaceDown": false,
+      "Hands": false,
+      "CustomImage": {
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/phobos-strike-team/Tokens/Art/medic.png",
+        "ImageSecondaryURL": "",
+        "ImageScalar": 1.0,
+        "WidthScale": 0.0,
+        "CustomToken": {
+          "Thickness": 0.085,
+          "MergeDistancePixels": 4.0,
+          "StandUp": false,
+          "Stackable": false
+        }
+      },
+      "States": {
+        "2": {
+          "GUID": "505029",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": -3.55,
+            "posY": 1.5,
+            "posZ": -6.15,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 0.206,
+            "scaleY": 1.0,
+            "scaleZ": 0.206
+          },
+          "Nickname": "Medic - Used",
+          "Description": "Phobos Strike Team\n[FFCF8C]1  Ready    2  Used[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_phobos_strike_team-znmntb2b4z-ggsfs2pgba.pdf#page=6",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": false,
+          "Snap": false,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": false,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": false,
+          "Hands": false,
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/phobos-strike-team/Tokens/Art/medic-2.png",
+            "ImageSecondaryURL": "",
+            "ImageScalar": 1.0,
+            "WidthScale": 0.0,
+            "CustomToken": {
+              "Thickness": 0.085,
+              "MergeDistancePixels": 4.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "GUID": "50502a",
+      "Name": "Custom_Token",
+      "Transform": {
+        "posX": -2.13,
+        "posY": 1.5,
+        "posZ": -6.15,
+        "rotX": 0.0,
+        "rotY": 180.0,
+        "rotZ": 0.0,
+        "scaleX": 0.206,
+        "scaleY": 1.0,
+        "scaleZ": 0.206
+      },
+      "Nickname": "Remote Detonator",
+      "Description": "Phobos Strike Team\n[FFCF8C]1  Ready    2  Used[-]",
+      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_phobos_strike_team-znmntb2b4z-ggsfs2pgba.pdf#page=6",
+      "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "ColorDiffuse": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0
+      },
+      "Tags": [],
+      "LayoutGroupSortIndex": 0,
+      "Value": 0,
+      "Locked": false,
+      "Grid": false,
+      "Snap": false,
+      "IgnoreFoW": false,
+      "MeasureMovement": false,
+      "DragSelectable": true,
+      "Autoraise": true,
+      "Sticky": false,
+      "Tooltip": true,
+      "GridProjection": false,
+      "HideWhenFaceDown": false,
+      "Hands": false,
+      "CustomImage": {
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/phobos-strike-team/Tokens/Art/remote-detonator.png",
+        "ImageSecondaryURL": "",
+        "ImageScalar": 1.0,
+        "WidthScale": 0.0,
+        "CustomToken": {
+          "Thickness": 0.085,
+          "MergeDistancePixels": 4.0,
+          "StandUp": false,
+          "Stackable": false
+        }
+      },
+      "States": {
+        "2": {
+          "GUID": "50502b",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": -2.13,
+            "posY": 1.5,
+            "posZ": -6.15,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 0.206,
+            "scaleY": 1.0,
+            "scaleZ": 0.206
+          },
+          "Nickname": "Remote Detonator - Used",
+          "Description": "Phobos Strike Team\n[FFCF8C]1  Ready    2  Used[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_phobos_strike_team-znmntb2b4z-ggsfs2pgba.pdf#page=6",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": false,
+          "Snap": false,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": false,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": false,
+          "Hands": false,
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/phobos-strike-team/Tokens/Art/remote-detonator-2.png",
+            "ImageSecondaryURL": "",
+            "ImageScalar": 1.0,
+            "WidthScale": 0.0,
+            "CustomToken": {
+              "Thickness": 0.085,
+              "MergeDistancePixels": 4.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "GUID": "50502c",
+      "Name": "Custom_Token",
+      "Transform": {
+        "posX": -0.71,
+        "posY": 1.5,
+        "posZ": -6.15,
+        "rotX": 0.0,
+        "rotY": 180.0,
+        "rotZ": 0.0,
+        "scaleX": 0.206,
+        "scaleY": 1.0,
+        "scaleZ": 0.206
+      },
+      "Nickname": "Auspex Scan",
+      "Description": "Phobos Strike Team\n[FFCF8C]1  Ready    2  Used[-]",
+      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_phobos_strike_team-znmntb2b4z-ggsfs2pgba.pdf#page=6",
+      "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "ColorDiffuse": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0
+      },
+      "Tags": [],
+      "LayoutGroupSortIndex": 0,
+      "Value": 0,
+      "Locked": false,
+      "Grid": false,
+      "Snap": false,
+      "IgnoreFoW": false,
+      "MeasureMovement": false,
+      "DragSelectable": true,
+      "Autoraise": true,
+      "Sticky": false,
+      "Tooltip": true,
+      "GridProjection": false,
+      "HideWhenFaceDown": false,
+      "Hands": false,
+      "CustomImage": {
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/phobos-strike-team/Tokens/Art/auspex-scan.png",
+        "ImageSecondaryURL": "",
+        "ImageScalar": 1.0,
+        "WidthScale": 0.0,
+        "CustomToken": {
+          "Thickness": 0.085,
+          "MergeDistancePixels": 4.0,
+          "StandUp": false,
+          "Stackable": false
+        }
+      },
+      "States": {
+        "2": {
+          "GUID": "50502d",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": -0.71,
+            "posY": 1.5,
+            "posZ": -6.15,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 0.206,
+            "scaleY": 1.0,
+            "scaleZ": 0.206
+          },
+          "Nickname": "Auspex Scan - Used",
+          "Description": "Phobos Strike Team\n[FFCF8C]1  Ready    2  Used[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_phobos_strike_team-znmntb2b4z-ggsfs2pgba.pdf#page=6",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": false,
+          "Snap": false,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": false,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": false,
+          "Hands": false,
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/phobos-strike-team/Tokens/Art/auspex-scan-2.png",
+            "ImageSecondaryURL": "",
+            "ImageScalar": 1.0,
+            "WidthScale": 0.0,
+            "CustomToken": {
+              "Thickness": 0.085,
+              "MergeDistancePixels": 4.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "GUID": "50502e",
+      "Name": "Custom_Token",
+      "Transform": {
+        "posX": 0.71,
+        "posY": 1.5,
+        "posZ": -6.15,
+        "rotX": 0.0,
+        "rotY": 180.0,
+        "rotZ": 0.0,
+        "scaleX": 0.206,
+        "scaleY": 1.0,
+        "scaleZ": 0.206
+      },
+      "Nickname": "Vanguard",
+      "Description": "Phobos Strike Team\n[FFCF8C]1  Ready    2  Used[-]",
+      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_phobos_strike_team-znmntb2b4z-ggsfs2pgba.pdf#page=6",
+      "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "ColorDiffuse": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0
+      },
+      "Tags": [],
+      "LayoutGroupSortIndex": 0,
+      "Value": 0,
+      "Locked": false,
+      "Grid": false,
+      "Snap": false,
+      "IgnoreFoW": false,
+      "MeasureMovement": false,
+      "DragSelectable": true,
+      "Autoraise": true,
+      "Sticky": false,
+      "Tooltip": true,
+      "GridProjection": false,
+      "HideWhenFaceDown": false,
+      "Hands": false,
+      "CustomImage": {
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/phobos-strike-team/Tokens/Art/vanguard.png",
+        "ImageSecondaryURL": "",
+        "ImageScalar": 1.0,
+        "WidthScale": 0.0,
+        "CustomToken": {
+          "Thickness": 0.085,
+          "MergeDistancePixels": 4.0,
+          "StandUp": false,
+          "Stackable": false
+        }
+      },
+      "States": {
+        "2": {
+          "GUID": "50502f",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": 0.71,
+            "posY": 1.5,
+            "posZ": -6.15,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 0.206,
+            "scaleY": 1.0,
+            "scaleZ": 0.206
+          },
+          "Nickname": "Vanguard - Used",
+          "Description": "Phobos Strike Team\n[FFCF8C]1  Ready    2  Used[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_phobos_strike_team-znmntb2b4z-ggsfs2pgba.pdf#page=6",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": false,
+          "Snap": false,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": false,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": false,
+          "Hands": false,
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/phobos-strike-team/Tokens/Art/vanguard-2.png",
+            "ImageSecondaryURL": "",
+            "ImageScalar": 1.0,
+            "WidthScale": 0.0,
+            "CustomToken": {
+              "Thickness": 0.085,
+              "MergeDistancePixels": 4.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "GUID": "505030",
+      "Name": "Custom_Token",
+      "Transform": {
+        "posX": 2.13,
+        "posY": 1.5,
+        "posZ": -6.15,
+        "rotX": 0.0,
+        "rotY": 180.0,
+        "rotZ": 0.0,
+        "scaleX": 0.22784,
+        "scaleY": 1.0,
+        "scaleZ": 0.22784
+      },
+      "Nickname": "Explosives Marker",
+      "Description": "Phobos Strike Team",
+      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_phobos_strike_team-znmntb2b4z-ggsfs2pgba.pdf#page=6",
+      "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "ColorDiffuse": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0
+      },
+      "Tags": [],
+      "LayoutGroupSortIndex": 0,
+      "Value": 0,
+      "Locked": false,
+      "Grid": false,
+      "Snap": false,
+      "IgnoreFoW": false,
+      "MeasureMovement": false,
+      "DragSelectable": true,
+      "Autoraise": true,
+      "Sticky": false,
+      "Tooltip": true,
+      "GridProjection": false,
+      "HideWhenFaceDown": false,
+      "Hands": false,
+      "CustomImage": {
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/phobos-strike-team/Tokens/Art/explosives-marker.png",
+        "ImageSecondaryURL": "",
+        "ImageScalar": 1.0,
+        "WidthScale": 0.0,
+        "CustomToken": {
+          "Thickness": 0.085,
+          "MergeDistancePixels": 4.0,
+          "StandUp": false,
+          "Stackable": false
+        }
+      }
+    },
+    {
+      "GUID": "505031",
+      "Name": "Custom_Token",
+      "Transform": {
+        "posX": 3.55,
+        "posY": 1.5,
+        "posZ": -6.15,
+        "rotX": 0.0,
+        "rotY": 180.0,
+        "rotZ": 0.0,
+        "scaleX": 0.22784,
+        "scaleY": 1.0,
+        "scaleZ": 0.22784
+      },
+      "Nickname": "Haywire Mine Marker",
+      "Description": "Phobos Strike Team",
+      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_phobos_strike_team-znmntb2b4z-ggsfs2pgba.pdf#page=6",
+      "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "ColorDiffuse": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0
+      },
+      "Tags": [],
+      "LayoutGroupSortIndex": 0,
+      "Value": 0,
+      "Locked": false,
+      "Grid": false,
+      "Snap": false,
+      "IgnoreFoW": false,
+      "MeasureMovement": false,
+      "DragSelectable": true,
+      "Autoraise": true,
+      "Sticky": false,
+      "Tooltip": true,
+      "GridProjection": false,
+      "HideWhenFaceDown": false,
+      "Hands": false,
+      "CustomImage": {
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/phobos-strike-team/Tokens/Art/haywire-mine-marker.png",
+        "ImageSecondaryURL": "",
+        "ImageScalar": 1.0,
+        "WidthScale": 0.0,
+        "CustomToken": {
+          "Thickness": 0.085,
+          "MergeDistancePixels": 4.0,
+          "StandUp": false,
+          "Stackable": false
+        }
+      }
+    },
+    {
+      "GUID": "505032",
+      "Name": "Custom_Token",
+      "Transform": {
+        "posX": 4.97,
+        "posY": 1.5,
+        "posZ": -6.15,
+        "rotX": 0.0,
+        "rotY": 180.0,
+        "rotZ": 0.0,
+        "scaleX": 0.206,
+        "scaleY": 1.0,
+        "scaleZ": 0.206
+      },
+      "Nickname": "Purity Seals",
+      "Description": "Phobos Strike Team\n[FFCF8C]1  Ready    2  Used[-]",
+      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_phobos_strike_team-znmntb2b4z-ggsfs2pgba.pdf#page=6",
+      "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "ColorDiffuse": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0
+      },
+      "Tags": [],
+      "LayoutGroupSortIndex": 0,
+      "Value": 0,
+      "Locked": false,
+      "Grid": false,
+      "Snap": false,
+      "IgnoreFoW": false,
+      "MeasureMovement": false,
+      "DragSelectable": true,
+      "Autoraise": true,
+      "Sticky": false,
+      "Tooltip": true,
+      "GridProjection": false,
+      "HideWhenFaceDown": false,
+      "Hands": false,
+      "CustomImage": {
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/phobos-strike-team/Tokens/Art/purity-seals.png",
+        "ImageSecondaryURL": "",
+        "ImageScalar": 1.0,
+        "WidthScale": 0.0,
+        "CustomToken": {
+          "Thickness": 0.085,
+          "MergeDistancePixels": 4.0,
+          "StandUp": false,
+          "Stackable": false
+        }
+      },
+      "States": {
+        "2": {
+          "GUID": "505033",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": 4.97,
+            "posY": 1.5,
+            "posZ": -6.15,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 0.206,
+            "scaleY": 1.0,
+            "scaleZ": 0.206
+          },
+          "Nickname": "Purity Seals - Used",
+          "Description": "Phobos Strike Team\n[FFCF8C]1  Ready    2  Used[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_phobos_strike_team-znmntb2b4z-ggsfs2pgba.pdf#page=6",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": false,
+          "Snap": false,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": false,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": false,
+          "Hands": false,
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/phobos-strike-team/Tokens/Art/purity-seals-2.png",
+            "ImageSecondaryURL": "",
+            "ImageScalar": 1.0,
+            "WidthScale": 0.0,
+            "CustomToken": {
+              "Thickness": 0.085,
+              "MergeDistancePixels": 4.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "GUID": "505034",
+      "Name": "Custom_Token",
+      "Transform": {
+        "posX": 6.39,
+        "posY": 1.5,
+        "posZ": -6.15,
+        "rotX": 0.0,
+        "rotY": 180.0,
+        "rotZ": 0.0,
+        "scaleX": 0.206,
+        "scaleY": 1.0,
+        "scaleZ": 0.206
+      },
+      "Nickname": "Special Issue Ammunition",
+      "Description": "Phobos Strike Team\n[FFCF8C]1  Ready    2  Used[-]",
+      "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_phobos_strike_team-znmntb2b4z-ggsfs2pgba.pdf#page=6",
+      "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "ColorDiffuse": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0
+      },
+      "Tags": [],
+      "LayoutGroupSortIndex": 0,
+      "Value": 0,
+      "Locked": false,
+      "Grid": false,
+      "Snap": false,
+      "IgnoreFoW": false,
+      "MeasureMovement": false,
+      "DragSelectable": true,
+      "Autoraise": true,
+      "Sticky": false,
+      "Tooltip": true,
+      "GridProjection": false,
+      "HideWhenFaceDown": false,
+      "Hands": false,
+      "CustomImage": {
+        "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/phobos-strike-team/Tokens/Art/special-issue-ammunition.png",
+        "ImageSecondaryURL": "",
+        "ImageScalar": 1.0,
+        "WidthScale": 0.0,
+        "CustomToken": {
+          "Thickness": 0.085,
+          "MergeDistancePixels": 4.0,
+          "StandUp": false,
+          "Stackable": false
+        }
+      },
+      "States": {
+        "2": {
+          "GUID": "505035",
+          "Name": "Custom_Token",
+          "Transform": {
+            "posX": 6.39,
+            "posY": 1.5,
+            "posZ": -6.15,
+            "rotX": 0.0,
+            "rotY": 180.0,
+            "rotZ": 0.0,
+            "scaleX": 0.206,
+            "scaleY": 1.0,
+            "scaleZ": 0.206
+          },
+          "Nickname": "Special Issue Ammunition - Used",
+          "Description": "Phobos Strike Team\n[FFCF8C]1  Ready    2  Used[-]",
+          "GMNotes": "https://assets.warhammer-community.com/eng_28-10_kill_team_team_rules_phobos_strike_team-znmntb2b4z-ggsfs2pgba.pdf#page=6",
+          "AltLookAngle": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "ColorDiffuse": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0
+          },
+          "Tags": [],
+          "LayoutGroupSortIndex": 0,
+          "Value": 0,
+          "Locked": false,
+          "Grid": false,
+          "Snap": false,
+          "IgnoreFoW": false,
+          "MeasureMovement": false,
+          "DragSelectable": true,
+          "Autoraise": true,
+          "Sticky": false,
+          "Tooltip": true,
+          "GridProjection": false,
+          "HideWhenFaceDown": false,
+          "Hands": false,
+          "CustomImage": {
+            "ImageURL": "https://raw.githubusercontent.com/sloonak/killteam-repository/main/phobos-strike-team/Tokens/Art/special-issue-ammunition-2.png",
+            "ImageSecondaryURL": "",
+            "ImageScalar": 1.0,
+            "WidthScale": 0.0,
+            "CustomToken": {
+              "Thickness": 0.085,
+              "MergeDistancePixels": 4.0,
+              "StandUp": false,
+              "Stackable": false
+            }
+          }
+        }
+      }
+    }
+  ]
+}
